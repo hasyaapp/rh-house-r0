@@ -1,0 +1,751 @@
+{
+ "note": "Sudut pandang standar pengganti kamera bawaan .skp; dibuat tools/build_views.mjs",
+ "views": [
+  {
+   "id": "atas",
+   "group": "Orientasi",
+   "name": "Tampak atas",
+   "meta": "ortogonal · arah sama dengan denah DED (utara ke kanan)",
+   "type": "ortho",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    19.151,
+    23.193
+   ]
+  },
+  {
+   "id": "iso-tenggara",
+   "group": "Orientasi",
+   "name": "Isometri tenggara",
+   "meta": "depan, sisi selatan · isometri 30° (ISO 5456-3)",
+   "type": "ortho",
+   "dir": [
+    0.577,
+    0.577,
+    -0.577
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    29.942,
+    22.186
+   ]
+  },
+  {
+   "id": "iso-timur-laut",
+   "group": "Orientasi",
+   "name": "Isometri timur laut",
+   "meta": "depan, sisi utara · isometri 30° (ISO 5456-3)",
+   "type": "ortho",
+   "dir": [
+    -0.577,
+    0.577,
+    -0.577
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    29.942,
+    22.186
+   ]
+  },
+  {
+   "id": "iso-barat-daya",
+   "group": "Orientasi",
+   "name": "Isometri barat daya",
+   "meta": "belakang, sisi selatan · isometri 30° (ISO 5456-3)",
+   "type": "ortho",
+   "dir": [
+    0.577,
+    -0.577,
+    -0.577
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    29.942,
+    22.186
+   ]
+  },
+  {
+   "id": "iso-barat-laut",
+   "group": "Orientasi",
+   "name": "Isometri barat laut",
+   "meta": "belakang, sisi utara · isometri 30° (ISO 5456-3)",
+   "type": "ortho",
+   "dir": [
+    -0.577,
+    -0.577,
+    -0.577
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    29.942,
+    22.186
+   ]
+  },
+  {
+   "id": "burung",
+   "group": "Orientasi",
+   "name": "Mata burung dari jalan",
+   "meta": "dari timur · perspektif 35 mm · elevasi 30° · konteks tapak",
+   "type": "persp",
+   "eye": [
+    -0.559,
+    -18.627,
+    23.806
+   ],
+   "target": [
+    12.889,
+    14.993,
+    2.9
+   ],
+   "lens": 35,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "tampak-timur",
+   "group": "Tampak ortogonal",
+   "name": "Tampak timur (depan)",
+   "meta": "AR-201 Tampak 1 · dari jalan, pagar depan tetap tampil",
+   "type": "ortho",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    19.151,
+    6
+   ]
+  },
+  {
+   "id": "tampak-utara",
+   "group": "Tampak ortogonal",
+   "name": "Tampak utara (samping)",
+   "meta": "AR-201 Tampak 2 · pagar batas disembunyikan",
+   "type": "ortho",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    23.193,
+    6
+   ],
+   "section": {
+    "axis": "x",
+    "value": 22.564,
+    "look": -1
+   }
+  },
+  {
+   "id": "tampak-barat",
+   "group": "Tampak ortogonal",
+   "name": "Tampak barat (belakang)",
+   "meta": "AR-202 Tampak 3 · pagar batas disembunyikan",
+   "type": "ortho",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    19.151,
+    6
+   ],
+   "section": {
+    "axis": "y",
+    "value": 26.689,
+    "look": -1
+   }
+  },
+  {
+   "id": "tampak-selatan",
+   "group": "Tampak ortogonal",
+   "name": "Tampak selatan (samping)",
+   "meta": "AR-202 Tampak 4 · pagar batas disembunyikan",
+   "type": "ortho",
+   "dir": [
+    1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    23.193,
+    6
+   ],
+   "section": {
+    "axis": "x",
+    "value": 3.213,
+    "look": 1
+   }
+  },
+  {
+   "id": "denah-3d",
+   "group": "Denah & potongan 3D",
+   "name": "Denah 3D, potong +1.20",
+   "meta": "isometri tenggara · tinggi potong denah DED",
+   "type": "ortho",
+   "dir": [
+    0.577,
+    0.577,
+    -0.577
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "center": [
+    12.889,
+    14.993,
+    2.6
+   ],
+   "extent": [
+    29.942,
+    22.186
+   ],
+   "level": 1.4
+  },
+  {
+   "id": "pot-a",
+   "group": "Denah & potongan 3D",
+   "name": "Potongan perspektif memanjang",
+   "meta": "AR-301 Potongan A · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    24.392,
+    14.993,
+    1.8
+   ],
+   "target": [
+    23.192,
+    14.993,
+    1.8
+   ],
+   "lens": 24,
+   "shift": 0.16666666666666666,
+   "level": null,
+   "section": {
+    "axis": "x",
+    "value": 8.59713,
+    "look": -1
+   }
+  },
+  {
+   "id": "pot-c",
+   "group": "Denah & potongan 3D",
+   "name": "Potongan perspektif melintang",
+   "meta": "AR-302 Potongan C · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    12.889,
+    3.699,
+    1.8
+   ],
+   "target": [
+    12.889,
+    4.899,
+    1.8
+   ],
+   "lens": 24,
+   "shift": 0.16666666666666666,
+   "level": null,
+   "section": {
+    "axis": "y",
+    "value": 16.79922,
+    "look": 1
+   }
+  },
+  {
+   "id": "jalan",
+   "group": "Kedatangan",
+   "name": "Dari seberang jalan",
+   "meta": "menghadap barat · perspektif satu titik · pagar, gerbang, atap · mata 1,60 m",
+   "type": "persp",
+   "eye": [
+    12.889,
+    -5.2,
+    1.6
+   ],
+   "target": [
+    12.889,
+    -4,
+    1.6
+   ],
+   "lens": 24,
+   "shift": 0.16666666666666666,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "carport",
+   "group": "Kedatangan",
+   "name": "Carport ke pintu utama",
+   "meta": "menghadap tenggara, 8,1 m ke pintu P-1 · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    20.99,
+    10.443,
+    1.6
+   ],
+   "target": [
+    19.892,
+    9.959,
+    1.6
+   ],
+   "lens": 24,
+   "shift": 0.16666666666666666,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "open-space",
+   "group": "Ruang bersama",
+   "name": "Open Space",
+   "meta": "dari pintu P-2, menghadap tenggara · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    11.64,
+    11.312,
+    1.9
+   ],
+   "target": [
+    10.601,
+    10.712,
+    1.9
+   ],
+   "lens": 24,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "r-keluarga-makan-1",
+   "group": "Ruang bersama",
+   "name": "R. Keluarga + Makan (1)",
+   "meta": "dari tepi ruang, menghadap timur laut · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    7.44,
+    20.404,
+    1.8
+   ],
+   "target": [
+    7.947,
+    19.317,
+    1.8
+   ],
+   "lens": 24,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "r-keluarga-makan-2",
+   "group": "Ruang bersama",
+   "name": "R. Keluarga + Makan (2)",
+   "meta": "dari sudut ruang, menghadap barat laut · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    7.44,
+    12.386,
+    1.8
+   ],
+   "target": [
+    8.04,
+    13.425,
+    1.8
+   ],
+   "lens": 24,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "dapur",
+   "group": "Ruang bersama",
+   "name": "Dapur",
+   "meta": "dari tepi ruang, menghadap tenggara · mata 1,60 m · 18 mm",
+   "type": "persp",
+   "eye": [
+    6.39,
+    20.304,
+    1.8
+   ],
+   "target": [
+    5.351,
+    19.704,
+    1.8
+   ],
+   "lens": 18,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "mushola",
+   "group": "Ruang bersama",
+   "name": "Mushola",
+   "meta": "dari tepi ruang, menghadap barat laut · mata 1,60 m · 18 mm",
+   "type": "persp",
+   "eye": [
+    12.917,
+    16.527,
+    1.9
+   ],
+   "target": [
+    13.517,
+    17.566,
+    1.9
+   ],
+   "lens": 18,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "kantor",
+   "group": "Ruang bersama",
+   "name": "Kantor",
+   "meta": "dari sudut ruang, menghadap barat daya · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    20.09,
+    21.454,
+    1.8
+   ],
+   "target": [
+    19.003,
+    21.961,
+    1.8
+   ],
+   "lens": 24,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "kamar-tamu",
+   "group": "Ruang bersama",
+   "name": "Kamar Tamu",
+   "meta": "dari sudut ruang, menghadap barat daya · mata 1,60 m · 18 mm",
+   "type": "persp",
+   "eye": [
+    14.19,
+    8.386,
+    1.9
+   ],
+   "target": [
+    13.683,
+    9.474,
+    1.9
+   ],
+   "lens": 18,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "r-tidur-utama",
+   "group": "Ruang pribadi",
+   "name": "R. Tidur Utama",
+   "meta": "dari tepi ruang, menghadap barat · mata 1,60 m · 18 mm",
+   "type": "persp",
+   "eye": [
+    4.49,
+    12.336,
+    1.8
+   ],
+   "target": [
+    4.901,
+    13.464,
+    1.8
+   ],
+   "lens": 18,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "r-tidur-1",
+   "group": "Ruang pribadi",
+   "name": "R. Tidur 1",
+   "meta": "dari pintu P-2, menghadap barat daya · mata 1,60 m · 18 mm",
+   "type": "persp",
+   "eye": [
+    8.74,
+    21.429,
+    1.8
+   ],
+   "target": [
+    7.892,
+    22.277,
+    1.8
+   ],
+   "lens": 18,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "r-tidur-2",
+   "group": "Ruang pribadi",
+   "name": "R. Tidur 2",
+   "meta": "dari pintu P-2, menghadap barat laut · mata 1,60 m · 18 mm",
+   "type": "persp",
+   "eye": [
+    11.74,
+    21.429,
+    1.8
+   ],
+   "target": [
+    12.589,
+    22.277,
+    1.8
+   ],
+   "lens": 18,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "laundry",
+   "group": "Servis",
+   "name": "Laundry",
+   "meta": "dari pintu P-3, menghadap tenggara · mata 1,60 m · 18 mm",
+   "type": "persp",
+   "eye": [
+    5.59,
+    25.289,
+    1.7
+   ],
+   "target": [
+    4.99,
+    24.25,
+    1.7
+   ],
+   "lens": 18,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "toilet-utama",
+   "group": "Servis",
+   "name": "Toilet Utama",
+   "meta": "dari ambang pintu P-3, menghadap timur · mata 1,60 m · 16 mm",
+   "type": "persp",
+   "eye": [
+    4.913,
+    9.536,
+    1.7
+   ],
+   "target": [
+    4.494,
+    8.412,
+    1.7
+   ],
+   "lens": 16,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "toilet-tamu",
+   "group": "Servis",
+   "name": "Toilet Tamu",
+   "meta": "dari ambang pintu P-3, menghadap barat · mata 1,60 m · 16 mm",
+   "type": "persp",
+   "eye": [
+    5.767,
+    7.986,
+    1.75
+   ],
+   "target": [
+    6.222,
+    9.097,
+    1.75
+   ],
+   "lens": 16,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "toilet-anak",
+   "group": "Servis",
+   "name": "Toilet Anak",
+   "meta": "dari ambang pintu P-3, menghadap barat laut · mata 1,60 m · 16 mm",
+   "type": "persp",
+   "eye": [
+    9.762,
+    22.414,
+    1.75
+   ],
+   "target": [
+    10.444,
+    23.402,
+    1.75
+   ],
+   "lens": 16,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "toilet-kantor",
+   "group": "Servis",
+   "name": "Toilet Kantor",
+   "meta": "dari ambang pintu P-3, menghadap timur · mata 1,60 m · 16 mm",
+   "type": "persp",
+   "eye": [
+    14.715,
+    22.351,
+    1.65
+   ],
+   "target": [
+    15.148,
+    21.232,
+    1.65
+   ],
+   "lens": 16,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "kolam",
+   "group": "Luar ruang",
+   "name": "Kolam & taman dalam",
+   "meta": "menghadap tenggara · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    20.695,
+    20.486,
+    1.75
+   ],
+   "target": [
+    19.776,
+    19.715,
+    1.75
+   ],
+   "lens": 24,
+   "shift": 0,
+   "level": null,
+   "section": null
+  },
+  {
+   "id": "taman-belakang",
+   "group": "Luar ruang",
+   "name": "Taman belakang",
+   "meta": "fasad barat, menghadap timur laut · perspektif dua titik · mata 1,60 m · 24 mm",
+   "type": "persp",
+   "eye": [
+    4.313,
+    29.754,
+    1.45
+   ],
+   "target": [
+    5.162,
+    28.906,
+    1.45
+   ],
+   "lens": 24,
+   "shift": 0.16666666666666666,
+   "level": null,
+   "section": null
+  }
+ ]
+}

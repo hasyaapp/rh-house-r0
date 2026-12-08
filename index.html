@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f4ee" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Model 3D dan gambar kerja DED H-House Lampung (Rumah Bapak Hasya), terhubung satu sama lain dan bisa diukur." />
+    <title>H-House Lampung · Model 3D &amp; Gambar Kerja</title>
+    <!-- pratinjau tautan (WhatsApp, Telegram, Facebook, X): alamat absolut dari VITE_SITE_URL (.env, diisi tools/deploy.sh) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hasyaapp.github.io/rh-house-r0/" />
+    <meta property="og:title" content="H-House Lampung · Rumah Bapak Hasya" />
+    <meta property="og:description" content="Model 3D dan gambar kerja DED yang saling terhubung, bisa diputar dan diukur." />
+    <meta property="og:image" content="https://hasyaapp.github.io/rh-house-r0/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:alt" content="Isometri tenggara rumah H-House Lampung dari model 3D" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23fff' stroke='%231e1e1c' stroke-width='2.5'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='15' text-anchor='middle' fill='%231e1e1c'%3EH%3C/text%3E%3C/svg%3E" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="H-House" />
+    <script type="module" crossorigin src="./assets/index-SewsrDA7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DP6u2nqs.css">
+  </head>
+  <body>
+    <div id="app" class="mode-split">
+      <header class="topbar">
+        <button class="btn icon only-narrow" id="btn-drawer" aria-label="Buka daftar lembar" aria-controls="sidebar" aria-expanded="false"><i data-lucide="menu"></i></button>
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <div>
+            <strong>H-House Lampung</strong>
+            <span class="brand-sub">Rumah Bapak Hasya · DED R0 22-10-2026</span>
+          </div>
+        </div>
+        <div class="seg" role="radiogroup" aria-label="Tampilan">
+          <button role="radio" data-mode="model" aria-checked="false">Model</button>
+          <button role="radio" data-mode="split" aria-checked="true">Split</button>
+          <button role="radio" data-mode="drawing" aria-checked="false">Gambar</button>
+        </div>
+        <span class="net-off" title="Tanpa sinyal: memakai data yang tersimpan di perangkat"><i data-lucide="wifi-off"></i><span class="wide-only">Tanpa sinyal</span></span>
+        <button class="btn" id="btn-lapangan" aria-label="Pegangan lapangan"><i data-lucide="hard-hat"></i><span class="wide-only">Pegangan lapangan</span></button>
+        <button class="btn" id="btn-offline" aria-label="Simpan untuk offline"><i data-lucide="cloud-download"></i><span class="wide-only">Offline</span></button>
+        <button class="btn ghost" id="btn-help" data-help><i data-lucide="circle-help"></i>Panduan &amp; ketelitian</button>
+      </header>
+
+      <aside class="sidebar" id="sidebar" aria-label="Daftar lembar dan kamera">
+        <div class="side-tabs" role="tablist">
+          <button role="tab" id="tab-sheets" aria-selected="true" aria-controls="pane-sheets">Lembar DED</button>
+          <button role="tab" id="tab-cams" aria-selected="false" aria-controls="pane-cams">Sudut pandang</button>
+        </div>
+        <div class="side-pane" id="pane-sheets" role="tabpanel" aria-labelledby="tab-sheets">
+          <label class="search">
+            <span class="visually-hidden">Cari lembar</span>
+            <input type="search" id="q" placeholder="Cari kode atau judul: AR-101, kusen, toilet" autocomplete="off" />
+          </label>
+          <div class="chips" id="chips" role="group" aria-label="Saring jenis lembar"></div>
+          <nav class="sheet-list" id="sheet-list" aria-label="Lembar"></nav>
+        </div>
+        <div class="side-pane" id="pane-cams" role="tabpanel" aria-labelledby="tab-cams" hidden>
+          <p class="side-note">Disusun dari luar ke dalam mengikuti alur masuk rumah: orientasi, tampak, potongan, lalu perspektif setinggi mata 1,60&nbsp;m dengan garis tegak tetap tegak. Lensa 24&nbsp;mm, ruang kecil 18&nbsp;mm, toilet 16&nbsp;mm. Arah mata angin dari kompas DED.</p>
+          <nav class="view-list" id="view-list" aria-label="Sudut pandang"></nav>
+        </div>
+        <div class="side-foot"><button class="btn ghost" data-help><i data-lucide="circle-help"></i>Panduan &amp; ketelitian</button></div>
+      </aside>
+      <div class="scrim" id="scrim" hidden></div>
+
+      <main class="stage">
+        <section class="pane pane-3d" aria-label="Model 3D">
+          <div class="viewport" id="viewport"></div>
+          <div class="ctx" id="ctx-3d" hidden></div>
+          <div class="loader" id="loader" role="status">
+            <div class="loader-box">
+              <strong id="loader-title">Memuat model 3D</strong>
+              <div class="bar"><span id="loader-bar"></span></div>
+              <span id="loader-text">Menghubungi server…</span>
+            </div>
+          </div>
+          <div class="readout" id="readout" aria-live="off"></div>
+          <div class="compass" id="compass" role="img" aria-label="Kompas: arah utara"><span class="needle"><i data-lucide="navigation-2"></i><b>U</b></span></div>
+          <div class="panel-card" id="card-3d" hidden></div>
+          <div class="toolbar" id="tb-3d" role="toolbar" aria-label="Alat 3D">
+            <div class="tgroup" role="group" aria-label="Alat">
+              <button class="btn tool" data-tool3="orbit" aria-pressed="true" title="Putar, geser, perbesar (O)"><i data-lucide="rotate-3d"></i>Putar</button>
+              <button class="btn tool" data-tool3="measure" aria-pressed="false" title="Ukur jarak dengan snap ke sudut dan rusuk (M)"><i data-lucide="ruler"></i>Ukur</button>
+              <button class="btn tool" data-tool3="info" aria-pressed="false" title="Klik objek untuk ukuran dan materialnya (I)"><i data-lucide="info"></i>Info</button>
+            </div>
+            <div class="tgroup">
+              <button class="btn tool" id="btn-cut" aria-haspopup="true" aria-expanded="false" aria-controls="pop-cut"><i data-lucide="scissors"></i>Potong</button>
+              <button class="btn tool" id="btn-layers" aria-haspopup="true" aria-expanded="false" aria-controls="pop-layers"><i data-lucide="layers"></i>Lapisan<span class="visually-hidden" id="layers-state"></span></button>
+            </div>
+            <div class="tgroup">
+              <button class="btn tool" id="btn-iso" title="Pandangan menyeluruh"><i data-lucide="box"></i>Iso</button>
+              <button class="btn tool" id="btn-top" title="Tampak atas ortogonal, utara model di atas seperti lembar DED"><i data-lucide="map"></i>Atas</button>
+            </div>
+            <button class="btn tool" id="btn-clear3" hidden><i data-lucide="trash-2"></i>Hapus ukuran</button>
+          </div>
+          <div class="popover" id="pop-cut" hidden>
+            <h3>Potong denah (tinggi dari ±0.00)</h3>
+            <div class="row">
+              <button class="btn" data-level="">Tanpa</button>
+              <button class="btn" data-level="1.2">+1.20</button>
+              <button class="btn" data-level="2.4">+2.40</button>
+              <button class="btn" data-level="3.3">+3.30</button>
+            </div>
+            <label class="slider">
+              <input type="range" id="level" min="-1.6" max="6" step="0.01" value="6" />
+              <output id="level-out">tanpa potong</output>
+            </label>
+            <h3>Potongan tegak</h3>
+            <div class="row">
+              <select id="sec-axis" aria-label="Arah bidang potong">
+                <option value="">Tanpa</option>
+                <option value="x">Sejajar as angka (memotong as huruf)</option>
+                <option value="y">Sejajar as huruf (memotong as angka)</option>
+              </select>
+              <button class="btn" id="sec-flip" title="Balik arah pandang" disabled>Balik</button>
+            </div>
+            <label class="slider">
+              <input type="range" id="sec-pos" min="0" max="30" step="0.005" value="10" disabled />
+              <output id="sec-out">tanpa potongan</output>
+            </label>
+          </div>
+          <div class="popover pop-layers" id="pop-layers" hidden>
+            <div class="pop-head">
+              <h3>Tampilkan</h3>
+              <button class="btn" id="layers-all" disabled>Tampilkan semua</button>
+            </div>
+            <div id="layer-list"></div>
+            <fieldset class="layer-sec op-sec">
+              <legend>Pintu, jendela &amp; pintu pagar</legend>
+              <div class="row">
+                <button class="btn" data-openings="open"><i data-lucide="door-open"></i>Buka semua</button>
+                <button class="btn" data-openings="close"><i data-lucide="door-closed"></i>Tutup semua</button>
+                <button class="btn" data-openings="model">Seperti di model</button>
+              </div>
+              <p class="hint" id="op-hint"></p>
+            </fieldset>
+            <fieldset class="layer-sec">
+              <legend>Bantu</legend>
+              <div class="layer-grid">
+                <label class="check"><input type="checkbox" data-guide="garis" checked /> Garis tepi</label>
+                <label class="check"><input type="checkbox" data-guide="as" /> As (grid) A–N, 1–17</label>
+              </div>
+            </fieldset>
+          </div>
+        </section>
+
+        <section class="pane pane-2d" aria-label="Gambar kerja">
+          <header class="sheet-head" id="sheet-head">
+            <div class="sheet-id"><span class="title">Pilih lembar dari daftar</span></div>
+            <a class="btn ghost" id="sheet-pdf" href="#" target="_blank" rel="noopener" title="Buka di tab baru" hidden>Buka PDF lembar<i data-lucide="external-link"></i></a>
+          </header>
+          <div class="sheet-view" id="sheet-view" data-tool="pan"></div>
+          <div class="readout readout-2d" id="readout-2d" aria-live="off"></div>
+          <div class="toolbar" id="tb-2d" role="toolbar" aria-label="Alat gambar">
+            <div class="tgroup" role="group" aria-label="Alat">
+              <button class="btn tool" data-tool2="pan" aria-pressed="true" title="Geser dan perbesar"><i data-lucide="hand"></i>Geser</button>
+              <button class="btn tool" data-tool2="measure" aria-pressed="false" title="Ukur di lembar sesuai skala. Shift = lurus"><i data-lucide="ruler"></i>Ukur</button>
+              <button class="btn tool" data-tool2="stand" aria-pressed="false" title="Klik denah untuk berdiri di titik itu dalam 3D"><i data-lucide="person-standing"></i>Berdiri di sini</button>
+            </div>
+            <div class="tgroup">
+              <button class="btn icon" id="z-out" aria-label="Perkecil"><i data-lucide="minus"></i></button>
+              <output class="zoom" id="zoom">100%</output>
+              <button class="btn icon" id="z-in" aria-label="Perbesar"><i data-lucide="plus"></i></button>
+              <button class="btn tool" id="z-fit" title="Pas ke layar"><i data-lucide="scan"></i>Pas</button>
+            </div>
+            <button class="btn tool" id="btn-overlay" aria-pressed="false" title="Tumpangkan garis potong model 3D (merah) di atas lembar"><i data-lucide="blend"></i>Overlay model</button>
+            <label class="scale-pick">Skala
+              <select id="scale-pick" aria-label="Skala ukur"></select>
+            </label>
+            <button class="btn tool" id="btn-clear2" hidden><i data-lucide="trash-2"></i>Hapus ukuran</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="help" aria-labelledby="help-title">
+      <form method="dialog" class="help">
+        <header>
+          <h2 id="help-title">Panduan &amp; ketelitian</h2>
+          <button class="btn icon" value="close" aria-label="Tutup"><i data-lucide="x"></i></button>
+        </header>
+        <div id="help-body"></div>
+      </form>
+    </dialog>
+    <dialog id="lapangan" aria-labelledby="lapangan-title">
+      <form method="dialog" class="help lapangan">
+        <header>
+          <h2 id="lapangan-title">Pegangan lapangan</h2>
+          <div class="lp-actions">
+            <button type="button" class="btn" id="lapangan-print"><i data-lucide="printer"></i><span>Cetak bagian ini</span></button>
+            <button class="btn icon" value="close" aria-label="Tutup"><i data-lucide="x"></i></button>
+          </div>
+        </header>
+        <div class="lp-tabs" id="lapangan-tabs" role="tablist" aria-label="Bagian pegangan lapangan"></div>
+        <div id="lapangan-body" role="tabpanel"></div>
+      </form>
+    </dialog>
+    <dialog id="offline" aria-labelledby="offline-title">
+      <form method="dialog" class="help">
+        <header>
+          <h2 id="offline-title">Simpan untuk offline</h2>
+          <button class="btn icon" value="close" aria-label="Tutup"><i data-lucide="x"></i></button>
+        </header>
+        <div id="offline-body"></div>
+      </form>
+    </dialog>
+    <div class="update-banner" id="update-banner" role="status" hidden>Versi baru aplikasi siap. <button type="button" class="btn">Muat ulang</button></div>
+    <div id="print-root"></div>
+  </body>
+</html>

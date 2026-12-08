@@ -1,0 +1,6208 @@
+{
+ "objects": [
+  {
+   "id": 0,
+   "name": "Dinding, lantai, tapak & pagar keliling",
+   "ded": [
+    "AR-101",
+    "AR-501",
+    "AR-503"
+   ],
+   "dasar": "satu grup SketchUp berisi dinding bata, lantai semua ruang, rumput, alas tapak dan pagar keliling"
+  },
+  {
+   "id": 1,
+   "name": "Jalan depan (di luar garis lahan)",
+   "ded": [],
+   "dasar": "bidang datar di depan garis lahan AR-101; DED tidak menggambar jalan"
+  },
+  {
+   "id": 2,
+   "name": "Deck kolam ikan, bilah logam",
+   "ded": [
+    "AR-101",
+    "AR-501",
+    "AR-802"
+   ],
+   "dasar": "letak dan ukuran = ruang DECK AR-101 (2,53 × 0,90 m) di atas kolam; DED menulis papan WPC F-08, model memakai bilah logam gelap"
+  },
+  {
+   "id": 3,
+   "name": "Roster kerawang K3 laundry barat",
+   "ded": [
+    "AR-101",
+    "AR-702"
+   ],
+   "dasar": "di x 1.235 DED, panjang 2.555, roster +0,10 s.d. +1,90 = K3 AR-702"
+  },
+  {
+   "id": 4,
+   "name": "Roster kerawang K4 laundry utara",
+   "ded": [
+    "AR-101",
+    "AR-702"
+   ],
+   "dasar": "di y 22.703 DED, panjang 2.100, roster +0,10 s.d. +1,90 = K4 AR-702"
+  },
+  {
+   "id": 5,
+   "name": "Pintu pagar depan, 8 daun",
+   "ded": [
+    "AR-101",
+    "AR-801"
+   ],
+   "dasar": "bukaan 7.000 × 2.500 di x 12.150 s.d. 19.150 DED = pintu pagar AR-801 (8 daun @860)"
+  },
+  {
+   "id": 6,
+   "name": "Pintu geser PS-1 kamar tamu",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "letak dan lebar 2.350 = PS-1 denah kusen AR-601"
+  },
+  {
+   "id": 7,
+   "name": "Pintu geser PS-2 R. Tidur Utama",
+   "ded": [
+    "AR-601",
+    "AR-605"
+   ],
+   "dasar": "letak dan lebar 3.900 = PS-2 denah kusen AR-601"
+  },
+  {
+   "id": 8,
+   "name": "Kitchen set, meja island & kabinet tinggi R. Makan",
+   "ded": [],
+   "dasar": "perabot di bagian utara R. keluarga + makan; DED tidak memberi kode perabot"
+  },
+  {
+   "id": 9,
+   "name": "Sofa, meja & dinding TV R. Keluarga",
+   "ded": [],
+   "dasar": "perabot di bagian selatan R. keluarga + makan; DED tidak memberi kode perabot"
+  },
+  {
+   "id": 10,
+   "name": "Kitchen set dapur",
+   "ded": [],
+   "dasar": "kabinet atas dan bawah sepanjang dinding selatan dapur; DED tidak memberi kode perabot"
+  },
+  {
+   "id": 11,
+   "name": "Tiang sudut kaca mati J-1",
+   "ded": [
+    "AR-608"
+   ],
+   "dasar": "blok 150 × 150 setinggi J-1 (0 s.d. 400) di ujung barat J-1"
+  },
+  {
+   "id": 12,
+   "name": "Kaca mati J-1 R. Tidur Utama",
+   "ded": [
+    "AR-601",
+    "AR-608"
+   ],
+   "dasar": "kaca 2.850 × 400 dari lantai di dinding R. tidur utama = J-1"
+  },
+  {
+   "id": 13,
+   "name": "Blok tumpuan kanopi di dinding timur carport",
+   "ded": [],
+   "dasar": "blok 150 × 300, +2,30 s.d. +2,50 DED, dari puncak dinding ke bawah kanopi; tidak berlabel di DED"
+  },
+  {
+   "id": 14,
+   "name": "Blok tumpuan kanopi di dinding timur carport",
+   "ded": [],
+   "dasar": "blok 150 × 600, +2,30 s.d. +2,50 DED, dari puncak dinding ke bawah kanopi; tidak berlabel di DED"
+  },
+  {
+   "id": 15,
+   "name": "Kaca mati J-11 toilet anak",
+   "ded": [
+    "AR-602",
+    "AR-614"
+   ],
+   "dasar": "kaca 1.650 di +2,70 s.d. +3,70 dinding utara toilet anak = J-11 denah AR-602"
+  },
+  {
+   "id": 16,
+   "name": "Dinding masif bawah roster K3 & K4 laundry",
+   "ded": [
+    "AR-702"
+   ],
+   "dasar": "blok aci di kaki K3 dan K4 (masif −0,10 s.d. +0,10 AR-702) dengan satu blok tegak s.d. +1,90"
+  },
+  {
+   "id": 17,
+   "name": "Dinding semen expose WF-09 depan kantor",
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "dinding pendek di x 13.750 DED = dinding berlabel WF-09 di kedua sisi pada AR-503"
+  },
+  {
+   "id": 18,
+   "name": "Anak tangga rollag bata teras kantor",
+   "ded": [
+    "AR-101",
+    "AR-501"
+   ],
+   "dasar": "anak tangga di teras kantor (FFL −0,10), muka bata = rollag bata F-05"
+  },
+  {
+   "id": 19,
+   "name": "Kanopi depan galvalume, plafon gypsum hitam",
+   "ded": [
+    "AR-102",
+    "AR-301",
+    "STR-018"
+   ],
+   "dasar": "atap datar ±19,5 × 4,5 m di atas carport dan teras = kanopi AR-301: galvalume rangka hollow 40 × 40, plafon gypsum cat hitam CFL +2,50, puncak +2,57"
+  },
+  {
+   "id": 20,
+   "name": "Air kolam ikan",
+   "ded": [
+    "AR-101",
+    "AR-802"
+   ],
+   "dasar": "bidang air di ruang KOLAM AR-101 (4,75 × 3,60 m)"
+  },
+  {
+   "id": 21,
+   "name": "Plafon lapis atas kantor (tertutup)",
+   "ded": [
+    "AR-401"
+   ],
+   "dasar": "bidang datar +2,36 s.d. +2,40 di atas kantor dan teritis deck; dari bawah tertutup plafon +2,00 di grup dinding, yang sama dengan CFL +2,00 kantor AR-401"
+  },
+  {
+   "id": 22,
+   "name": "Plat dak toren +2,85 di atas kantor",
+   "ded": [
+    "AR-102",
+    "AR-502",
+    "STR-014"
+   ],
+   "dasar": "plat dengan denah sama dengan DAK TOREN +2,85 AR-102 (sisi selatan miring)"
+  },
+  {
+   "id": 23,
+   "name": "Roster kerawang K2 taman miring",
+   "ded": [
+    "AR-101",
+    "AR-701"
+   ],
+   "dasar": "roster diagonal 2.944 di +1,05 s.d. +2,25 = K2 AR-701"
+  },
+  {
+   "id": 24,
+   "name": "Pintu P-1 vestibule",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 1.200 di vestibule = P-1 AR-601"
+  },
+  {
+   "id": 25,
+   "name": "Kotak kecil di dinding R. Keluarga",
+   "ded": [],
+   "dasar": "kotak 150 × 250 × 400 di ujung barat dinding TV; tidak ditemukan padanannya di DED"
+  },
+  {
+   "id": 26,
+   "name": "Rangka skylight S-1 laundry",
+   "ded": [
+    "AR-804"
+   ],
+   "dasar": "rangka 2.300 × 4.810 di atas laundry = S-1 AR-804; model ±100 lebih tinggi dari +2,70"
+  },
+  {
+   "id": 27,
+   "name": "Penutup skylight S-1 solar flat 5 mm",
+   "ded": [
+    "AR-804"
+   ],
+   "dasar": "bidang tembus cahaya di atas rangka S-1 = penutup solar flat 5 mm AR-804"
+  },
+  {
+   "id": 28,
+   "name": "Blok beton kecil di sisi timur sirip kolam",
+   "ded": [],
+   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip timur; tidak berlabel di DED"
+  },
+  {
+   "id": 29,
+   "name": "Blok beton kecil di sisi timur sirip kolam",
+   "ded": [],
+   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip timur; tidak berlabel di DED"
+  },
+  {
+   "id": 30,
+   "name": "Kaca mati J-6 kantor",
+   "ded": [
+    "AR-601",
+    "AR-611"
+   ],
+   "dasar": "kaca 4.750 di +0,80 s.d. +2,00 dinding utara kantor = J-6"
+  },
+  {
+   "id": 31,
+   "name": "Blok beton kecil di kaki sirip timur",
+   "ded": [],
+   "dasar": "blok 250 × 200 × 200 di −0,20 s.d. ±0,00 di ujung kolam; tidak berlabel di DED"
+  },
+  {
+   "id": 32,
+   "name": "Blok beton kecil di kaki sirip timur",
+   "ded": [],
+   "dasar": "blok 250 × 200 × 200 di −0,20 s.d. ±0,00 di ujung kolam; tidak berlabel di DED"
+  },
+  {
+   "id": 33,
+   "name": "Roster kerawang K5 mushola utara",
+   "ded": [
+    "AR-101",
+    "AR-703",
+    "AR-704"
+   ],
+   "dasar": "roster 2.483 sisi utara mushola, +0,10 s.d. +2,80 = K5 AR-703"
+  },
+  {
+   "id": 34,
+   "name": "Roster kerawang K5 mushola timur",
+   "ded": [
+    "AR-101",
+    "AR-703",
+    "AR-704"
+   ],
+   "dasar": "roster 2.850 sisi timur mushola, +0,10 s.d. +2,80 = K5 AR-703"
+  },
+  {
+   "id": 35,
+   "name": "Roster kerawang K5 mushola selatan",
+   "ded": [
+    "AR-101",
+    "AR-703",
+    "AR-704"
+   ],
+   "dasar": "roster 2.383 sisi selatan mushola, +0,10 s.d. +2,80 = K5 AR-703"
+  },
+  {
+   "id": 36,
+   "name": "Kaca mati J-8 open space",
+   "ded": [
+    "AR-602",
+    "AR-613"
+   ],
+   "dasar": "kaca 2.000 di +3,00 dengan puncak miring mengikuti atap = J-8"
+  },
+  {
+   "id": 37,
+   "name": "Dak atap gudang",
+   "ded": [
+    "AR-102"
+   ],
+   "dasar": "plat setengah bulat di atas gudang (R luar 1.325 AR-102); model +2,95 s.d. +3,10, DED DAK ATAP FFL +2,50"
+  },
+  {
+   "id": 38,
+   "name": "Kaca mati J-13 R. Keluarga",
+   "ded": [
+    "AR-602",
+    "AR-616"
+   ],
+   "dasar": "kaca 4.400 di +3,10 s.d. +3,80 pada as H = J-13 denah AR-602"
+  },
+  {
+   "id": 39,
+   "name": "Jendela geser J-4 dapur",
+   "ded": [
+    "AR-601",
+    "AR-609"
+   ],
+   "dasar": "jendela 2.850 di +0,80 s.d. +1,60 = J-4"
+  },
+  {
+   "id": 40,
+   "name": "Kaca mati J-12 R. Keluarga",
+   "ded": [
+    "AR-602",
+    "AR-615"
+   ],
+   "dasar": "kaca 4.120 di +3,10 s.d. +3,80 pada as H = J-12 denah AR-602"
+  },
+  {
+   "id": 41,
+   "name": "Lemari pakaian walk-in sisi barat",
+   "ded": [],
+   "dasar": "lemari setinggi ±3,2 m di sisi barat walk-in; DED tidak memberi kode perabot"
+  },
+  {
+   "id": 42,
+   "name": "List logam di atas roster K5 mushola",
+   "ded": [],
+   "dasar": "bingkai tipis di +2,80 DED tepat di puncak K5; tidak digambar di DED"
+  },
+  {
+   "id": 43,
+   "name": "Kloset duduk TO-01 toilet tamu",
+   "ded": [
+    "AR-901",
+    "AR-902"
+   ],
+   "dasar": "kloset di ruang kloset toilet tamu = TO-01 AR-901"
+  },
+  {
+   "id": 44,
+   "name": "Partisi kaca shower CG-01 toilet tamu",
+   "ded": [
+    "AR-901",
+    "AR-902"
+   ],
+   "dasar": "kaca 700 × 2.200 di batas shower toilet tamu = CG-01 AR-901"
+  },
+  {
+   "id": 45,
+   "name": "Shower tiang SH-01 toilet tamu",
+   "ded": [
+    "AR-901",
+    "AR-902"
+   ],
+   "dasar": "shower di ruang shower toilet tamu = SH-01 AR-901"
+  },
+  {
+   "id": 46,
+   "name": "Shower tiang SH-01 toilet utama",
+   "ded": [
+    "AR-903",
+    "AR-904"
+   ],
+   "dasar": "shower di ruang shower toilet R. tidur utama = SH-01 AR-903"
+  },
+  {
+   "id": 47,
+   "name": "Kloset duduk TO-01 toilet utama",
+   "ded": [
+    "AR-903",
+    "AR-904"
+   ],
+   "dasar": "kloset di ruang kloset toilet R. tidur utama = TO-01 AR-903"
+  },
+  {
+   "id": 48,
+   "name": "Partisi kaca shower CG-01 toilet utama",
+   "ded": [
+    "AR-903",
+    "AR-904"
+   ],
+   "dasar": "kaca 700 × 2.200 di batas shower toilet R. tidur utama = CG-01 AR-903"
+  },
+  {
+   "id": 49,
+   "name": "Lemari walk-in sisi timur",
+   "ded": [],
+   "dasar": "kotak lemari setinggi ±3,1 m di sisi timur walk-in; DED tidak memberi kode perabot"
+  },
+  {
+   "id": 50,
+   "name": "Pintu P-1 R. Keluarga ke selasar",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 1.200 di dinding timur R. keluarga = P-1 AR-601"
+  },
+  {
+   "id": 51,
+   "name": "Kloset, shower & partisi kaca toilet anak",
+   "ded": [
+    "AR-905",
+    "AR-906"
+   ],
+   "dasar": "satu grup berisi kloset TO-01, shower SH-01 dan kaca CG-01 di toilet anak AR-905"
+  },
+  {
+   "id": 52,
+   "name": "Jendela J-3 toilet utama",
+   "ded": [
+    "AR-601",
+    "AR-609"
+   ],
+   "dasar": "jendela 645 × 1.600 di +1,25 dinding barat shower toilet utama = J-3"
+  },
+  {
+   "id": 53,
+   "name": "Floor drain FD-01 shower toilet utama",
+   "ded": [
+    "AR-903"
+   ],
+   "dasar": "saluran di lantai shower toilet utama = FD-01 AR-903; model berbentuk memanjang 100 × 570"
+  },
+  {
+   "id": 54,
+   "name": "Floor drain FD-01 shower toilet tamu",
+   "ded": [
+    "AR-901"
+   ],
+   "dasar": "saluran di lantai shower toilet tamu = FD-01 AR-901; model berbentuk memanjang 100 × 570"
+  },
+  {
+   "id": 55,
+   "name": "Floor drain FD-01 shower toilet anak",
+   "ded": [
+    "AR-905"
+   ],
+   "dasar": "saluran di lantai shower toilet anak = FD-01 AR-905; model berbentuk memanjang 100 × 570"
+  },
+  {
+   "id": 56,
+   "name": "Kisi-kisi kayu lengkung carport",
+   "ded": [
+    "AR-101",
+    "AR-803"
+   ],
+   "dasar": "lurus, lengkung R ±2.349, lurus, tinggi 2.440 di tepi carport = kisi-kisi kayu AR-803"
+  },
+  {
+   "id": 57,
+   "name": "Atap utama galvalume, lisplank & skylight S-2",
+   "ded": [
+    "AR-203",
+    "AR-301",
+    "AR-302",
+    "AR-804",
+    "STR-019"
+   ],
+   "dasar": "atap perisai teritis +3,10, bubungan +5,10 dengan lisplank dan bukaan S-2 = AR-203/STR-019"
+  },
+  {
+   "id": 58,
+   "name": "Dinding depan plester garuk (WF-01)",
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "panel ±8 m di garis depan lahan; AR-503 memberi WF-01 pada dinding depan"
+  },
+  {
+   "id": 59,
+   "name": "Taman miring depan, rumput (F-12)",
+   "ded": [
+    "AR-101",
+    "AR-501"
+   ],
+   "dasar": "muka miring naik ke ±+1,30 di x 7.973 DED antara garis lahan dan dinding depan = TAMAN MIRING AR-101"
+  },
+  {
+   "id": 60,
+   "name": "Roster kerawang K1 teras",
+   "ded": [
+    "AR-101",
+    "AR-301",
+    "AR-701"
+   ],
+   "dasar": "roster 2.400 di y 3.522 DED = K1 AR-701, dari lantai teras +0,10 sampai plafon kanopi +2,50 (AR-301)"
+  },
+  {
+   "id": 61,
+   "name": "Kepala tiang dinding depan (3 buah)",
+   "ded": [],
+   "dasar": "tiga blok 150 × 210 di +2,30 s.d. +2,50 DED di atas panel dinding depan; tidak berlabel di DED"
+  },
+  {
+   "id": 62,
+   "name": "Kolom ujung barat roster K1",
+   "ded": [
+    "AR-101"
+   ],
+   "dasar": "letak = dua kolom AR-101 di x 6.800 s.d. 7.101, y 3.424 DED"
+  },
+  {
+   "id": 63,
+   "name": "Pohon peneduh di taman bulat kolam",
+   "ded": [
+    "AR-101"
+   ],
+   "dasar": "pohon di taman bulat kolam, ±0,4 m dari titik pohon AR-101"
+  },
+  {
+   "id": 64,
+   "name": "Taman bulat Ø1.100 di kolam ikan",
+   "ded": [
+    "AR-802"
+   ],
+   "dasar": "bak bulat Ø1.100 di dalam kolam = taman bulat AR-802"
+  },
+  {
+   "id": 65,
+   "name": "Pintu kaca pivot PJ-1 kantor",
+   "ded": [
+    "AR-601",
+    "AR-607"
+   ],
+   "dasar": "pintu kaca 3.950 di dinding selatan kantor = PJ-1 AR-607"
+  },
+  {
+   "id": 66,
+   "name": "Blok beton kecil di sisi timur sirip kolam",
+   "ded": [],
+   "dasar": "blok 200 × 200 × 450 di +1,80 s.d. +2,00 DED menempel sirip timur; tidak berlabel di DED"
+  },
+  {
+   "id": 67,
+   "name": "Meja kerja menerus kantor",
+   "ded": [],
+   "dasar": "papan 4,75 × 0,60 di +0,76 DED sepanjang dinding utara kantor; EL-101 menggambar 3 kursi di depannya"
+  },
+  {
+   "id": 68,
+   "name": "Pohon peneduh depan (lubang kanopi)",
+   "ded": [
+    "AR-101"
+   ],
+   "dasar": "pohon di lubang kanopi depan, ±0,15 m dari titik pohon AR-101"
+  },
+  {
+   "id": 69,
+   "name": "Pohon peneduh taman miring timur laut",
+   "ded": [
+    "AR-101"
+   ],
+   "dasar": "pohon di taman miring dekat K2; model bergeser ±0,87 m dari titik pohon AR-101"
+  },
+  {
+   "id": 70,
+   "name": "Kaca mati J-7 open space",
+   "ded": [
+    "AR-601",
+    "AR-612"
+   ],
+   "dasar": "kaca 5.200 di +2,60 s.d. +3,00 dinding selatan open space = J-7"
+  },
+  {
+   "id": 71,
+   "name": "Kaca mati J-9 toilet tamu",
+   "ded": [
+    "AR-601",
+    "AR-613"
+   ],
+   "dasar": "kaca 1.400 di +2,70 s.d. +3,10 dinding selatan toilet tamu = J-9"
+  },
+  {
+   "id": 72,
+   "name": "Kaca mati J-10 toilet utama",
+   "ded": [
+    "AR-601",
+    "AR-614"
+   ],
+   "dasar": "kaca 1.300 di +2,70 s.d. +3,10 dinding selatan toilet utama = J-10"
+  },
+  {
+   "id": 73,
+   "name": "Daun pintu P-3 gudang",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "daun 600 × 1.950 di bukaan gudang = P-3 AR-604 (model asli 700 × 2.150, dikoreksi)"
+  },
+  {
+   "id": 74,
+   "name": "Kusen pintu P-3 gudang",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "kusen 700 × 2.000 = P-3 AR-604, engsel di barat sesuai busur AR-601 (model asli 900 × 2.200, dikoreksi)"
+  },
+  {
+   "id": 75,
+   "name": "Hanging lamp 3 titik R. Makan",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "tiga lampu gantung di atas meja makan = 3 simbol HANGING LAMP EL-101"
+  },
+  {
+   "id": 76,
+   "name": "Spotlight LED 6 W, 2 × 2 titik R. Makan",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "dua dudukan berkepala ganda di timur meja makan = 2 pasang simbol SPOTLIGHT LED 6 W EL-101"
+  },
+  {
+   "id": 77,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 78,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 79,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 80,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 81,
+   "name": "Taman miring timur laut, rumput (F-12)",
+   "ded": [
+    "AR-101",
+    "AR-501"
+   ],
+   "dasar": "muka miring naik ke +1,05 di kaki K2 = TAMAN MIRING AR-101"
+  },
+  {
+   "id": 82,
+   "name": "Kaca mati J-2 R. Tidur Utama",
+   "ded": [
+    "AR-601",
+    "AR-608"
+   ],
+   "dasar": "kaca 200 × 2.300 dari lantai di dinding barat R. tidur utama = J-2"
+  },
+  {
+   "id": 83,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 84,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 85,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 86,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 87,
+   "name": "Panel oranye transparan di kaki kisi kayu",
+   "ded": [],
+   "dasar": "bidang tegak ±1 m mengikuti kisi-kisi kayu; tidak ada padanan di DED (AR-803 hanya menulis LED strip + housing di kaki kisi)"
+  },
+  {
+   "id": 88,
+   "name": "Rel gantung logam di atas meja kantor",
+   "ded": [],
+   "dasar": "rel 2,4 m digantung 4 batang dari +2,00 DED; jenisnya tidak bisa dipastikan dari DED"
+  },
+  {
+   "id": 89,
+   "name": "Spotlight LED 6 W, 3 × 2 titik kantor",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "tiga dudukan berkepala ganda di selatan meja kantor = 3 pasang simbol SPOTLIGHT LED 6 W EL-101"
+  },
+  {
+   "id": 90,
+   "name": "Lemari kantor",
+   "ded": [],
+   "dasar": "lemari 0,6 × 1,6 m di sisi barat kantor; DED tidak memberi kode perabot"
+  },
+  {
+   "id": 91,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 92,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 93,
+   "name": "Grup kosong (tanpa geometri)",
+   "ded": [],
+   "dasar": "grup SketchUp tanpa muka, tidak tampil"
+  },
+  {
+   "id": 94,
+   "name": "Kloset duduk TO-01 toilet kantor",
+   "ded": [
+    "AR-907",
+    "AR-908"
+   ],
+   "dasar": "kloset di toilet kantor = TO-01 AR-907"
+  },
+  {
+   "id": 95,
+   "name": "Bangku logam selasar, sisi utara mushola",
+   "ded": [],
+   "dasar": "balok logam 2,5 × 0,45 × 0,45 m di lantai selasar sepanjang mushola; tidak digambar di DED"
+  },
+  {
+   "id": 96,
+   "name": "Toren air utara",
+   "ded": [
+    "AR-102",
+    "PL-102"
+   ],
+   "dasar": "tabung Ø±1.020 di dak toren, titik utara dari 2 toren AR-102"
+  },
+  {
+   "id": 97,
+   "name": "Toren air selatan",
+   "ded": [
+    "AR-102",
+    "PL-102"
+   ],
+   "dasar": "tabung Ø±1.020 di dak toren, titik selatan dari 2 toren AR-102"
+  },
+  {
+   "id": 98,
+   "name": "Jendela geser J-5 R. Tidur 2",
+   "ded": [
+    "AR-601",
+    "AR-610"
+   ],
+   "dasar": "jendela 2.400 di +0,80 s.d. +1,90 dinding utara R. tidur 2 = J-5"
+  },
+  {
+   "id": 99,
+   "name": "Jendela geser J-5 R. Tidur 1",
+   "ded": [
+    "AR-601",
+    "AR-610"
+   ],
+   "dasar": "jendela 2.400 di +0,80 s.d. +1,90 dinding utara R. tidur 1 = J-5"
+  },
+  {
+   "id": 100,
+   "name": "Pintu P-2 R. Tidur Utama",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 900 R. tidur utama = P-2 AR-601"
+  },
+  {
+   "id": 101,
+   "name": "Pintu P-2 R. Tidur 1",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 900 R. tidur 1 dari lobi = P-2 AR-601"
+  },
+  {
+   "id": 102,
+   "name": "Pintu P-2 R. Tidur 2",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 900 R. tidur 2 dari lobi = P-2 AR-601"
+  },
+  {
+   "id": 103,
+   "name": "Pintu P-3 toilet anak",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "pintu 700 toilet anak dari lobi = P-3 AR-601"
+  },
+  {
+   "id": 104,
+   "name": "Pintu P-3 laundry",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "pintu 700 laundry dari selasar utara = P-3 AR-601"
+  },
+  {
+   "id": 105,
+   "name": "Pintu P-2 kamar tamu",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 900 kamar tamu dari open space = P-2 AR-601"
+  },
+  {
+   "id": 106,
+   "name": "Pintu geser PS-3 R. Keluarga",
+   "ded": [
+    "AR-601",
+    "AR-606"
+   ],
+   "dasar": "pintu geser 4 panel di dinding timur R. keluarga = PS-3 AR-606"
+  },
+  {
+   "id": 107,
+   "name": "Pintu P-3 toilet tamu",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "pintu 700 toilet tamu dari teras = P-3 AR-601"
+  },
+  {
+   "id": 108,
+   "name": "Pintu P-3 toilet utama",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "pintu 700 toilet R. tidur utama dari walk-in = P-3 AR-601"
+  },
+  {
+   "id": 109,
+   "name": "Pintu P-3 toilet kantor",
+   "ded": [
+    "AR-601",
+    "AR-604"
+   ],
+   "dasar": "pintu 700 toilet kantor dari teras kantor = P-3 AR-601"
+  },
+  {
+   "id": 110,
+   "name": "Pintu P-2 teras tengah",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 900 di sisi barat teras tengah = P-2 AR-601"
+  },
+  {
+   "id": 111,
+   "name": "Pintu P-2 kantor",
+   "ded": [
+    "AR-601",
+    "AR-603"
+   ],
+   "dasar": "pintu pivot 900 kantor dari teras kantor = P-2 AR-601"
+  },
+  {
+   "id": 112,
+   "name": "Spotlight LED 6 W, 4 titik R. Keluarga",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "empat kepala lampu sebaris di selatan sofa = 4 simbol SPOTLIGHT LED 6 W EL-101"
+  },
+  {
+   "id": 113,
+   "name": "Keran dinding FC-01 toilet kantor",
+   "ded": [
+    "AR-907",
+    "AR-908"
+   ],
+   "dasar": "keran di dinding toilet kantor (tanpa shower) = FC-01 AR-907"
+  },
+  {
+   "id": 114,
+   "name": "Footplat FP1 dekat as K-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 115,
+   "name": "Footplat FP1 dekat as L-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 116,
+   "name": "Footplat FP1 di as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 117,
+   "name": "Footplat FP1 di as L-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 118,
+   "name": "Footplat FP1 dekat as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 119,
+   "name": "Footplat FP1 di as L-8",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 120,
+   "name": "Footplat FP1 dekat as E-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 121,
+   "name": "Footplat FP1 dekat as H-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 122,
+   "name": "Footplat FP1 dekat as H-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 123,
+   "name": "Footplat FP1 dekat as J-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 124,
+   "name": "Footplat FP1 dekat as I-2",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Footplat FP1 600 x 600, tebal 250, lantai kerja 50, pelat D10-150 dua arah; leher kolom 1.000 ikut tulangan kolom (6D10, begel Ø8-150); letak dari denah STR-001, elevasi −1,50 s.d. −1,25"
+  },
+  {
+   "id": 125,
+   "name": "Lantai kerja footplat dekat as K-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 126,
+   "name": "Lantai kerja footplat dekat as L-14",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 127,
+   "name": "Lantai kerja footplat di as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 128,
+   "name": "Lantai kerja footplat di as L-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 129,
+   "name": "Lantai kerja footplat dekat as K-10",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 130,
+   "name": "Lantai kerja footplat di as L-8",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 131,
+   "name": "Lantai kerja footplat dekat as E-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 132,
+   "name": "Lantai kerja footplat dekat as H-7",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 133,
+   "name": "Lantai kerja footplat dekat as H-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 134,
+   "name": "Lantai kerja footplat dekat as J-3",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 135,
+   "name": "Lantai kerja footplat dekat as I-2",
+   "ded": [
+    "STR-001",
+    "STR-020"
+   ],
+   "dasar": "Lantai kerja tebal 50; 600 x 600 di bawah FP1, lebar 800 di bawah pondasi batu kali; letak dari denah STR-001, elevasi −1,55 s.d. −1,50"
+  },
+  {
+   "id": 136,
+   "name": "Kolom K-1 dekat as L-14",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 137,
+   "name": "Kolom K-1 di as L-10",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 138,
+   "name": "Kolom K-1 dekat as L-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 139,
+   "name": "Kolom K-1 di as L-8",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-1 250 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 140,
+   "name": "Kolom K-2 dekat as K-14",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 141,
+   "name": "Kolom K-2 di as K-10",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 142,
+   "name": "Kolom K-2 dekat as E-7",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 143,
+   "name": "Kolom K-2 dekat as H-7",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom K-2 120 x 250, 6D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 144,
+   "name": "Kolom praktis KP dekat as A-17",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 145,
+   "name": "Kolom praktis KP dekat as C-17",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 146,
+   "name": "Kolom praktis KP dekat as F-17",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 147,
+   "name": "Kolom praktis KP dekat as H-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 148,
+   "name": "Kolom praktis KP dekat as J-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 149,
+   "name": "Kolom praktis KP dekat as K-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 150,
+   "name": "Kolom praktis KP dekat as L-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 151,
+   "name": "Kolom praktis KP dekat as N-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 152,
+   "name": "Kolom praktis KP dekat as A-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 153,
+   "name": "Kolom praktis KP dekat as N-16",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 154,
+   "name": "Kolom praktis KP dekat as A-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 155,
+   "name": "Kolom praktis KP dekat as N-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 156,
+   "name": "Kolom praktis KP di as B-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 157,
+   "name": "Kolom praktis KP di as D-15",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 158,
+   "name": "Kolom praktis KP dekat as B-14",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 159,
+   "name": "Kolom praktis KP di as D-14",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 160,
+   "name": "Kolom praktis KP di as D-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 161,
+   "name": "Kolom praktis KP dekat as F-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 162,
+   "name": "Kolom praktis KP di as F-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 163,
+   "name": "Kolom praktis KP di as G-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 164,
+   "name": "Kolom praktis KP dekat as H-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 165,
+   "name": "Kolom praktis KP di as I-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 166,
+   "name": "Kolom praktis KP dekat as K-13",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 167,
+   "name": "Kolom praktis KP dekat as A-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 168,
+   "name": "Kolom praktis KP dekat as N-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 169,
+   "name": "Kolom praktis KP di as I-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 170,
+   "name": "Kolom praktis KP di as K-12",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 171,
+   "name": "Kolom praktis KP di as F-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 172,
+   "name": "Kolom praktis KP di as G-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 173,
+   "name": "Kolom praktis KP di as B-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 174,
+   "name": "Kolom praktis KP di as D-11",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 175,
+   "name": "Kolom praktis KP di as D-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 176,
+   "name": "Kolom praktis KP di as E-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 177,
+   "name": "Kolom praktis KP di as F-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 178,
+   "name": "Kolom praktis KP di as G-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 179,
+   "name": "Kolom praktis KP di as H-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 180,
+   "name": "Kolom praktis KP di as I-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 181,
+   "name": "Kolom praktis KP dekat as K-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 182,
+   "name": "Kolom praktis KP dekat as A-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 183,
+   "name": "Kolom praktis KP dekat as K-10",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 184,
+   "name": "Kolom praktis KP dekat as N-10",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 185,
+   "name": "Kolom praktis KP dekat as E-9",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 186,
+   "name": "Kolom praktis KP di as B-9",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 187,
+   "name": "Kolom praktis KP di as E-9",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 188,
+   "name": "Kolom praktis KP dekat as A-8",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 189,
+   "name": "Kolom praktis KP dekat as N-8",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 190,
+   "name": "Kolom praktis KP di as B-7",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 191,
+   "name": "Kolom praktis KP dekat as A-7",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 192,
+   "name": "Kolom praktis KP dekat as N-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 193,
+   "name": "Kolom praktis KP dekat as B-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 194,
+   "name": "Kolom praktis KP dekat as E-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 195,
+   "name": "Kolom praktis KP dekat as H-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 196,
+   "name": "Kolom praktis KP di as B-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 197,
+   "name": "Kolom praktis KP dekat as C-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 198,
+   "name": "Kolom praktis KP dekat as D-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 199,
+   "name": "Kolom praktis KP di as E-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 200,
+   "name": "Kolom praktis KP dekat as F-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 201,
+   "name": "Kolom praktis KP di as H-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 202,
+   "name": "Kolom praktis KP di as J-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 203,
+   "name": "Kolom praktis KP dekat as B-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 204,
+   "name": "Kolom praktis KP dekat as A-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 205,
+   "name": "Kolom praktis KP dekat as M-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 206,
+   "name": "Kolom praktis KP dekat as N-6",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 207,
+   "name": "Kolom praktis KP di as B-5",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 208,
+   "name": "Kolom praktis KP di as C-5",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 209,
+   "name": "Kolom praktis KP di as E-5",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 210,
+   "name": "Kolom praktis KP dekat as M-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 211,
+   "name": "Kolom praktis KP dekat as A-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 212,
+   "name": "Kolom praktis KP di as B-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 213,
+   "name": "Kolom praktis KP di as C-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 214,
+   "name": "Kolom praktis KP di as E-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 215,
+   "name": "Kolom praktis KP di as H-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 216,
+   "name": "Kolom praktis KP di as J-4",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 217,
+   "name": "Kolom praktis KP dekat as F-3",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 218,
+   "name": "Kolom praktis KP dekat as I-3",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 219,
+   "name": "Kolom praktis KP dekat as N-3",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 220,
+   "name": "Kolom praktis KP dekat as H-3",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 221,
+   "name": "Kolom praktis KP dekat as J-3",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 222,
+   "name": "Kolom praktis KP dekat as G-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 223,
+   "name": "Kolom praktis KP dekat as F-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 224,
+   "name": "Kolom praktis KP dekat as H-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 225,
+   "name": "Kolom praktis KP dekat as J-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 226,
+   "name": "Kolom praktis KP dekat as M-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 227,
+   "name": "Kolom praktis KP dekat as A-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 228,
+   "name": "Kolom praktis KP dekat as B-2",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,50 s.d. ±0,00"
+  },
+  {
+   "id": 229,
+   "name": "Kolom praktis KP dekat as I-2",
+   "ded": [
+    "STR-002",
+    "STR-022",
+    "STR-020"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −1,25 s.d. ±0,00"
+  },
+  {
+   "id": 230,
+   "name": "Kolom praktis KP dekat as M-1",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 231,
+   "name": "Kolom praktis KP dekat as N-1",
+   "ded": [
+    "STR-002",
+    "STR-022"
+   ],
+   "dasar": "Kolom praktis KP 120 x 120, 4D10, begel Ø8-150; letak dari denah STR-002, elevasi −0,70 s.d. ±0,00"
+  },
+  {
+   "id": 232,
+   "name": "Sloof S-1 −0,50, as A-17 s.d. N-16",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 233,
+   "name": "Sloof S-1 −0,50, as N-16 s.d. N-15",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 234,
+   "name": "Sloof S-1 −0,30, as B (15 s.d. 15)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 235,
+   "name": "Sloof S-1 −0,30, as 15 (B s.d. D)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 236,
+   "name": "Sloof S-1 −0,30, as D (15 s.d. 13)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 237,
+   "name": "Sloof S-1 −0,30, as 14 (K s.d. L)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 238,
+   "name": "Sloof S-1 −0,50, as N-15 s.d. N-12",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 239,
+   "name": "Sloof S-1 −0,30, as B (15 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 240,
+   "name": "Sloof S-1 −0,30, as 13 (D s.d. F)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 241,
+   "name": "Sloof S-1 −0,30, as 13 (F s.d. G)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 242,
+   "name": "Sloof S-1 −0,30, as 13 (G s.d. I)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 243,
+   "name": "Sloof S-1 −0,30, as K (14 s.d. 12)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 244,
+   "name": "Sloof S-1 −0,30, as I (13 s.d. 12)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 245,
+   "name": "Sloof S-1 −0,30, as D (13 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 246,
+   "name": "Sloof S-1 −0,30, as F (13 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 247,
+   "name": "Sloof S-1 −0,30, as G (13 s.d. 11)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 248,
+   "name": "Sloof S-1 −0,30, as L (14 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 249,
+   "name": "Sloof S-1 −0,30, as 12 (I s.d. K)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 250,
+   "name": "Sloof S-1 −0,30, as 11 (B s.d. D)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 251,
+   "name": "Sloof S-1 −0,30, as 11 (F s.d. G)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 252,
+   "name": "Sloof S-1 −0,30, as I (12 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 253,
+   "name": "Sloof S-1 −0,30, as K (12 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 254,
+   "name": "Sloof S-1 −0,30, as D (11 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 255,
+   "name": "Sloof S-1 −0,30, as F (11 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 256,
+   "name": "Sloof S-1 −0,30, as G (11 s.d. 10)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 257,
+   "name": "Sloof S-1 −0,30, as 10 (D s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 258,
+   "name": "Sloof S-1 −0,30, as 10 (E s.d. F)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 259,
+   "name": "Sloof S-1 −0,30, as 10 (G s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 260,
+   "name": "Sloof S-1 −0,30, as 10 (H s.d. I)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 261,
+   "name": "Sloof S-1 −0,30, as 10 (I s.d. K)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 262,
+   "name": "Sloof S-1 −0,30, as 10 (K s.d. K)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 263,
+   "name": "Sloof S-1 −0,30, as 10 (K s.d. L)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 264,
+   "name": "Sloof S-1 −0,30, as B (11 s.d. 9)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 265,
+   "name": "Sloof S-1 −0,30, as K-10 s.d. K-9",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 266,
+   "name": "Sloof S-1 −0,30, as E (10 s.d. 9)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 267,
+   "name": "Sloof S-1 −0,30, as L (10 s.d. 8)",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 268,
+   "name": "Sloof S-1 −0,50, as A (17 s.d. 2)",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 269,
+   "name": "Sloof S-1 −0,30, as 9 (B s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 270,
+   "name": "Sloof S-1 −0,30, as E (9 s.d. 7)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 271,
+   "name": "Sloof S-1 −0,50, as N-12 s.d. N-6",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 272,
+   "name": "Sloof S-1 −0,30, as H (10 s.d. 6)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 273,
+   "name": "Sloof S-1 −0,30, as 7 (B s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 274,
+   "name": "Sloof S-1 −0,30, as B (7 s.d. 6)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 275,
+   "name": "Sloof S-1 −0,30, as E (7 s.d. 6)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 276,
+   "name": "Sloof S-1 −0,30, as 6 (B s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 277,
+   "name": "Sloof S-1 −0,30, as 6 (E s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 278,
+   "name": "Sloof S-1 −0,30, as 6 (H s.d. J)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 279,
+   "name": "Sloof S-1 −0,30, as B (6 s.d. 5)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 280,
+   "name": "Sloof S-1 −0,30, as E (6 s.d. 5)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 281,
+   "name": "Sloof S-1 −0,30, as H (6 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 282,
+   "name": "Sloof S-1 −0,30, as J (6 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 283,
+   "name": "Sloof S-1 −0,30, as 5 (B s.d. C)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 284,
+   "name": "Sloof S-1 −0,30, as 5 (C s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 285,
+   "name": "Sloof S-1 −0,50, as M (6 s.d. 4)",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 286,
+   "name": "Sloof S-1 −0,30, as B (5 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 287,
+   "name": "Sloof S-1 −0,30, as C (5 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 288,
+   "name": "Sloof S-1 −0,30, as E (5 s.d. 4)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 289,
+   "name": "Sloof S-1 −0,50, as N-6 s.d. N-3",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 290,
+   "name": "Sloof S-1 −0,30, as 4 (B s.d. C)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 291,
+   "name": "Sloof S-1 −0,30, as 4 (C s.d. E)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 292,
+   "name": "Sloof S-1 −0,30, as 4 (E s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 293,
+   "name": "Sloof S-1 −0,30, as 4 (H s.d. J)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 294,
+   "name": "Sloof S-1 −0,50, as M-4 s.d. N-3",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 295,
+   "name": "Sloof S-1 −0,30, as H (4 s.d. 3)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 296,
+   "name": "Sloof S-1 −0,30, as J (4 s.d. 3)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 297,
+   "name": "Sloof S-1 −0,30, as 3 (F s.d. H)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 298,
+   "name": "Sloof S-1 −0,30, as 3 (H s.d. J)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 299,
+   "name": "Sloof S-1 −0,30, as F (3 s.d. 2)",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 300,
+   "name": "Sloof S-1 −0,30, as H (3 s.d. 2)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 301,
+   "name": "Sloof S-1 −0,30, as J (3 s.d. 2)",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 302,
+   "name": "Sloof S-1 −0,50, as M (4 s.d. 1)",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 303,
+   "name": "Sloof S-1 −0,30, as F-2 s.d. G-2",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 304,
+   "name": "Sloof S-1 −0,30, as H-2 s.d. J-2",
+   "ded": [
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-005, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 305,
+   "name": "Sloof S-1 −0,30, as A-2 s.d. F-2",
+   "ded": [
+    "STR-004",
+    "STR-005",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,50 s.d. −0,30"
+  },
+  {
+   "id": 306,
+   "name": "Sloof S-1 −0,50, as N-3 s.d. N-1",
+   "ded": [
+    "STR-004",
+    "STR-022"
+   ],
+   "dasar": "Sloof S-1 120 x 200, 2D10 atas + 2D10 bawah, begel Ø8-150; letak dari denah STR-004, elevasi −0,70 s.d. −0,50"
+  },
+  {
+   "id": 307,
+   "name": "Pondasi batu kali P-1, as 15 (B s.d. D)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 308,
+   "name": "Pondasi batu kali P-1, as D (15 s.d. 13)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 309,
+   "name": "Pondasi batu kali P-1, as 14 (K s.d. L)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 310,
+   "name": "Pondasi batu kali P-1, as 13 (D s.d. F)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 311,
+   "name": "Pondasi batu kali P-1, as 13 (F s.d. G)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 312,
+   "name": "Pondasi batu kali P-1, as 13 (G s.d. I)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 313,
+   "name": "Pondasi batu kali P-1, as K (14 s.d. 12)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 314,
+   "name": "Pondasi batu kali P-1, as I (13 s.d. 12)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 315,
+   "name": "Pondasi batu kali P-1, as F (13 s.d. 11)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 316,
+   "name": "Pondasi batu kali P-1, as G (13 s.d. 11)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 317,
+   "name": "Pondasi batu kali P-1, as L (14 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 318,
+   "name": "Pondasi batu kali P-1, as 12 (I s.d. K)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 319,
+   "name": "Pondasi batu kali P-1, as D (13 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 320,
+   "name": "Pondasi batu kali P-1, as 11 (F s.d. G)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 321,
+   "name": "Pondasi batu kali P-1, as B (15 s.d. 9)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 322,
+   "name": "Pondasi batu kali P-1, as I (12 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 323,
+   "name": "Pondasi batu kali P-1, as K (12 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 324,
+   "name": "Pondasi batu kali P-1, as F (11 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 325,
+   "name": "Pondasi batu kali P-1, as G (11 s.d. 10)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 326,
+   "name": "Pondasi batu kali P-1, as 10 (D s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 327,
+   "name": "Pondasi batu kali P-1, as 10 (E s.d. F)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 328,
+   "name": "Pondasi batu kali P-1, as 10 (G s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 329,
+   "name": "Pondasi batu kali P-1, as 10 (H s.d. I)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 330,
+   "name": "Pondasi batu kali P-1, as 10 (I s.d. K)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 331,
+   "name": "Pondasi batu kali P-1, as 10 (K s.d. L)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 332,
+   "name": "Pondasi batu kali P-1, as H (10 s.d. 9)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 333,
+   "name": "Pondasi batu kali P-1, as E (10 s.d. 9)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 334,
+   "name": "Pondasi batu kali P-1, as H-9 s.d. J-9",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 335,
+   "name": "Pondasi batu kali P-1, as L (10 s.d. 8)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 336,
+   "name": "Pondasi batu kali P-1, as 9 (B s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 337,
+   "name": "Pondasi batu kali P-1, as H (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 338,
+   "name": "Pondasi batu kali P-1, as J (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 339,
+   "name": "Pondasi batu kali P-1, as B (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 340,
+   "name": "Pondasi batu kali P-1, as E (9 s.d. 7)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 341,
+   "name": "Pondasi batu kali P-1, as 7 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 342,
+   "name": "Pondasi batu kali P-1, as 7 (B s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 343,
+   "name": "Pondasi batu kali P-1, as H (7 s.d. 6)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 344,
+   "name": "Pondasi batu kali P-1, as B (7 s.d. 6)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 345,
+   "name": "Pondasi batu kali P-1, as E (7 s.d. 6)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 346,
+   "name": "Pondasi batu kali P-1, as 6 (B s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 347,
+   "name": "Pondasi batu kali P-1, as 6 (E s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 348,
+   "name": "Pondasi batu kali P-1, as 6 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 349,
+   "name": "Pondasi batu kali P-1, as B (6 s.d. 5)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 350,
+   "name": "Pondasi batu kali P-1, as E (6 s.d. 5)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 351,
+   "name": "Pondasi batu kali P-1, as H (6 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 352,
+   "name": "Pondasi batu kali P-1, as J (6 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 353,
+   "name": "Pondasi batu kali P-1, as M (6 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 354,
+   "name": "Pondasi batu kali P-1, as 5 (B s.d. C)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 355,
+   "name": "Pondasi batu kali P-1, as 5 (C s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 356,
+   "name": "Pondasi batu kali P-1, as B (5 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 357,
+   "name": "Pondasi batu kali P-1, as C (5 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 358,
+   "name": "Pondasi batu kali P-1, as E (5 s.d. 4)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 359,
+   "name": "Pondasi batu kali P-1, as 4 (B s.d. C)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 360,
+   "name": "Pondasi batu kali P-1, as 4 (C s.d. E)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 361,
+   "name": "Pondasi batu kali P-1, as 4 (E s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 362,
+   "name": "Pondasi batu kali P-1, as 4 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 363,
+   "name": "Pondasi batu kali P-1, as M-4 s.d. N-3",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 364,
+   "name": "Pondasi batu kali P-1, as 3 (F s.d. H)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 365,
+   "name": "Pondasi batu kali P-1, as 3 (H s.d. J)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 366,
+   "name": "Pondasi batu kali P-1, as F-3 s.d. F-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 367,
+   "name": "Pondasi batu kali P-1, as H (3 s.d. 2)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 368,
+   "name": "Pondasi batu kali P-1, as J (3 s.d. 2)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 369,
+   "name": "Pondasi batu kali P-1, as M (4 s.d. 1)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 370,
+   "name": "Pondasi batu kali P-1, as F-2 s.d. G-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 371,
+   "name": "Pondasi batu kali P-1, as H-2 s.d. J-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 372,
+   "name": "Pondasi batu kali P-1, as B-2 s.d. F-2",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-1 atas 250, bawah 600, tinggi 600, dua sisi miring; letak dari denah STR-003, elevasi −1,10 s.d. −0,50"
+  },
+  {
+   "id": 373,
+   "name": "Pondasi batu kali P-2, as A-17 s.d. N-16",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 374,
+   "name": "Pondasi batu kali P-2, as N-16 s.d. N-3",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 375,
+   "name": "Pondasi batu kali P-2, as A (17 s.d. 2)",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 376,
+   "name": "Pondasi batu kali P-2, as N-3 s.d. N-1",
+   "ded": [
+    "STR-003",
+    "STR-021"
+   ],
+   "dasar": "Pondasi batu kali P-2 (tepi tapak) atas 250, bawah 600, tinggi 600, satu sisi tegak di tepi tapak; letak dari denah STR-003, elevasi −1,30 s.d. −0,70"
+  },
+  {
+   "id": 377,
+   "name": "Lampu downlight outbow DL-01, SELASAR UTARA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR UTARA (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20)"
+  },
+  {
+   "id": 378,
+   "name": "Lampu downlight outbow DL-02, SELASAR UTARA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR UTARA (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20)"
+  },
+  {
+   "id": 379,
+   "name": "Lampu downlight outbow DL-03, SELASAR UTARA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3504 mm dari lantai SELASAR UTARA (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20)"
+  },
+  {
+   "id": 380,
+   "name": "Lampu LED strip dalam ruang LED-01, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 2000 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00.)"
+  },
+  {
+   "id": 381,
+   "name": "Saklar ganda S2-01, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai KANTOR (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 382,
+   "name": "Lampu LED strip dalam ruang LED-02, R. TIDUR 1",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3829 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,83 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00.)"
+  },
+  {
+   "id": 383,
+   "name": "Lampu LED strip dalam ruang LED-03, R. TIDUR 2",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3808 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,81 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00.)"
+  },
+  {
+   "id": 384,
+   "name": "Saklar tunggal S1-01, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai KANTOR (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 385,
+   "name": "Lampu downlight outbow DL-04, LAUNDRY",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3985 mm dari lantai LAUNDRY (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,89 di titik ini, dikurangi lantai LAUNDRY −0,10)"
+  },
+  {
+   "id": 386,
+   "name": "Lampu downlight outbow DL-05, TOILET ANAK",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4128 mm dari lantai TOILET ANAK (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,08 di titik ini, dikurangi lantai TOILET ANAK −0,05)"
+  },
+  {
+   "id": 387,
+   "name": "Lampu downlight outbow DL-06, TERAS KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3306 mm dari lantai TERAS KANTOR (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TERAS KANTOR −0,10)"
+  },
+  {
+   "id": 388,
+   "name": "Lampu LED strip dalam ruang LED-04, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 2000 mm (Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 1500 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00.)"
+  },
+  {
+   "id": 389,
+   "name": "Lampu downlight outbow DL-07, R. TIDUR 1",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4314 mm dari lantai R. TIDUR 1 (plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,31 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00)"
+  },
+  {
+   "id": 390,
+   "name": "Lampu downlight outbow DL-08, R. TIDUR 2",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3805 mm dari lantai R. TIDUR 2 (plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,80 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00)"
+  },
+  {
+   "id": 391,
+   "name": "Saklar tunggal S1-02, TOILET KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai TOILET KANTOR (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 392,
+   "name": "Saklar ganda S2-02, R. TIDUR 1",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai R. TIDUR 1 (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 393,
+   "name": "Saklar tunggal S1-03, LOBI",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai LOBI (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 394,
+   "name": "Saklar ganda S2-03, R. TIDUR 2",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai R. TIDUR 2 (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 395,
+   "name": "Lampu sorot LED SP-01, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 2000 mm dari lantai KANTOR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00)"
+  },
+  {
+   "id": 396,
+   "name": "Lampu sorot LED SP-02, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 2000 mm dari lantai KANTOR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00)"
+  },
+  {
+   "id": 397,
+   "name": "Lampu sorot LED SP-03, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 2000 mm dari lantai KANTOR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00)"
+  },
+  {
+   "id": 398,
+   "name": "Lampu sorot LED SP-04, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 2000 mm dari lantai KANTOR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00)"
+  },
+  {
+   "id": 399,
+   "name": "Lampu sorot LED SP-05, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 2000 mm dari lantai KANTOR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00)"
+  },
+  {
+   "id": 400,
+   "name": "Lampu sorot LED SP-06, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 2000 mm dari lantai KANTOR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00)"
+  },
+  {
+   "id": 401,
+   "name": "Lampu downlight outbow DL-09, TOILET KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3356 mm dari lantai TOILET KANTOR (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TOILET KANTOR −0,15)"
+  },
+  {
+   "id": 402,
+   "name": "Saklar ganda S2-04, KANTOR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai KANTOR (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 403,
+   "name": "Saklar ganda S2-05, LAUNDRY",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai LAUNDRY (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 404,
+   "name": "Lampu downlight outbow DL-10, SELASAR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4087 mm dari lantai SELASAR (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,59 di titik ini, dikurangi lantai SELASAR −0,50)"
+  },
+  {
+   "id": 405,
+   "name": "Lampu downlight outbow DL-11, SELASAR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 2500 mm dari lantai SELASAR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai SELASAR −0,50)"
+  },
+  {
+   "id": 406,
+   "name": "Lampu downlight outbow DL-12, SELASAR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 2500 mm dari lantai SELASAR (label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai SELASAR −0,50)"
+  },
+  {
+   "id": 407,
+   "name": "Lampu downlight outbow DL-13, DAPUR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4149 mm dari lantai DAPUR (plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00)"
+  },
+  {
+   "id": 408,
+   "name": "Saklar ganda S2-06, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai R. KELUARGA + MAKAN (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 409,
+   "name": "Saklar ganda S2-07, DAPUR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai DAPUR (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 410,
+   "name": "Saklar ganda S2-08, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai R. KELUARGA + MAKAN (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 411,
+   "name": "Lampu LED strip dalam ruang LED-05, MUSHOLA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3498 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
+  },
+  {
+   "id": 412,
+   "name": "Lampu LED strip dalam ruang LED-06, DAPUR",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 4149 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00.)"
+  },
+  {
+   "id": 413,
+   "name": "Saklar tunggal S1-04, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai R. KELUARGA + MAKAN (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 414,
+   "name": "Lampu sorot LED SP-07, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 415,
+   "name": "Lampu sorot LED SP-08, KOLAM",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 650 mm (Usulan, bukan dari DED: lampu sorot di pot pohon di tengah kolam (lingkaran AR-101). Muka tanah pot tidak ada di DED; dipakai datum TAMAN −0,35 (potongan AR-301), 650 mm di atas dasar kolam −1,00.)"
+  },
+  {
+   "id": 416,
+   "name": "Lampu gantung HL-01, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 417,
+   "name": "Lampu sorot LED SP-09, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 418,
+   "name": "Lampu gantung HL-02, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 419,
+   "name": "Lampu downlight outbow DL-14, MUSHOLA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3499 mm dari lantai MUSHOLA (plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10)"
+  },
+  {
+   "id": 420,
+   "name": "Lampu LED strip dalam ruang LED-07, MUSHOLA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3190 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,29 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
+  },
+  {
+   "id": 421,
+   "name": "Lampu downlight outbow DL-15, R. TRANSIT",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4249 mm dari lantai R. TRANSIT (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai R. TRANSIT −0,10)"
+  },
+  {
+   "id": 422,
+   "name": "Lampu gantung HL-03, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu gantung; letak dari denah EL-101; tinggi 4663 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 423,
+   "name": "Lampu sorot LED SP-10, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 424,
+   "name": "Lampu sorot LED SP-11, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4458 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 425,
+   "name": "Saklar ganda S2-09, MUSHOLA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai MUSHOLA (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 426,
+   "name": "Lampu LED strip dalam ruang LED-08, MUSHOLA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3498 mm (Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 431 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.)"
+  },
+  {
+   "id": 427,
+   "name": "Lampu downlight outbow DL-16, R. TIDUR UTAMA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3680 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+  },
+  {
+   "id": 428,
+   "name": "Lampu downlight outbow DL-17, R. TIDUR UTAMA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4619 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,62 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+  },
+  {
+   "id": 429,
+   "name": "Lampu LED strip luar ruang LEDX-01, SELASAR -0.20",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip luar ruang 5 W per meter dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 300 mm (Usulan, bukan dari DED: strip LED luar dengan housing di kaki dinding taman, 300 mm dari muka tanah, menyinari dinding. DED tidak menulis tingginya.)"
+  },
+  {
+   "id": 430,
+   "name": "Lampu downlight outbow DL-18, SELASAR ±0.00",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
+  },
+  {
+   "id": 431,
+   "name": "Lampu LED strip dalam ruang LED-09, R. TIDUR UTAMA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3442 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,44 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00.)"
+  },
+  {
+   "id": 432,
+   "name": "Saklar ganda S2-10, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai R. KELUARGA + MAKAN (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 433,
+   "name": "Lampu sorot LED SP-12, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 434,
+   "name": "Lampu sorot LED SP-13, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 435,
+   "name": "Lampu sorot LED SP-14, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 436,
+   "name": "Lampu sorot LED SP-15, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi 4343 mm dari lantai R. KELUARGA + MAKAN (plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00)"
+  },
+  {
+   "id": 437,
+   "name": "Lampu downlight outbow DL-19, SELASAR ±0.00",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
+  },
+  {
+   "id": 438,
+   "name": "Saklar ganda S2-11, R. TIDUR UTAMA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai R. TIDUR UTAMA (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 439,
+   "name": "Saklar ganda S2-12, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai R. KELUARGA + MAKAN (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 440,
+   "name": "Lampu downlight outbow DL-20, SELASAR ±0.00",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3795 mm dari lantai SELASAR ±0.00 (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00)"
+  },
+  {
+   "id": 441,
+   "name": "Lampu downlight outbow DL-21, R. TIDUR UTAMA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3680 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+  },
+  {
+   "id": 442,
+   "name": "Lampu downlight outbow DL-22, R. TIDUR UTAMA",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 4055 mm dari lantai R. TIDUR UTAMA (plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,05 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00)"
+  },
+  {
+   "id": 443,
+   "name": "Kotak MCB MCB-01, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Kotak MCB; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 1600 mm (Usulan, bukan dari DED: tengah kotak MCB 1600 mm dari lantai, sejajar kWh meter, terjangkau tangan tanpa tangga.)"
+  },
+  {
+   "id": 444,
+   "name": "Saklar tunggal S1-05, WALK-IN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai WALK-IN (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 445,
+   "name": "Lampu downlight outbow DL-23, OPEN SPACE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+  },
+  {
+   "id": 446,
+   "name": "Lampu downlight outbow DL-24, OPEN SPACE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+  },
+  {
+   "id": 447,
+   "name": "Lampu downlight outbow DL-25, KAMAR TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3682 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,78 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+  },
+  {
+   "id": 448,
+   "name": "Lampu downlight outbow DL-26, KAMAR TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3327 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,43 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+  },
+  {
+   "id": 449,
+   "name": "Lampu downlight outbow DL-27, WALK-IN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3721 mm dari lantai WALK-IN (plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,72 di titik ini, dikurangi lantai WALK-IN ±0,00)"
+  },
+  {
+   "id": 450,
+   "name": "Saklar ganda S2-13, KAMAR TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai KAMAR TAMU (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 451,
+   "name": "Saklar tunggal S1-06, WALK-IN",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai WALK-IN (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 452,
+   "name": "Lampu LED strip dalam ruang LED-10, KAMAR TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 3203 mm (Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,30 di titik ini, dikurangi lantai KAMAR TAMU +0,10.)"
+  },
+  {
+   "id": 453,
+   "name": "Lampu downlight outbow DL-28, TOILET",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3430 mm dari lantai TOILET (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,33 di titik ini, dikurangi lantai TOILET −0,10)"
+  },
+  {
+   "id": 454,
+   "name": "Lampu downlight outbow DL-29, TOILET TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3415 mm dari lantai TOILET TAMU (plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,32 di titik ini, dikurangi lantai TOILET TAMU −0,10)"
+  },
+  {
+   "id": 455,
+   "name": "Lampu downlight outbow DL-30, KAMAR TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3145 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+  },
+  {
+   "id": 456,
+   "name": "Lampu downlight outbow DL-31, KAMAR TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3145 mm dari lantai KAMAR TAMU (plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10)"
+  },
+  {
+   "id": 457,
+   "name": "Lampu downlight outbow DL-32, OPEN SPACE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3114 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+  },
+  {
+   "id": 458,
+   "name": "Lampu downlight outbow DL-33, OPEN SPACE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 3114 mm dari lantai OPEN SPACE (plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10)"
+  },
+  {
+   "id": 459,
+   "name": "Saklar tunggal S1-07, TOILET TAMU",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai TOILET TAMU (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 460,
+   "name": "Saklar ganda S2-14, OPEN SPACE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai OPEN SPACE (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 461,
+   "name": "Lampu downlight outbow DL-34, TERAS",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 2400 mm dari lantai TERAS (label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai TERAS ±0,00)"
+  },
+  {
+   "id": 462,
+   "name": "Lampu downlight outbow DL-35, VESTIBULE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 2450 mm dari lantai VESTIBULE (label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai VESTIBULE −0,05)"
+  },
+  {
+   "id": 463,
+   "name": "Lampu LED strip luar ruang LEDX-02, TAMAN MIRING",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip luar ruang 5 W per meter dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 300 mm (Usulan, bukan dari DED: strip LED luar dengan housing di kaki dinding taman, 300 mm dari muka tanah, menyinari dinding. DED tidak menulis tingginya.)"
+  },
+  {
+   "id": 464,
+   "name": "Saklar ganda S2-15, VESTIBULE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai VESTIBULE (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 465,
+   "name": "Kotak panel PB-01, VESTIBULE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Kotak panel; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 1600 mm (Usulan, bukan dari DED: tengah kotak panel 1600 mm dari lantai, sejajar kWh meter dan MCB.)"
+  },
+  {
+   "id": 466,
+   "name": "kWh meter PLN KWH-01, VESTIBULE",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "kWh meter PLN; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 1600 mm (Usulan, bukan dari DED: tengah kotak kWh meter 1600 mm dari lantai, supaya angka meter terbaca petugas PLN tanpa tangga (praktik umum 1500 sampai 1800 mm). Pastikan ke PLN atau arsitek.)"
+  },
+  {
+   "id": 467,
+   "name": "Saklar tunggal S1-08, GUDANG",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar tunggal; letak dari denah EL-101; tinggi 1500 mm dari lantai GUDANG (legenda EL-101: single switch (+1500 mm ))"
+  },
+  {
+   "id": 468,
+   "name": "Lampu downlight outbow DL-36, CARPORT",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 2600 mm dari lantai CARPORT (label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai CARPORT −0,20)"
+  },
+  {
+   "id": 469,
+   "name": "Lampu downlight outbow DL-37, CARPORT",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 2600 mm dari lantai CARPORT (label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai CARPORT −0,20)"
+  },
+  {
+   "id": 470,
+   "name": "Saklar ganda S2-16, TERAS",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Saklar ganda; letak dari denah EL-101; tinggi 1500 mm dari lantai TERAS (legenda EL-101: double switch (+1500 mm))"
+  },
+  {
+   "id": 471,
+   "name": "Lampu downlight outbow DL-38, GUDANG",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu downlight outbow 12 W; letak dari denah EL-101; tinggi 2300 mm dari lantai GUDANG (label plafon AR-401 'GUDANG CFL +2.40' (elevasi +2,40) dikurangi lantai GUDANG +0,10)"
+  },
+  {
+   "id": 472,
+   "name": "Lampu LED strip luar ruang LEDX-03, TAMAN MIRING",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu LED strip luar ruang 5 W per meter dengan housing; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 300 mm (Usulan, bukan dari DED: strip LED luar dengan housing di kaki dinding taman, 300 mm dari muka tanah, menyinari dinding. DED tidak menulis tingginya.)"
+  },
+  {
+   "id": 473,
+   "name": "Lampu sorot LED SP-16, TAMAN MIRING",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (Usulan, bukan dari DED: simbol lampu sorot ada di bidang taman di dekat pohon, dibaca sebagai lampu sorot tanam di tanah yang menyorot pohon (tinggi 0 dari muka tanah).)"
+  },
+  {
+   "id": 474,
+   "name": "Lampu sorot LED SP-17, TAMAN MIRING",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (Usulan, bukan dari DED: simbol lampu sorot ada di bidang taman di dekat pohon, dibaca sebagai lampu sorot tanam di tanah yang menyorot pohon (tinggi 0 dari muka tanah).)"
+  },
+  {
+   "id": 475,
+   "name": "Lampu sorot LED SP-18, TAMAN MIRING",
+   "ded": [
+    "EL-101"
+   ],
+   "dasar": "Lampu sorot LED 6 W warna kuning hangat; letak dari denah EL-101; tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (Usulan, bukan dari DED: simbol lampu sorot ada di bidang taman di dekat pohon, dibaca sebagai lampu sorot tanam di tanah yang menyorot pohon (tinggi 0 dari muka tanah).)"
+  },
+  {
+   "id": 476,
+   "name": "Stop kontak dinding KK-01, KANTOR",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai KANTOR (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 477,
+   "name": "Stop kontak dinding KK-02, KANTOR",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai KANTOR (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 478,
+   "name": "Stop kontak dinding KK-03, KANTOR",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai KANTOR (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 479,
+   "name": "Stop kontak dinding ganda KK2-01, LAUNDRY",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 1200 mm dari lantai LAUNDRY (label denah EL-201: + 120cm)"
+  },
+  {
+   "id": 480,
+   "name": "Stop kontak dinding KK-04, R. TIDUR 1",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai R. TIDUR 1 (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 481,
+   "name": "Stop kontak dinding KK-05, R. TIDUR 2",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai R. TIDUR 2 (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 482,
+   "name": "Stop kontak dinding KK-06, KANTOR",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai KANTOR (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 483,
+   "name": "Stop kontak dinding KK-07, R. TIDUR 1",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai R. TIDUR 1 (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 484,
+   "name": "Stop kontak dinding KK-08, R. TIDUR 2",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai R. TIDUR 2 (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 485,
+   "name": "Stop kontak tahan cuaca KKW-01, SELASAR",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak tahan cuaca; letak dari denah EL-201; tinggi 400 mm dari lantai SELASAR (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 486,
+   "name": "Stop kontak tahan cuaca KKW-02, SELASAR",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak tahan cuaca; letak dari denah EL-201; tinggi 400 mm dari lantai SELASAR (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 487,
+   "name": "Stop kontak dinding ganda KK2-02, DAPUR",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 900 mm dari lantai DAPUR (label denah EL-201: + 90cm)"
+  },
+  {
+   "id": 488,
+   "name": "Stop kontak dinding ganda KK2-03, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 1200 mm dari lantai R. KELUARGA + MAKAN (label denah EL-201: + 120cm)"
+  },
+  {
+   "id": 489,
+   "name": "Stop kontak dinding KK-09, MUSHOLA",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai MUSHOLA (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 490,
+   "name": "Stop kontak dinding ganda KK2-04, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 900 mm dari lantai R. KELUARGA + MAKAN (label denah EL-201: + 90cm)"
+  },
+  {
+   "id": 491,
+   "name": "Stop kontak dinding KK-10, R. TIDUR UTAMA",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai R. TIDUR UTAMA (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 492,
+   "name": "Stop kontak dinding KK-11, R. TIDUR UTAMA",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai R. TIDUR UTAMA (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 493,
+   "name": "Stop kontak TV KKTV-01, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak TV; letak dari denah EL-201; tinggi 800 mm dari lantai R. KELUARGA + MAKAN (label denah EL-201: + 80cm)"
+  },
+  {
+   "id": 494,
+   "name": "Stop kontak dinding ganda KK2-05, R. KELUARGA + MAKAN",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 400 mm dari lantai R. KELUARGA + MAKAN (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 495,
+   "name": "Stop kontak dinding ganda KK2-06, WALK-IN",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 900 mm dari lantai WALK-IN (label denah EL-201: + 90cm)"
+  },
+  {
+   "id": 496,
+   "name": "Stop kontak tahan cuaca KKW-03, CARPORT",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak tahan cuaca; letak dari denah EL-201; tinggi 400 mm dari lantai CARPORT (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 497,
+   "name": "Stop kontak dinding KK-12, KAMAR TAMU",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai KAMAR TAMU (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 498,
+   "name": "Stop kontak dinding ganda KK2-07, OPEN SPACE",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 400 mm dari lantai OPEN SPACE (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 499,
+   "name": "Stop kontak dinding KK-13, KAMAR TAMU",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding; letak dari denah EL-201; tinggi 400 mm dari lantai KAMAR TAMU (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 500,
+   "name": "Stop kontak tahan cuaca KKW-04, CARPORT",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak tahan cuaca; letak dari denah EL-201; tinggi 400 mm dari lantai CARPORT (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 501,
+   "name": "Stop kontak dinding ganda KK2-08, GUDANG",
+   "ded": [
+    "EL-201"
+   ],
+   "dasar": "Stop kontak dinding ganda; letak dari denah EL-201; tinggi 400 mm dari lantai GUDANG (label denah EL-201: + 40cm)"
+  },
+  {
+   "id": 502,
+   "name": "Stop kontak tahan cuaca KKW-05, DAK TOREN",
+   "ded": [
+    "EL-202",
+    "AR-102"
+   ],
+   "dasar": "Stop kontak tahan cuaca; letak dari denah EL-202; tinggi 200 mm dari lantai DAK TOREN (lantai dak atap kantor) (label denah EL-202: + 20cm)"
+  },
+  {
+   "id": 503,
+   "name": "Kloset CL-A1, TOILET ANAK",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kloset, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 504,
+   "name": "Kloset CL-A2, TOILET KANTOR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kloset, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 505,
+   "name": "Kloset CL-A3, TOILET",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kloset, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 506,
+   "name": "Kloset CL-A4, TOILET TAMU",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kloset, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 200 mm (stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 507,
+   "name": "Kloset CL-K1, TOILET ANAK",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "Kloset, air kotor; letak dari denah PL-301; tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 508,
+   "name": "Kloset CL-K2, TOILET KANTOR",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "Kloset, air kotor; letak dari denah PL-301; tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 509,
+   "name": "Kloset CL-K3, TOILET",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "Kloset, air kotor; letak dari denah PL-301; tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 510,
+   "name": "Kloset CL-K4, TOILET TAMU",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "Kloset, air kotor; letak dari denah PL-301; tinggi tidak tertulis di DED, 3D memakai usulan 0 mm (lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 511,
+   "name": "Floor drain FD-B1, SHOWER TOILET ANAK",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Floor drain, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai SHOWER TOILET ANAK (rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906)"
+  },
+  {
+   "id": 512,
+   "name": "Floor drain FD-B2, SHOWER TOILET KANTOR",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Floor drain, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai SHOWER TOILET KANTOR (rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906)"
+  },
+  {
+   "id": 513,
+   "name": "Floor drain FD-B3, SHOWER TOILET TAMU",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Floor drain, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai SHOWER TOILET TAMU (rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906)"
+  },
+  {
+   "id": 514,
+   "name": "Floor drain FD-B4, SHOWER TOILET",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Floor drain, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai SHOWER TOILET (rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906)"
+  },
+  {
+   "id": 515,
+   "name": "Kran KR-A1, TAMAN",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 516,
+   "name": "Kran KR-A2, LAUNDRY",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 517,
+   "name": "Kran KR-A3, TAMAN DALAM",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 518,
+   "name": "Kran KR-A4, SHOWER TOILET KANTOR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 519,
+   "name": "Kran KR-A5, CARPORT",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 520,
+   "name": "Kran KR-A6, CARPORT",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 521,
+   "name": "Kran KR-A7, TAMAN",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 522,
+   "name": "Kran KR-A8, TERAS TENGAH",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 600 mm (kran taman di tiang pipa, umum 600 mm di atas tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 523,
+   "name": "Pompa P-A1, TAMAN",
+   "ded": [
+    "PL-103"
+   ],
+   "dasar": "Pompa, air bersih; letak dari denah PL-103; tinggi di muka lantai atau tanah"
+  },
+  {
+   "id": 524,
+   "name": "Kitchen zink KZ-A1, DAPUR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kitchen zink, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di dalam kabinet bawah meja dapur, 500 mm di atas lantai (umum); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 525,
+   "name": "Kitchen zink KZ-A2, R. KELUARGA + MAKAN",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Kitchen zink, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di dalam kabinet bawah meja dapur, 500 mm di atas lantai (umum); bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 526,
+   "name": "Kitchen zink KZ-B1, DAPUR",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Kitchen zink, air bekas; letak dari denah PL-201; tinggi tidak tertulis di DED, 3D memakai usulan 450 mm (lubang buang bak cuci piring umum 450 mm di atas lantai; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 527,
+   "name": "Kitchen zink KZ-B2, R. KELUARGA + MAKAN",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Kitchen zink, air bekas; letak dari denah PL-201; tinggi tidak tertulis di DED, 3D memakai usulan 450 mm (lubang buang bak cuci piring umum 450 mm di atas lantai; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 528,
+   "name": "Shower SW-A1, SHOWER TOILET ANAK",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Shower, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 1050 mm (toilet anak (AR-905/906) tidak diberi angka; dipakai 1.050 seperti toilet tamu dan utama)"
+  },
+  {
+   "id": 529,
+   "name": "Shower SW-A2, SHOWER TOILET TAMU",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Shower, air bersih; letak dari denah PL-101; tinggi 1050 mm dari lantai SHOWER TOILET TAMU (AR-901 potongan A dan AR-902 potongan C: kran shower 1.050 mm di atas lantai shower FFL −0,15)"
+  },
+  {
+   "id": 530,
+   "name": "Shower SW-A3, SHOWER TOILET",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Shower, air bersih; letak dari denah PL-101; tinggi 1050 mm dari lantai SHOWER TOILET (AR-903 potongan: 1.050 mm di atas lantai shower FFL −0,15 (sama dengan dasar ceruk dinding))"
+  },
+  {
+   "id": 531,
+   "name": "Jet washer JW-A1, TOILET ANAK",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Jet washer, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 532,
+   "name": "Jet washer JW-A2, TOILET KANTOR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Jet washer, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 533,
+   "name": "Jet washer JW-A3, TOILET",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Jet washer, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 534,
+   "name": "Jet washer JW-A4, TOILET TAMU",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Jet washer, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 500 mm (di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 535,
+   "name": "Booster (pompa dorong) B-A1, DAK TOREN",
+   "ded": [
+    "PL-102",
+    "PL-103"
+   ],
+   "dasar": "Booster (pompa dorong), air bersih; letak dari denah PL-102; tinggi tidak tertulis di DED, 3D memakai usulan 150 mm (titik tengah pompa yang berdiri di dak; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 536,
+   "name": "Roof drain RD-H1, DAK TOREN",
+   "ded": [
+    "PL-402"
+   ],
+   "dasar": "Roof drain, air hujan; letak dari denah PL-402; tinggi 0 mm dari lantai DAK TOREN (lubang di permukaan dak (denah PL-402))"
+  },
+  {
+   "id": 537,
+   "name": "Roof drain RD-H2, DAK TOREN",
+   "ded": [
+    "PL-402"
+   ],
+   "dasar": "Roof drain, air hujan; letak dari denah PL-402; tinggi 0 mm dari lantai DAK TOREN (lubang di permukaan dak (denah PL-402))"
+  },
+  {
+   "id": 538,
+   "name": "Roof drain RD-H3, DAK ATAP",
+   "ded": [
+    "PL-402",
+    "PL-403"
+   ],
+   "dasar": "Roof drain, air hujan; letak dari denah PL-402; tinggi 0 mm dari lantai DAK ATAP (lubang di permukaan dak (denah PL-402))"
+  },
+  {
+   "id": 539,
+   "name": "Roof drain RD-H4, DAK ATAP",
+   "ded": [
+    "PL-402",
+    "PL-403"
+   ],
+   "dasar": "Roof drain, air hujan; letak dari denah PL-402; tinggi 0 mm dari lantai DAK ATAP (lubang di permukaan dak (denah PL-402))"
+  },
+  {
+   "id": 540,
+   "name": "Bak kontrol BK-B1, LAUNDRY",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Bak kontrol, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai LAUNDRY (tutup bak rata muka tanah/lantai (PL-502 potongan A-A))"
+  },
+  {
+   "id": 541,
+   "name": "Bak kontrol BK-B2, TAMAN",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Bak kontrol, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai TAMAN (tutup bak rata muka tanah/lantai (PL-502 potongan A-A))"
+  },
+  {
+   "id": 542,
+   "name": "Bak kontrol BK-B3, TAMAN",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Bak kontrol, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai TAMAN (tutup bak rata muka tanah/lantai (PL-502 potongan A-A))"
+  },
+  {
+   "id": 543,
+   "name": "Bak kontrol BK-B4, TAMAN",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Bak kontrol, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai TAMAN (tutup bak rata muka tanah/lantai (PL-502 potongan A-A))"
+  },
+  {
+   "id": 544,
+   "name": "Stop kran SK-A1, SELASAR",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Stop kran, air bersih; letak dari denah PL-101; tinggi tidak tertulis di DED, 3D memakai usulan 300 mm (stop kran umum 300 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 545,
+   "name": "Septictank biofil ST-K1, TAMAN",
+   "ded": [
+    "PL-301",
+    "PL-501"
+   ],
+   "dasar": "Septictank biofil, air kotor; letak dari denah PL-301; tinggi 0 mm dari lantai TAMAN (plat penutup rata muka tanah (PL-501 potongan A dan B))"
+  },
+  {
+   "id": 546,
+   "name": "Septictank biofil ST-K2, TERAS DEPAN",
+   "ded": [
+    "PL-301",
+    "PL-501"
+   ],
+   "dasar": "Septictank biofil, air kotor; letak dari denah PL-301; tinggi 0 mm dari lantai TERAS DEPAN (plat penutup rata muka tanah (PL-501 potongan A dan B))"
+  },
+  {
+   "id": 547,
+   "name": "Resapan RS-B1, TAMAN",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Resapan, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai TAMAN (plat tutup rata muka tanah (PL-502 potongan A-A))"
+  },
+  {
+   "id": 548,
+   "name": "Resapan RS-B2, TAMAN",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "Resapan, air bekas; letak dari denah PL-201; tinggi 0 mm dari lantai TAMAN (plat tutup rata muka tanah (PL-502 potongan A-A))"
+  },
+  {
+   "id": 549,
+   "name": "Resapan RS-K1, TAMAN",
+   "ded": [
+    "PL-301",
+    "PL-502"
+   ],
+   "dasar": "Resapan, air kotor; letak dari denah PL-301; tinggi 0 mm dari lantai TAMAN (plat tutup rata muka tanah (PL-502 potongan A-A))"
+  },
+  {
+   "id": 550,
+   "name": "Resapan RS-K2, TAMAN",
+   "ded": [
+    "PL-301",
+    "PL-502"
+   ],
+   "dasar": "Resapan, air kotor; letak dari denah PL-301; tinggi 0 mm dari lantai TAMAN (plat tutup rata muka tanah (PL-502 potongan A-A))"
+  },
+  {
+   "id": 551,
+   "name": "Sumur resapan air hujan SR-H1, TAMAN",
+   "ded": [
+    "PL-401",
+    "PL-502"
+   ],
+   "dasar": "Sumur resapan air hujan, air hujan; letak dari denah PL-401; tinggi 0 mm dari lantai TAMAN (plat tutup rata muka tanah (PL-502 potongan A-A))"
+  },
+  {
+   "id": 552,
+   "name": "Sumur resapan air hujan SR-H2, HALAMAN GERBANG",
+   "ded": [
+    "PL-401",
+    "PL-502"
+   ],
+   "dasar": "Sumur resapan air hujan, air hujan; letak dari denah PL-401; tinggi 0 mm dari lantai HALAMAN GERBANG (plat tutup rata muka tanah (PL-502 potongan A-A))"
+  },
+  {
+   "id": 553,
+   "name": "Sumur bor SB-A1, TAMAN",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "Sumur bor, air bersih; letak dari denah PL-101; tinggi 0 mm dari lantai TAMAN (kepala sumur di muka tanah (simbol PL-101))"
+  },
+  {
+   "id": 554,
+   "name": "Toren air TR-A1, DAK TOREN",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "Toren air, air bersih; letak dari denah PL-102; tinggi tidak tertulis di DED, 3D memakai usulan 550 mm (titik tengah toren 1.000 liter (tinggi sekitar 1.100 mm) yang berdiri di dak; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 555,
+   "name": "Toren air TR-A2, DAK TOREN",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "Toren air, air bersih; letak dari denah PL-102; tinggi tidak tertulis di DED, 3D memakai usulan 550 mm (titik tengah toren 1.000 liter (tinggi sekitar 1.100 mm) yang berdiri di dak; bukan dari DED, menunggu jawaban arsitek)"
+  },
+  {
+   "id": 556,
+   "name": "Pipa air bersih Ø 1\" bersih-01",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 557,
+   "name": "Pipa air bersih Ø 1/2\" bersih-02",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 558,
+   "name": "Pipa air bersih Ø 1\" bersih-03",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "jalur dari denah PL-102, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 559,
+   "name": "Pipa air bersih Ø 1/2\" bersih-04",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 560,
+   "name": "Pipa air bersih Ø 1/2\" bersih-05",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 561,
+   "name": "Pipa air bersih Ø 1/2\" bersih-06",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 562,
+   "name": "Pipa air bersih Ø 1/2\" bersih-07",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 563,
+   "name": "Pipa air bersih Ø 1/2\" bersih-08",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 564,
+   "name": "Pipa air bersih Ø 1/2\" bersih-09",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 565,
+   "name": "Pipa air bersih Ø 1/2\" bersih-10",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 566,
+   "name": "Pipa air bersih Ø 1/2\" bersih-11",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 567,
+   "name": "Pipa air bersih Ø 1/2\" bersih-12",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 568,
+   "name": "Pipa air bersih Ø 1\" bersih-13",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "jalur dari denah PL-102, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 569,
+   "name": "Pipa air bersih Ø 1\" bersih-14",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "jalur dari denah PL-102, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 570,
+   "name": "Pipa air bersih Ø 1\" bersih-15",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "jalur dari denah PL-102, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 571,
+   "name": "Pipa air bersih Ø 1\" bersih-16",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "jalur dari denah PL-102, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 572,
+   "name": "Pipa air bersih Ø 1\" bersih-17",
+   "ded": [
+    "PL-102"
+   ],
+   "dasar": "jalur dari denah PL-102, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 573,
+   "name": "Pipa air bersih Ø 1/2\" bersih-18",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 574,
+   "name": "Pipa air bersih Ø 1/2\" bersih-19",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 575,
+   "name": "Pipa air bersih Ø 1/2\" bersih-20",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 576,
+   "name": "Pipa air bersih Ø 1/2\" bersih-21",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 577,
+   "name": "Pipa air bersih Ø 1/2\" bersih-22",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 578,
+   "name": "Pipa air bersih Ø 1/2\" bersih-23",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 579,
+   "name": "Pipa air bersih Ø 1/2\" bersih-24",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 580,
+   "name": "Pipa air bersih Ø 1/2\" bersih-25",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 581,
+   "name": "Pipa air bersih Ø 1/2\" bersih-26",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 582,
+   "name": "Pipa air bersih Ø 1/2\" bersih-27",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 583,
+   "name": "Pipa air bersih Ø 1/2\" bersih-28",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 584,
+   "name": "Pipa air bersih Ø 1/2\" bersih-29",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 585,
+   "name": "Pipa air bersih Ø 1/2\" bersih-30",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 586,
+   "name": "Pipa air bersih Ø 1/2\" bersih-31",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 587,
+   "name": "Pipa air bersih Ø 1/2\" bersih-32",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 588,
+   "name": "Pipa air bersih Ø 1/2\" bersih-33",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 589,
+   "name": "Pipa air bersih Ø 1/2\" bersih-34",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 590,
+   "name": "Pipa air bersih Ø 1/2\" bersih-35",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 591,
+   "name": "Pipa air bersih Ø 1/2\" bersih-36",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 592,
+   "name": "Pipa air bersih Ø 1/2\" bersih-37",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 593,
+   "name": "Pipa air bersih Ø 1/2\" bersih-38",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 594,
+   "name": "Pipa air bersih Ø 1/2\" bersih-39",
+   "ded": [
+    "PL-101"
+   ],
+   "dasar": "jalur dari denah PL-101, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 595,
+   "name": "Pipa air bekas Ø 3\" bekas-01",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 596,
+   "name": "Pipa air bekas Ø 3\" bekas-02",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 597,
+   "name": "Pipa air bekas Ø 3\" bekas-03",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 598,
+   "name": "Pipa air bekas Ø 3\" bekas-04",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 599,
+   "name": "Pipa air bekas Ø 3\" bekas-05",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 600,
+   "name": "Pipa air bekas Ø 3\" bekas-06",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 601,
+   "name": "Pipa air bekas Ø 3\" bekas-07",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 602,
+   "name": "Pipa air bekas Ø 3\" bekas-08",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 603,
+   "name": "Pipa air bekas Ø 3\" bekas-09",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 604,
+   "name": "Pipa air bekas Ø 3\" bekas-10",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 605,
+   "name": "Pipa air bekas Ø 3\" bekas-11",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 606,
+   "name": "Pipa air bekas Ø 3\" bekas-12",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 607,
+   "name": "Pipa air bekas Ø 3\" bekas-13",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 608,
+   "name": "Pipa air bekas Ø 3\" bekas-14",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 609,
+   "name": "Pipa air bekas Ø 3\" bekas-15",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 610,
+   "name": "Pipa air bekas Ø 3\" bekas-16",
+   "ded": [
+    "PL-201"
+   ],
+   "dasar": "jalur dari denah PL-201, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 611,
+   "name": "Pipa air kotor Ø 4\" kotor-01",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 612,
+   "name": "Pipa air kotor Ø 4\" kotor-02",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 613,
+   "name": "Pipa air kotor Ø 4\" kotor-03",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 614,
+   "name": "Pipa air kotor Ø 4\" kotor-04",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 615,
+   "name": "Pipa air kotor Ø 4\" kotor-05",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 616,
+   "name": "Pipa air kotor Ø 4\" kotor-06",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 617,
+   "name": "Pipa air kotor Ø 4\" kotor-07",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 618,
+   "name": "Pipa air kotor Ø 4\" kotor-08",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 619,
+   "name": "Pipa air kotor Ø 4\" kotor-09",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 620,
+   "name": "Pipa air kotor Ø 4\" kotor-10",
+   "ded": [
+    "PL-301"
+   ],
+   "dasar": "jalur dari denah PL-301, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 621,
+   "name": "Pipa air hujan Ø 3\" hujan-01",
+   "ded": [
+    "PL-401"
+   ],
+   "dasar": "jalur dari denah PL-401, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 622,
+   "name": "Pipa air hujan Ø 3\" hujan-02",
+   "ded": [
+    "PL-401"
+   ],
+   "dasar": "jalur dari denah PL-401, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 623,
+   "name": "Pipa air hujan Ø 3\" hujan-03",
+   "ded": [
+    "PL-401"
+   ],
+   "dasar": "jalur dari denah PL-401, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 624,
+   "name": "Pipa air hujan Ø 3\" hujan-04",
+   "ded": [
+    "PL-401"
+   ],
+   "dasar": "jalur dari denah PL-401, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 625,
+   "name": "Pipa air hujan Ø 3\" hujan-05",
+   "ded": [
+    "PL-401"
+   ],
+   "dasar": "jalur dari denah PL-401, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 626,
+   "name": "Pipa air hujan Ø 3\" hujan-06",
+   "ded": [
+    "PL-401"
+   ],
+   "dasar": "jalur dari denah PL-401, digambar di muka lantai, tanah, atau dak di atasnya; kedalaman pipa tidak tertulis di DED"
+  },
+  {
+   "id": 627,
+   "name": "Pipa tegak air bersih tegak-A1",
+   "ded": [
+    "PL-101",
+    "PL-102",
+    "PL-103"
+   ],
+   "dasar": "pipa tegak dari denah PL-101, ±0,00 s.d. +2,85"
+  },
+  {
+   "id": 628,
+   "name": "Pipa tegak air bersih tegak-A2",
+   "ded": [
+    "PL-101",
+    "PL-102",
+    "PL-103"
+   ],
+   "dasar": "pipa tegak dari denah PL-101, ±0,00 s.d. +2,85"
+  },
+  {
+   "id": 629,
+   "name": "Pipa tegak air hujan tegak-H1",
+   "ded": [
+    "PL-401",
+    "PL-402"
+   ],
+   "dasar": "pipa tegak dari denah PL-401, ±0,00 s.d. +2,85"
+  },
+  {
+   "id": 630,
+   "name": "Pipa tegak air hujan tegak-H2",
+   "ded": [
+    "PL-401",
+    "PL-402"
+   ],
+   "dasar": "pipa tegak dari denah PL-401, ±0,00 s.d. +2,85"
+  },
+  {
+   "id": 631,
+   "name": "Pipa tegak air hujan tegak-H3",
+   "ded": [
+    "PL-401",
+    "PL-402"
+   ],
+   "dasar": "pipa tegak dari denah PL-401, −0,05 s.d. +2,50"
+  },
+  {
+   "id": 632,
+   "name": "Pipa tegak air hujan tegak-H4",
+   "ded": [
+    "PL-401",
+    "PL-402"
+   ],
+   "dasar": "pipa tegak dari denah PL-401, −0,20 s.d. +2,50"
+  }
+ ],
+ "materials": {
+  "0": {
+   "name": "Aci expose (WF-04)",
+   "code": "WF-04",
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "dinding berlabel WF-04 di AR-503: pagar keliling dua sisi dan dinding toilet di atas granit; juga jalan depan dan dak beton; luas: dinding WF-04 545 m², tapak 218 m²"
+  },
+  "1": {
+   "name": "Kerikil (F-11)",
+   "code": "F-11",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "lantai ruang ber-F-11: taman dalam, taman koral, R. transit, selasar −0,20; luas: lantai F-11 27 m², dinding/bidang tegak lain 24 m²"
+  },
+  "2": {
+   "name": "Lantai SPC 5 mm Ontario Hickory (F-07)",
+   "code": "F-07",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "lantai ruang ber-F-07: R. keluarga, kantor, kamar tidur, walk-in; luas: lantai F-07 112 m², lantai F-11 0,34 m²"
+  },
+  "3": {
+   "name": "Plafon PVC motif kayu (C-03)",
+   "code": "C-03",
+   "ded": [
+    "AR-401"
+   ],
+   "dasar": "plafon miring di bawah atap utama = C-03; juga lantai selasar ber-F-08 (WPC); luas: plafon C-03 219 m², plafon SELASAR UTARA 16 m²"
+  },
+  "4": {
+   "name": "Granit putih carrara (F-09)",
+   "code": "F-09",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "lantai dapur ber-F-09; ±4 m² juga di area laundry; luas: lantai F-09 5,6 m², lantai F-10 4,0 m²"
+  },
+  "5": {
+   "name": "Semen expose motif kotak tali air (WF-09)",
+   "code": "WF-09",
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "tekstur panel beton berlubang di dinding berlabel WF-09; sebagian muka yang sama berlabel WF-10; luas: dinding WF-10 18 m², dinding WF-09 10 m²"
+  },
+  "6": {
+   "name": "Plester abu tua (dinding utara kantor & sirip)",
+   "code": null,
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "label AR-503 di muka ini campur (WF-04, WF-08, WF-09, WF-10), jadi tanpa kode; dipakai di: Dinding, lantai, tapak & pagar keliling 53 m²"
+  },
+  "7": {
+   "name": "Keramik 400×400 stone grey (F-10)",
+   "code": "F-10",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "lantai laundry ber-F-10; luas: lantai F-10 8,0 m², lantai F-02 0,06 m²"
+  },
+  "8": {
+   "name": "Cat Jotun Morning Fog interior (WF-02)",
+   "code": "WF-02",
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "dinding dalam berlabel WF-02; ±12 m² di muka berlabel WF-03 (exterior); luas: dinding WF-02 213 m², dinding/bidang tegak lain 87 m²"
+  },
+  "9": {
+   "name": "Granit 600×600 stone grey (WF-05)",
+   "code": "WF-05",
+   "ded": [
+    "AR-503",
+    "AR-901",
+    "AR-905",
+    "AR-907"
+   ],
+   "dasar": "dinding toilet tamu, anak, kantor s.d. +1,20 = WF-05; juga lantai toilet (F-06); luas: dinding WF-05 15 m², lantai F-06 4,4 m²"
+  },
+  "10": {
+   "name": "Plester garuk (WF-01)",
+   "code": "WF-01",
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "tekstur alur tegak; dinding depan berlabel WF-01, juga dinding timur carport dan gudang yang tak berlabel; luas: dinding tanpa label 89 m², dinding/bidang tegak lain 44 m²"
+  },
+  "11": {
+   "name": "Rumput gajah mini (F-12)",
+   "code": "F-12",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "muka tanah terbuka di luar ruang dan taman miring = F-12; luas: tapak 212 m², dinding/bidang tegak lain 4,3 m²"
+  },
+  "12": {
+   "name": "Cat Jotun Lively Red 20143 (WF-07)",
+   "code": "WF-07",
+   "ded": [
+    "AR-503"
+   ],
+   "dasar": "dinding open space berlabel WF-07; luas: dinding WF-07 14 m², dinding/bidang tegak lain 0,20 m²"
+  },
+  "13": {
+   "name": "Granit 600×600 stone grey unpolish (F-06)",
+   "code": "F-06",
+   "ded": [
+    "AR-501",
+    "AR-905",
+    "AR-907"
+   ],
+   "dasar": "lantai toilet anak dan toilet kantor ber-F-06; luas: lantai F-06 4,3 m², dinding WF-05 0,09 m²"
+  },
+  "14": {
+   "name": "Granit dinding toilet utama (WF-05)",
+   "code": "WF-05",
+   "ded": [
+    "AR-503",
+    "AR-903"
+   ],
+   "dasar": "dinding toilet utama s.d. +1,20 = WF-05 AR-903; tekstur model teraso putih, DED granit stone grey; luas: dinding WF-05 6,3 m², bidang datar lain 0,20 m²"
+  },
+  "15": {
+   "name": "Keramik precut putih persegi panjang (WF-06)",
+   "code": "WF-06",
+   "ded": [
+    "AR-503",
+    "AR-903"
+   ],
+   "dasar": "dinding toilet utama di atas +1,20 = WF-06 AR-903; luas: dinding WF-06 7,4 m², dinding/bidang tegak lain 0,24 m²"
+  },
+  "16": {
+   "name": "Granit 600×600 motif semen (F-04)",
+   "code": "F-04",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "lantai open space ber-F-04; juga teras samping dan vestibule (F-03); luas: lantai F-04 25 m², lantai F-03 6,9 m²"
+  },
+  "17": {
+   "name": "Rollag bata (F-05)",
+   "code": "F-05",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "lantai teras dan teras kantor ber-F-05, juga anak tangga teras kantor; luas: lantai F-05 5,5 m², dinding/bidang tegak lain 0,62 m²"
+  },
+  "18": {
+   "name": "Batu andesit 200×200 (F-01)",
+   "code": "F-01",
+   "ded": [
+    "AR-501"
+   ],
+   "dasar": "lantai carport dan halaman gerbang ber-F-01; luas: lantai F-01 95 m², tapak 0,19 m²"
+  },
+  "19": {
+   "name": "Besi cat hitam (pintu pagar, rangka kisi, kusen)",
+   "code": null,
+   "ded": [
+    "AR-801",
+    "AR-803"
+   ],
+   "dasar": "pintu pagar cat hitam doff AR-801, rangka hollow kisi AR-803, deck kolam, bangku dan kusen; dipakai di: Pintu pagar depan, 8 daun 37 m², Atap utama galvalume, lisplank & skylight S-2 11 m²"
+  },
+  "21": {
+   "name": "Roster bata kerawang K1 s.d. K5",
+   "code": null,
+   "ded": [
+    "AR-701",
+    "AR-702",
+    "AR-703",
+    "AR-704"
+   ],
+   "dasar": "hanya dipakai di grup roster K1 s.d. K5; dipakai di: Roster kerawang K5 mushola utara 38 m², Roster kerawang K5 mushola timur 37 m²"
+  },
+  "22": {
+   "name": "Pelat perforated pintu pagar (lubang 6 mm)",
+   "code": null,
+   "ded": [
+    "AR-801"
+   ],
+   "dasar": "pita bawah setinggi 300 pada daun pintu pagar = perforated AR-801; dipakai di: Pintu pagar depan, 8 daun 1,9 m²"
+  },
+  "24": {
+   "name": "Kaca bening (kusen kaca & skylight S-1)",
+   "code": null,
+   "ded": [
+    "AR-601",
+    "AR-804"
+   ],
+   "dasar": "kaca PJ-1, J-6, PS-2, PS-3, J-13 dan penutup S-1; dipakai di: Penutup skylight S-1 solar flat 5 mm 22 m², Pintu kaca pivot PJ-1 kantor 16 m²"
+  },
+  "25": {
+   "name": "Kaca bening (pintu geser & jendela)",
+   "code": null,
+   "ded": [
+    "AR-601"
+   ],
+   "dasar": "kaca PS-1, PS-2, J-1, J-2, J-5; dipakai di: Pintu geser PS-2 R. Tidur Utama 7,7 m², Pintu geser PS-1 kamar tamu 4,6 m²"
+  },
+  "26": {
+   "name": "Gypsum cat hitam, plafon kanopi (C-01)",
+   "code": "C-01",
+   "ded": [
+    "AR-301",
+    "AR-401"
+   ],
+   "dasar": "muka bawah kanopi depan = plafon gypsum cat hitam C-01; juga kusen alu hitam dan rangka S-1; luas: dinding/bidang tegak lain 30 m², plafon luar ruang 21 m²"
+  },
+  "27": {
+   "name": "Aluminium powder coating putih, pintu P-3",
+   "code": null,
+   "ded": [
+    "AR-604"
+   ],
+   "dasar": "kusen dan daun P-3 toilet anak, laundry, kantor = aluminium fin powder coating warna putih AR-604; warna model asli perak, dikoreksi; dipakai di: Pintu P-3 toilet anak 4,1 m², Pintu P-3 laundry 4,1 m²"
+  },
+  "28": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577079\" di Kitchen set, meja island & kabinet tinggi R. Makan 1,3 m²; dinamai dari warnanya"
+  },
+  "29": {
+   "name": "Material kitchen set R. makan: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577093\" di Kitchen set, meja island & kabinet tinggi R. Makan 1,9 m²; dinamai dari warnanya"
+  },
+  "30": {
+   "name": "Material kitchen set R. makan: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577092\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,02 m²; dinamai dari warnanya"
+  },
+  "31": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577091\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,37 m²; dinamai dari warnanya"
+  },
+  "32": {
+   "name": "Material kitchen set R. makan: biru",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577094\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,03 m²; dinamai dari warnanya"
+  },
+  "33": {
+   "name": "Material kitchen set R. makan & kitchen set dapur: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"灰色冰箱拉丝\" di Kitchen set, meja island & kabinet tinggi R. Makan 11 m², Kitchen set dapur 0,84 m²; dinamai dari warnanya"
+  },
+  "34": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577095\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "35": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456906\" di Kitchen set, meja island & kabinet tinggi R. Makan 4,7 m²; dinamai dari warnanya"
+  },
+  "36": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456914\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,07 m²; dinamai dari warnanya"
+  },
+  "37": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456907\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "38": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456910\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,47 m²; dinamai dari warnanya"
+  },
+  "39": {
+   "name": "Material kitchen set R. makan: tak tampak",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577086_1\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,60 m²; dinamai dari warnanya"
+  },
+  "40": {
+   "name": "Material kitchen set R. makan: tak tampak",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456913\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,48 m²; dinamai dari warnanya"
+  },
+  "41": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456908\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,24 m²; dinamai dari warnanya"
+  },
+  "42": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456909\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,02 m²; dinamai dari warnanya"
+  },
+  "43": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147456904\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,11 m²; dinamai dari warnanya"
+  },
+  "44": {
+   "name": "Material kitchen set dapur & kitchen set R. makan: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577006\" di Kitchen set dapur 0,74 m², Kitchen set, meja island & kabinet tinggi R. Makan 0,74 m²; dinamai dari warnanya"
+  },
+  "45": {
+   "name": "Material kitchen set R. makan & kitchen set dapur: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577017_1\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "46": {
+   "name": "Material kitchen set R. makan & kitchen set dapur: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray 014577017_2\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,10 m², Kitchen set dapur 0,10 m²; dinamai dari warnanya"
+  },
+  "47": {
+   "name": "Material kitchen set R. makan: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"150041\" di Kitchen set, meja island & kabinet tinggi R. Makan 0,20 m²; dinamai dari warnanya"
+  },
+  "48": {
+   "name": "Kayu oak (bilah kisi-kisi kayu, kitchen set)",
+   "code": null,
+   "ded": [
+    "AR-803"
+   ],
+   "dasar": "bilah kisi kayu 20×40 AR-803 dan perabot dapur; dipakai di: Kisi-kisi kayu lengkung carport 66 m², Kitchen set, meja island & kabinet tinggi R. Makan 40 m²"
+  },
+  "49": {
+   "name": "Material kitchen set R. makan: cokelat",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"150042\" di Kitchen set, meja island & kabinet tinggi R. Makan 1,8 m²; dinamai dari warnanya"
+  },
+  "50": {
+   "name": "Material kitchen set R. makan: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"150036\" di Kitchen set, meja island & kabinet tinggi R. Makan 2,0 m²; dinamai dari warnanya"
+  },
+  "51": {
+   "name": "Material kitchen set R. makan: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"[0134_DimGray]\" di Kitchen set, meja island & kabinet tinggi R. Makan 1,1 m²; dinamai dari warnanya"
+  },
+  "52": {
+   "name": "Material sofa & dinding TV: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dsj-02026_2\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "53": {
+   "name": "Material sofa & dinding TV: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dsj-02026_3\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "54": {
+   "name": "Material sofa & dinding TV: tak tampak",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dsj-02026_6\" di Sofa, meja & dinding TV R. Keluarga 0,02 m²; dinamai dari warnanya"
+  },
+  "55": {
+   "name": "Material sofa & dinding TV: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dsj-02026_1\" di Sofa, meja & dinding TV R. Keluarga 3,9 m²; dinamai dari warnanya"
+  },
+  "56": {
+   "name": "Material sofa & dinding TV: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dsj-02026_4\" di Sofa, meja & dinding TV R. Keluarga 0,02 m²; dinamai dari warnanya"
+  },
+  "57": {
+   "name": "Material sofa & dinding TV: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dsj-02022_1\" di Sofa, meja & dinding TV R. Keluarga 0,76 m²; dinamai dari warnanya"
+  },
+  "58": {
+   "name": "Material sofa & dinding TV: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dsj-02025\" di Sofa, meja & dinding TV R. Keluarga 1,7 m²; dinamai dari warnanya"
+  },
+  "59": {
+   "name": "Material sofa & dinding TV: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_26\" di Sofa, meja & dinding TV R. Keluarga 0,05 m²; dinamai dari warnanya"
+  },
+  "60": {
+   "name": "Material sofa & dinding TV: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_14\" di Sofa, meja & dinding TV R. Keluarga 0,24 m²; dinamai dari warnanya"
+  },
+  "61": {
+   "name": "Material sofa & dinding TV: cokelat",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"集简空间ly2103120281\" di Sofa, meja & dinding TV R. Keluarga 2,3 m²; dinamai dari warnanya"
+  },
+  "62": {
+   "name": "Material sofa & dinding TV: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_16\" di Sofa, meja & dinding TV R. Keluarga 0,15 m²; dinamai dari warnanya"
+  },
+  "63": {
+   "name": "Material sofa & dinding TV: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"集简空间ly2103120283\" di Sofa, meja & dinding TV R. Keluarga 17 m²; dinamai dari warnanya"
+  },
+  "64": {
+   "name": "Material sofa & dinding TV: cokelat tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"集简空间ly2103120282\" di Sofa, meja & dinding TV R. Keluarga 0,50 m²; dinamai dari warnanya"
+  },
+  "65": {
+   "name": "Material sofa & dinding TV: cokelat",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"集简空间ly2103120290\" di Sofa, meja & dinding TV R. Keluarga 0,83 m²; dinamai dari warnanya"
+  },
+  "66": {
+   "name": "Material sofa & dinding TV: cokelat tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"集简空间ly2103120279\" di Sofa, meja & dinding TV R. Keluarga 0,18 m²; dinamai dari warnanya"
+  },
+  "67": {
+   "name": "Material sofa & dinding TV: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_15\" di Sofa, meja & dinding TV R. Keluarga 0,18 m²; dinamai dari warnanya"
+  },
+  "68": {
+   "name": "Material sofa & dinding TV: cokelat",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"集简空间ly2103120289\" di Sofa, meja & dinding TV R. Keluarga 0,09 m²; dinamai dari warnanya"
+  },
+  "69": {
+   "name": "Material sofa & dinding TV: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_10\" di Sofa, meja & dinding TV R. Keluarga 0,04 m²; dinamai dari warnanya"
+  },
+  "70": {
+   "name": "Material sofa & dinding TV: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_11\" di Sofa, meja & dinding TV R. Keluarga 0,04 m²; dinamai dari warnanya"
+  },
+  "71": {
+   "name": "Material sofa & dinding TV: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_12\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "72": {
+   "name": "Material sofa & dinding TV: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_202012203538746_13\" di Sofa, meja & dinding TV R. Keluarga 0,02 m²; dinamai dari warnanya"
+  },
+  "73": {
+   "name": "Material kitchen set dapur: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray Faber CYLIND34R4A ISOLA\" di Kitchen set dapur 0,85 m²; dinamai dari warnanya"
+  },
+  "74": {
+   "name": "Material kitchen set dapur: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray Faber CYLIND4334R4A ISOLA\" di Kitchen set dapur 0,27 m²; dinamai dari warnanya"
+  },
+  "75": {
+   "name": "Material kitchen set dapur: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Material #2147459382\" di Kitchen set dapur 1,0 m²; dinamai dari warnanya"
+  },
+  "76": {
+   "name": "Kaca mati bening (J-7, J-9, J-10, J-11, PS-3)",
+   "code": null,
+   "ded": [
+    "AR-601",
+    "AR-602"
+   ],
+   "dasar": "kaca J-7, J-9, J-10, J-11 dan PS-3; dipakai di: Pintu geser PS-3 R. Keluarga 8,6 m², Kaca mati J-7 open space 4,5 m²"
+  },
+  "77": {
+   "name": "Penutup atap galvalume",
+   "code": null,
+   "ded": [
+    "AR-301",
+    "AR-302"
+   ],
+   "dasar": "atap utama dan kanopi; potongan AR-301/302 menulis atap galvalume; dipakai di: Atap utama galvalume, lisplank & skylight S-2 253 m², Kanopi depan galvalume, plafon gypsum hitam 141 m²"
+  },
+  "78": {
+   "name": "Air kolam ikan",
+   "code": null,
+   "ded": [
+    "AR-802"
+   ],
+   "dasar": "bidang air kolam; dipakai di: Air kolam ikan 36 m²"
+  },
+  "79": {
+   "name": "HPL motif kayu (daun P-1/P-2, lemari)",
+   "code": null,
+   "ded": [
+    "AR-603"
+   ],
+   "dasar": "daun P-1/P-2 multiplek fin. HPL AR-603, lemari dan meja kantor; dipakai di: Lemari walk-in sisi timur 19 m², Lemari kantor 18 m²"
+  },
+  "80": {
+   "name": "Handle pintu P-1/P-2 (logam gelap)",
+   "code": null,
+   "ded": [
+    "AR-603"
+   ],
+   "dasar": "bidang kecil yang sama di tiap daun P-1/P-2 = push/pull handle AR-603; dipakai di: Pintu P-2 teras tengah 0,06 m², Pintu P-1 R. Keluarga ke selasar 0,06 m²"
+  },
+  "81": {
+   "name": "Material kloset: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "bidang kecil yang sama di keempat kloset; dipakai di: Kloset duduk TO-01 toilet tamu 0,04 m², Kloset duduk TO-01 toilet utama 0,04 m²"
+  },
+  "82": {
+   "name": "Badan kloset keramik putih",
+   "code": null,
+   "ded": [],
+   "dasar": "badan kloset toilet tamu, anak, kantor (2,8 m² per kloset); dipakai di: Kloset duduk TO-01 toilet tamu 2,8 m², Kloset, shower & partisi kaca toilet anak 2,8 m²"
+  },
+  "83": {
+   "name": "Material kloset: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "bidang sangat kecil di kloset; dipakai di: bidang sangat kecil"
+  },
+  "84": {
+   "name": "Lapisan gelap kaca partisi shower (CG-01)",
+   "code": "CG-01",
+   "ded": [
+    "AR-901",
+    "AR-903",
+    "AR-905"
+   ],
+   "dasar": "lapisan kaca pada partisi shower = CG-01 kaca tempered 5 mm; dipakai di: Partisi kaca shower CG-01 toilet utama 4,1 m², Partisi kaca shower CG-01 toilet tamu 4,1 m²"
+  },
+  "85": {
+   "name": "Kaca tempered partisi shower (CG-01)",
+   "code": "CG-01",
+   "ded": [
+    "AR-901",
+    "AR-903",
+    "AR-905"
+   ],
+   "dasar": "partisi shower toilet tamu, utama, anak = CG-01 kaca tempered 5 mm; dipakai di: Partisi kaca shower CG-01 toilet utama 4,1 m², Partisi kaca shower CG-01 toilet tamu 4,1 m²"
+  },
+  "86": {
+   "name": "Logam gelap shower tiang",
+   "code": null,
+   "ded": [
+    "AR-901",
+    "AR-903",
+    "AR-905"
+   ],
+   "dasar": "bagian logam di ketiga shower; DED SH-01 gun metal; dipakai di: Shower tiang SH-01 toilet tamu 0,24 m², Kloset, shower & partisi kaca toilet anak 0,24 m²"
+  },
+  "87": {
+   "name": "Material shower: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "bidang sangat kecil di shower toilet utama; dipakai di: bidang sangat kecil"
+  },
+  "88": {
+   "name": "Badan kloset keramik toilet utama",
+   "code": null,
+   "ded": [],
+   "dasar": "badan kloset toilet R. tidur utama; dipakai di: Kloset duduk TO-01 toilet utama 1,7 m²"
+  },
+  "89": {
+   "name": "Material kloset toilet utama: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "bidang sangat kecil di kloset toilet utama; dipakai di: Kloset duduk TO-01 toilet utama 0,01 m²"
+  },
+  "90": {
+   "name": "Material kloset toilet utama: abu",
+   "code": null,
+   "ded": [],
+   "dasar": "bidang sangat kecil di kloset toilet utama; dipakai di: Kloset duduk TO-01 toilet utama 0,01 m²"
+  },
+  "91": {
+   "name": "Penutup floor drain (hitam)",
+   "code": null,
+   "ded": [
+    "AR-901",
+    "AR-903",
+    "AR-905"
+   ],
+   "dasar": "penutup ketiga saluran lantai shower = FD-01; dipakai di: Floor drain FD-01 shower toilet tamu 0,10 m², Floor drain FD-01 shower toilet utama 0,10 m²"
+  },
+  "92": {
+   "name": "Penutup skylight S-2 solar flat 5 mm (C-04)",
+   "code": "C-04",
+   "ded": [
+    "AR-401",
+    "AR-804"
+   ],
+   "dasar": "bidang tembus cahaya di bukaan atap S-2 = C-04; juga pita tegak tembus cahaya di tepi teritis yang tidak ada di DED; dipakai di: Atap utama galvalume, lisplank & skylight S-2 25 m²"
+  },
+  "93": {
+   "name": "Lisplank GRC finishing walnut",
+   "code": null,
+   "ded": [
+    "STR-019"
+   ],
+   "dasar": "muka lisplank dan teritis atap utama = lisplank GRC fin. walnut STR-019; dipakai di: Atap utama galvalume, lisplank & skylight S-2 27 m²"
+  },
+  "94": {
+   "name": "Material pohon: hijau",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray_08 - Default\" di Pohon peneduh taman miring timur laut 5,4 m², Pohon peneduh depan (lubang kanopi) 5,4 m²; dinamai dari warnanya"
+  },
+  "95": {
+   "name": "Material pohon: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"vray_JianE_Mtl_20228161739241401\" di Pohon peneduh di taman bulat kolam 1,2 m², Pohon peneduh depan (lubang kanopi) 1,2 m²; dinamai dari warnanya"
+  },
+  "96": {
+   "name": "Material pohon: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"defaultMat2\" di Pohon peneduh depan (lubang kanopi) 3,8 m², Pohon peneduh taman miring timur laut 3,8 m²; dinamai dari warnanya"
+  },
+  "97": {
+   "name": "Material kusen: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"黑金色\" di Pintu kaca pivot PJ-1 kantor 0,17 m²; dinamai dari warnanya"
+  },
+  "98": {
+   "name": "Material kusen: putih",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"wangpeng caizhi2\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "99": {
+   "name": "Material lampu gantung: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"11A012\" di Hanging lamp 3 titik R. Makan 1,3 m²; dinamai dari warnanya"
+  },
+  "100": {
+   "name": "Material lampu gantung: cokelat tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"11A013\" di Hanging lamp 3 titik R. Makan 0,12 m²; dinamai dari warnanya"
+  },
+  "101": {
+   "name": "Material spotlight: krem",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"[0002_MediumVioletRed]\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "102": {
+   "name": "Material spotlight: krem",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"暗金19.4.23\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "103": {
+   "name": "Material spotlight: cokelat",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"fei23\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "104": {
+   "name": "Material spotlight: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"erge75\" di Spotlight LED 6 W, 3 × 2 titik kantor 0,06 m², Spotlight LED 6 W, 2 × 2 titik R. Makan 0,04 m²; dinamai dari warnanya"
+  },
+  "105": {
+   "name": "Material spotlight: putih",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"erge98\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "108": {
+   "name": "Material spotlight: putih",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Rumah Lampu\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "109": {
+   "name": "Material spotlight: putih gading",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"Lampu Downlight\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "110": {
+   "name": "Material spotlight: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"fei11\" di Spotlight LED 6 W, 3 × 2 titik kantor 0,07 m², Spotlight LED 6 W, 2 × 2 titik R. Makan 0,04 m²; dinamai dari warnanya"
+  },
+  "111": {
+   "name": "Material spotlight: putih",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"fei12313\" di Spotlight LED 6 W, 3 × 2 titik kantor 0,01 m²; dinamai dari warnanya"
+  },
+  "112": {
+   "name": "Oranye transparan (panel kaki kisi kayu)",
+   "code": null,
+   "ded": [],
+   "dasar": "hanya dipakai di panel kaki kisi kayu; tanpa padanan DED; dipakai di: Panel oranye transparan di kaki kisi kayu 11 m²"
+  },
+  "113": {
+   "name": "Badan toren air",
+   "code": null,
+   "ded": [
+    "AR-102"
+   ],
+   "dasar": "tekstur badan 2 toren di dak toren; dipakai di: Toren air utara 6,3 m², Toren air selatan 6,3 m²"
+  },
+  "114": {
+   "name": "Dudukan toren (hitam)",
+   "code": null,
+   "ded": [
+    "AR-102"
+   ],
+   "dasar": "bagian bawah kedua toren; dipakai di: Toren air utara 0,69 m², Toren air selatan 0,69 m²"
+  },
+  "115": {
+   "name": "Material spotlight: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"fei10\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "116": {
+   "name": "Material spotlight: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"fei6\" di Spotlight LED 6 W, 4 titik R. Keluarga 0,09 m²; dinamai dari warnanya"
+  },
+  "117": {
+   "name": "Material spotlight: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"fei8\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "118": {
+   "name": "Material spotlight: abu muda",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"dwef463\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "119": {
+   "name": "Material spotlight: hitam",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"ere\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "120": {
+   "name": "Material spotlight: abu tua",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_2021121423162897413_1\" di Spotlight LED 6 W, 4 titik R. Keluarga 0,42 m²; dinamai dari warnanya"
+  },
+  "121": {
+   "name": "Material spotlight: cokelat",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_2021121423162897413_2\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "122": {
+   "name": "Material spotlight: cokelat",
+   "code": null,
+   "ded": [],
+   "dasar": "material vendor \"JianE_Mtl_2021121423162897614_4\" di bidang sangat kecil; dinamai dari warnanya"
+  },
+  "123": {
+   "name": "Material keran FC-01: abu tua",
+   "code": null,
+   "ded": [
+    "AR-907"
+   ],
+   "dasar": "satu-satunya material keran dinding toilet kantor; dipakai di: Keran dinding FC-01 toilet kantor 0,06 m²"
+  },
+  "-1": {
+   "name": "Tanpa material (putih bawaan)",
+   "code": null,
+   "ded": [],
+   "dasar": "muka tanpa material; terbanyak plafon kantor (DED: C-01 gypsum cat hitam) dan kusen/daun P-3; dipakai di: Plafon lapis atas kantor (tertutup) 42 m², Taman miring depan, rumput (F-12) 9,8 m²"
+  }
+ }
+}

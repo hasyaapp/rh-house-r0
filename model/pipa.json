@@ -1,0 +1,5217 @@
+{
+ "versi": "2026-12-08",
+ "sumber": "DED R0 Geo Arsitek 22-10-2026. Jalur dan titik dari vektor PDF lewat sheets.json link.affine: PL-101 air bersih (garis biru putus), PL-102 air bersih dak (toren, booster B, pipa tegak), PL-201 air bekas (hijau), PL-301 air kotor (merah), PL-401 air hujan, PL-402 roof drain dak, PL-403 roof drain atap. PL-103 skema (tanpa skala) hanya untuk catatan: water heater, tandon, pompa, daftar kran. PL-501 ukuran septictank biofil, PL-502 sumur resapan dan bak kontrol. Muka lantai dari sheets.json rooms dan label FFL AR-101 (taman), dak dari AR-102. Tinggi kran shower dari detail toilet AR-901..903. Catatan legenda: 'Semua pipa vertikal air bersih, Bekas & kotor di tanam di dalam pasangan dinding'. Titik dinding ada di muka dinding jadi; tinggi = meter di atas ffl.",
+ "jenis": {
+  "CL": {
+   "nama": "Kloset",
+   "keluarga": "kotor",
+   "pasang": "lantai",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.0,
+   "usulanDasar": "lubang buang kloset duduk di lantai di belakang kloset (umum untuk kloset buangan lantai); bukan dari DED, menunggu jawaban arsitek",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-101",
+    "PL-103",
+    "PL-301"
+   ]
+  },
+  "FD": {
+   "nama": "Floor drain",
+   "keluarga": "bekas",
+   "pasang": "lantai",
+   "tinggi": 0.0,
+   "tinggiDasar": "rata lantai shower; FD-01 di lantai pada potongan AR-901..906",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-201"
+   ]
+  },
+  "KR": {
+   "nama": "Kran",
+   "keluarga": "bersih",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.6,
+   "usulanDasar": "kran dinding umum 600 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-101",
+    "PL-103"
+   ]
+  },
+  "P": {
+   "nama": "Pompa",
+   "keluarga": "bersih",
+   "pasang": "tanah",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-103"
+   ]
+  },
+  "KZ": {
+   "nama": "Kitchen zink",
+   "keluarga": "bersih",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.5,
+   "usulanDasar": "di dalam kabinet bawah meja dapur, 500 mm di atas lantai (umum); bukan dari DED, menunggu jawaban arsitek",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-101",
+    "PL-103",
+    "PL-201"
+   ]
+  },
+  "SW": {
+   "nama": "Shower",
+   "keluarga": "bersih",
+   "pasang": "dinding",
+   "tinggi": 1.05,
+   "tinggiDasar": "detail toilet AR-901/902 (toilet tamu) dan AR-903 (toilet utama): kran shower 1.050 mm di atas lantai shower",
+   "usulan": 1.05,
+   "usulanDasar": "toilet anak (AR-905/906) tidak diberi angka; dipakai 1.050 seperti toilet tamu dan utama",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-101",
+    "PL-103"
+   ]
+  },
+  "JW": {
+   "nama": "Jet washer",
+   "keluarga": "bersih",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.5,
+   "usulanDasar": "di potongan AR-901..906 jet washer tergambar sekitar 500 mm di atas lantai, tanpa angka; bukan dari DED, menunggu jawaban arsitek",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-101",
+    "PL-103"
+   ]
+  },
+  "B": {
+   "nama": "Booster (pompa dorong)",
+   "keluarga": "bersih",
+   "pasang": "dak",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.15,
+   "usulanDasar": "titik tengah pompa yang berdiri di dak; bukan dari DED, menunggu jawaban arsitek",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-102",
+    "PL-103"
+   ]
+  },
+  "RD": {
+   "nama": "Roof drain",
+   "keluarga": "hujan",
+   "pasang": "dak",
+   "tinggi": 0.0,
+   "tinggiDasar": "lubang di permukaan dak (PL-402)",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-402",
+    "PL-403"
+   ]
+  },
+  "BK": {
+   "nama": "Bak kontrol",
+   "keluarga": "bekas",
+   "pasang": "tanah",
+   "tinggi": 0.0,
+   "tinggiDasar": "tutup rata muka tanah (PL-502)",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-201"
+   ]
+  },
+  "SK": {
+   "nama": "Stop kran",
+   "keluarga": "bersih",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.3,
+   "usulanDasar": "stop kran umum 300 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-101"
+   ]
+  },
+  "ST": {
+   "nama": "Septictank biofil",
+   "keluarga": "kotor",
+   "pasang": "tanah",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat penutup rata muka tanah (PL-501)",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-301",
+    "PL-501"
+   ]
+  },
+  "RS": {
+   "nama": "Resapan",
+   "keluarga": "kotor",
+   "pasang": "tanah",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502)",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-201",
+    "PL-301",
+    "PL-502"
+   ]
+  },
+  "SR": {
+   "nama": "Sumur resapan air hujan",
+   "keluarga": "hujan",
+   "pasang": "tanah",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502)",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-401",
+    "PL-502"
+   ]
+  },
+  "SB": {
+   "nama": "Sumur bor",
+   "keluarga": "bersih",
+   "pasang": "tanah",
+   "tinggi": 0.0,
+   "tinggiDasar": "kepala sumur di muka tanah",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-101"
+   ]
+  },
+  "TR": {
+   "nama": "Toren air",
+   "keluarga": "bersih",
+   "pasang": "dak",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.55,
+   "usulanDasar": "titik tengah toren 1.000 liter (tinggi sekitar 1.100 mm) yang berdiri di dak; bukan dari DED, menunggu jawaban arsitek",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-102",
+    "PL-103"
+   ]
+  },
+  "WH": {
+   "nama": "Water heater",
+   "keluarga": "bersih",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": "WH hanya ada di skema PL-103 (tanpa letak); tidak dibuat titik",
+   "jumlahLegenda": null,
+   "lembar": [
+    "PL-103"
+   ]
+  }
+ },
+ "titik": [
+  {
+   "id": "CL-A1",
+   "jenis": "CL",
+   "sistem": "bersih",
+   "x": 11.068,
+   "y": 22.789,
+   "ruang": "TOILET ANAK",
+   "ffl": -0.05,
+   "fflRuang": "TOILET ANAK",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.2,
+   "usulanDasar": "stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Stop kran pasokan tangki kloset di dinding belakang/samping kloset."
+   ],
+   "cek": [
+    "Letak dari simbol kloset AR-101 di PL-101, diproyeksikan ke pipa di dinding.",
+    "Lubang buang kloset CL-K1 471 mm di depan dinding ini (PL-301)."
+   ]
+  },
+  {
+   "id": "CL-A2",
+   "jenis": "CL",
+   "sistem": "bersih",
+   "x": 15.619,
+   "y": 21.979,
+   "ruang": "TOILET KANTOR",
+   "ffl": -0.15,
+   "fflRuang": "TOILET KANTOR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.2,
+   "usulanDasar": "stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Stop kran pasokan tangki kloset di dinding belakang/samping kloset."
+   ],
+   "cek": [
+    "Letak dari simbol kloset AR-101 di PL-101, diproyeksikan ke pipa di dinding.",
+    "Lubang buang kloset CL-K2 79 mm di depan dinding ini (PL-301)."
+   ]
+  },
+  {
+   "id": "CL-A3",
+   "jenis": "CL",
+   "sistem": "bersih",
+   "x": 3.967,
+   "y": 9.16,
+   "ruang": "TOILET",
+   "ffl": -0.1,
+   "fflRuang": "TOILET",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.2,
+   "usulanDasar": "stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Stop kran pasokan tangki kloset di dinding belakang/samping kloset."
+   ],
+   "cek": [
+    "Letak dari simbol kloset AR-101 di PL-101, diproyeksikan ke pipa di dinding.",
+    "Lubang buang kloset CL-K3 376 mm di depan dinding ini (PL-301)."
+   ]
+  },
+  {
+   "id": "CL-A4",
+   "jenis": "CL",
+   "sistem": "bersih",
+   "x": 6.819,
+   "y": 8.361,
+   "ruang": "TOILET TAMU",
+   "ffl": -0.1,
+   "fflRuang": "TOILET TAMU",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.2,
+   "usulanDasar": "stop kran kloset umum 200 mm di atas lantai di samping kloset; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Stop kran pasokan tangki kloset di dinding belakang/samping kloset."
+   ],
+   "cek": [
+    "Letak dari simbol kloset AR-101 di PL-101, diproyeksikan ke pipa di dinding.",
+    "Lubang buang kloset CL-K4 291 mm di depan dinding ini (PL-301)."
+   ]
+  },
+  {
+   "id": "CL-K1",
+   "jenis": "CL",
+   "sistem": "kotor",
+   "x": 10.597,
+   "y": 22.789,
+   "ruang": "TOILET ANAK",
+   "ffl": -0.05,
+   "fflRuang": "TOILET ANAK",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Lubang buang kloset di lantai. Jarak lubang ke dinding mengikuti kloset TOTO CW422J (AR-901), cek di lapangan."
+   ],
+   "cek": [
+    "Letak dari ujung pipa buang di label CL PL-301.",
+    "Lubang buang 471 mm dari muka dinding pasokan CL-A1 (PL-101)."
+   ]
+  },
+  {
+   "id": "CL-K2",
+   "jenis": "CL",
+   "sistem": "kotor",
+   "x": 15.54,
+   "y": 21.976,
+   "ruang": "TOILET KANTOR",
+   "ffl": -0.15,
+   "fflRuang": "TOILET KANTOR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Lubang buang kloset di lantai. Jarak lubang ke dinding mengikuti kloset TOTO CW422J (AR-901), cek di lapangan."
+   ],
+   "cek": [
+    "Letak dari ujung pipa buang di label CL PL-301.",
+    "Lubang buang 79 mm dari muka dinding pasokan CL-A2 (PL-101)."
+   ]
+  },
+  {
+   "id": "CL-K3",
+   "jenis": "CL",
+   "sistem": "kotor",
+   "x": 4.343,
+   "y": 9.152,
+   "ruang": "TOILET",
+   "ffl": -0.1,
+   "fflRuang": "TOILET",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Lubang buang kloset di lantai. Jarak lubang ke dinding mengikuti kloset TOTO CW422J (AR-901), cek di lapangan."
+   ],
+   "cek": [
+    "Letak dari ujung pipa buang di label CL PL-301.",
+    "Lubang buang 376 mm dari muka dinding pasokan CL-A3 (PL-101)."
+   ]
+  },
+  {
+   "id": "CL-K4",
+   "jenis": "CL",
+   "sistem": "kotor",
+   "x": 6.528,
+   "y": 8.358,
+   "ruang": "TOILET TAMU",
+   "ffl": -0.1,
+   "fflRuang": "TOILET TAMU",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Lubang buang kloset di lantai. Jarak lubang ke dinding mengikuti kloset TOTO CW422J (AR-901), cek di lapangan."
+   ],
+   "cek": [
+    "Letak dari ujung pipa buang di label CL PL-301.",
+    "Lubang buang 291 mm dari muka dinding pasokan CL-A4 (PL-101)."
+   ]
+  },
+  {
+   "id": "FD-B1",
+   "jenis": "FD",
+   "sistem": "bekas",
+   "x": 11.031,
+   "y": 23.48,
+   "ruang": "SHOWER TOILET ANAK",
+   "ffl": -0.1,
+   "fflRuang": "SHOWER TOILET ANAK",
+   "tinggi": 0.0,
+   "tinggiDasar": "rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906",
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Floor drain stainless SUS 304 (FD-01, AR-901)."
+   ],
+   "cek": [
+    "Letak dari ujung pipa di label FD PL-201."
+   ]
+  },
+  {
+   "id": "FD-B2",
+   "jenis": "FD",
+   "sistem": "bekas",
+   "x": 15.577,
+   "y": 21.278,
+   "ruang": "SHOWER TOILET KANTOR",
+   "ffl": -0.2,
+   "fflRuang": "SHOWER TOILET KANTOR",
+   "tinggi": 0.0,
+   "tinggiDasar": "rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906",
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Floor drain stainless SUS 304 (FD-01, AR-901)."
+   ],
+   "cek": [
+    "Letak dari ujung pipa di label FD PL-201."
+   ]
+  },
+  {
+   "id": "FD-B3",
+   "jenis": "FD",
+   "sistem": "bekas",
+   "x": 6.666,
+   "y": 9.258,
+   "ruang": "SHOWER TOILET TAMU",
+   "ffl": -0.15,
+   "fflRuang": "SHOWER TOILET TAMU",
+   "tinggi": 0.0,
+   "tinggiDasar": "rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906",
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Floor drain stainless SUS 304 (FD-01, AR-901)."
+   ],
+   "cek": [
+    "Letak dari ujung pipa di label FD PL-201."
+   ]
+  },
+  {
+   "id": "FD-B4",
+   "jenis": "FD",
+   "sistem": "bekas",
+   "x": 5.118,
+   "y": 8.686,
+   "ruang": "SHOWER TOILET",
+   "ffl": -0.15,
+   "fflRuang": "SHOWER TOILET",
+   "tinggi": 0.0,
+   "tinggiDasar": "rata lantai shower; FD-01 tergambar di lantai shower pada potongan AR-901..906",
+   "arah": null,
+   "pasang": "lantai",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Floor drain stainless SUS 304 (FD-01, AR-901)."
+   ],
+   "cek": [
+    "Letak dari ujung pipa di label FD PL-201."
+   ]
+  },
+  {
+   "id": "KR-A1",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 2.819,
+   "y": 27.216,
+   "ruang": "TAMAN",
+   "ffl": -0.25,
+   "fflRuang": "TAMAN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: ujung cabang pipa.",
+    "Muka taman −0,25 dari label FFL AR-101 terdekat (berjarak 4.718 mm)."
+   ]
+  },
+  {
+   "id": "KR-A2",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 6.115,
+   "y": 24.263,
+   "ruang": "LAUNDRY",
+   "ffl": -0.1,
+   "fflRuang": "LAUNDRY",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: ujung cabang pipa."
+   ]
+  },
+  {
+   "id": "KR-A3",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 14.368,
+   "y": 23.977,
+   "ruang": "TAMAN DALAM",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN DALAM",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: sudut pipa di sebelah label."
+   ]
+  },
+  {
+   "id": "KR-A4",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 15.619,
+   "y": 21.278,
+   "ruang": "SHOWER TOILET KANTOR",
+   "ffl": -0.2,
+   "fflRuang": "SHOWER TOILET KANTOR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: simbol kran (FC-01) di toilet."
+   ]
+  },
+  {
+   "id": "KR-A5",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 21.816,
+   "y": 10.199,
+   "ruang": "CARPORT",
+   "ffl": -0.2,
+   "fflRuang": "CARPORT",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: titik pipa terdekat dari label (ujung pipa tidak tergambar)."
+   ]
+  },
+  {
+   "id": "KR-A6",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 14.82,
+   "y": 8.835,
+   "ruang": "CARPORT",
+   "ffl": -0.2,
+   "fflRuang": "CARPORT",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: ujung cabang pipa."
+   ]
+  },
+  {
+   "id": "KR-A7",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 2.819,
+   "y": 7.834,
+   "ruang": "TAMAN",
+   "ffl": -0.25,
+   "fflRuang": "TAMAN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: ujung cabang pipa.",
+    "Muka taman −0,25 dari label FFL AR-101 terdekat (berjarak 4.008 mm)."
+   ]
+  },
+  {
+   "id": "KR-A8",
+   "jenis": "KR",
+   "sistem": "bersih",
+   "x": 10.659,
+   "y": 5.413,
+   "ruang": "TERAS TENGAH",
+   "ffl": -0.05,
+   "fflRuang": "TERAS TENGAH",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.6,
+   "usulanDasar": "kran taman di tiang pipa, umum 600 mm di atas tanah; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Kran berdiri di tiang pipa; tidak ada dinding di titik ini pada denah."
+   ],
+   "cek": [
+    "Letak: sudut pipa di sebelah label."
+   ]
+  },
+  {
+   "id": "P-A1",
+   "jenis": "P",
+   "sistem": "bersih",
+   "x": 15.619,
+   "y": 29.519,
+   "ruang": "TAMAN",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-103"
+   ],
+   "catatan": [
+    "Pompa sibel (benam) di dalam sumur bor menurut skema PL-103; denah tidak menggambar simbol P.",
+    "Kedalaman pompa mengikuti kedalaman sumur, belum ada di DED."
+   ],
+   "cek": [
+    "Letak = letak sumur bor PL-101.",
+    "Muka taman −0,35 dari label FFL AR-101 terdekat (berjarak 5.061 mm)."
+   ]
+  },
+  {
+   "id": "KZ-A1",
+   "jenis": "KZ",
+   "sistem": "bersih",
+   "x": 4.623,
+   "y": 18.578,
+   "ruang": "DAPUR",
+   "ffl": 0.0,
+   "fflRuang": "DAPUR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: titik pipa terdekat dari label (pipa lewat di belakang meja)."
+   ]
+  },
+  {
+   "id": "KZ-A2",
+   "jenis": "KZ",
+   "sistem": "bersih",
+   "x": 12.169,
+   "y": 16.832,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak: ujung cabang pipa.",
+    "digeser 159 mm dari garis pipa ke muka dinding jadi"
+   ]
+  },
+  {
+   "id": "KZ-B1",
+   "jenis": "KZ",
+   "sistem": "bekas",
+   "x": 4.639,
+   "y": 18.578,
+   "ruang": "DAPUR",
+   "ffl": 0.0,
+   "fflRuang": "DAPUR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.45,
+   "usulanDasar": "lubang buang bak cuci piring umum 450 mm di atas lantai; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Lubang buang bak cuci piring. Bak penangkap lemak tidak digambar."
+   ],
+   "cek": [
+    "Letak dari ujung pipa buang di label KZ PL-201.",
+    "Ujung pipa di bawah bak cuci (gambar) 299 mm dari muka dinding; titik di muka dinding."
+   ]
+  },
+  {
+   "id": "KZ-B2",
+   "jenis": "KZ",
+   "sistem": "bekas",
+   "x": 12.169,
+   "y": 16.848,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.45,
+   "usulanDasar": "lubang buang bak cuci piring umum 450 mm di atas lantai; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Lubang buang bak cuci piring. Bak penangkap lemak tidak digambar."
+   ],
+   "cek": [
+    "Letak dari ujung pipa buang di label KZ PL-201."
+   ]
+  },
+  {
+   "id": "SW-A1",
+   "jenis": "SW",
+   "sistem": "bersih",
+   "x": 11.068,
+   "y": 23.48,
+   "ruang": "SHOWER TOILET ANAK",
+   "ffl": -0.1,
+   "fflRuang": "SHOWER TOILET ANAK",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "AR-905/906 tidak memberi angka tinggi kran shower; di gambar setinggi kran toilet lain (±1.050)."
+   ],
+   "cek": [
+    "Letak dari simbol kran shower di PL-101."
+   ]
+  },
+  {
+   "id": "SW-A2",
+   "jenis": "SW",
+   "sistem": "bersih",
+   "x": 6.819,
+   "y": 9.261,
+   "ruang": "SHOWER TOILET TAMU",
+   "ffl": -0.15,
+   "fflRuang": "SHOWER TOILET TAMU",
+   "tinggi": 1.05,
+   "tinggiDasar": "AR-901 potongan A dan AR-902 potongan C: kran shower 1.050 mm di atas lantai shower FFL −0,15",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak dari simbol kran shower di PL-101."
+   ]
+  },
+  {
+   "id": "SW-A3",
+   "jenis": "SW",
+   "sistem": "bersih",
+   "x": 5.269,
+   "y": 8.385,
+   "ruang": "SHOWER TOILET",
+   "ffl": -0.15,
+   "fflRuang": "SHOWER TOILET",
+   "tinggi": 1.05,
+   "tinggiDasar": "AR-903 potongan: 1.050 mm di atas lantai shower FFL −0,15 (sama dengan dasar ceruk dinding)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak dari simbol kran shower di PL-101."
+   ]
+  },
+  {
+   "id": "JW-A1",
+   "jenis": "JW",
+   "sistem": "bersih",
+   "x": 11.068,
+   "y": 23.038,
+   "ruang": "TOILET ANAK",
+   "ffl": -0.05,
+   "fflRuang": "TOILET ANAK",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak dari simbol jet washer di PL-101."
+   ]
+  },
+  {
+   "id": "JW-A2",
+   "jenis": "JW",
+   "sistem": "bersih",
+   "x": 15.619,
+   "y": 21.73,
+   "ruang": "TOILET KANTOR",
+   "ffl": -0.15,
+   "fflRuang": "TOILET KANTOR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak dari simbol jet washer di PL-101."
+   ]
+  },
+  {
+   "id": "JW-A3",
+   "jenis": "JW",
+   "sistem": "bersih",
+   "x": 3.967,
+   "y": 8.911,
+   "ruang": "TOILET",
+   "ffl": -0.1,
+   "fflRuang": "TOILET",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak dari simbol jet washer di PL-101."
+   ]
+  },
+  {
+   "id": "JW-A4",
+   "jenis": "JW",
+   "sistem": "bersih",
+   "x": 6.819,
+   "y": 8.61,
+   "ruang": "TOILET TAMU",
+   "ffl": -0.1,
+   "fflRuang": "TOILET TAMU",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "pasang": "dinding",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "Letak dari simbol jet washer di PL-101."
+   ]
+  },
+  {
+   "id": "B-A1",
+   "jenis": "B",
+   "sistem": "bersih",
+   "x": 15.87,
+   "y": 24.031,
+   "ruang": "DAK TOREN",
+   "ffl": 2.85,
+   "fflRuang": "DAK TOREN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "dak",
+   "ukuran": {
+    "lx": 0.45,
+    "ly": 0.648
+   },
+   "dalam": null,
+   "lembar": [
+    "PL-102",
+    "PL-103"
+   ],
+   "catatan": [
+    "Kotak putus-putus B di dak toren; skema PL-103 menyebutnya POMPA DORONG dengan jalur bypass.",
+    "Ukuran dari kotak simbol di PL-102, bukan ukuran pompa."
+   ],
+   "cek": [
+    "Dak toren +2,85 dari label AR-102."
+   ]
+  },
+  {
+   "id": "RD-H1",
+   "jenis": "RD",
+   "sistem": "hujan",
+   "x": 15.696,
+   "y": 24.62,
+   "ruang": "DAK TOREN",
+   "ffl": 2.85,
+   "fflRuang": "DAK TOREN",
+   "tinggi": 0.0,
+   "tinggiDasar": "lubang di permukaan dak (denah PL-402)",
+   "arah": null,
+   "pasang": "dak",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-402"
+   ],
+   "catatan": [
+    "Roof drain di dak toren +2,85 (AR-102)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "RD-H2",
+   "jenis": "RD",
+   "sistem": "hujan",
+   "x": 15.696,
+   "y": 21.048,
+   "ruang": "DAK TOREN",
+   "ffl": 2.85,
+   "fflRuang": "DAK TOREN",
+   "tinggi": 0.0,
+   "tinggiDasar": "lubang di permukaan dak (denah PL-402)",
+   "arah": null,
+   "pasang": "dak",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-402"
+   ],
+   "catatan": [
+    "Roof drain di dak toren +2,85 (AR-102)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "RD-H3",
+   "jenis": "RD",
+   "sistem": "hujan",
+   "x": 12.246,
+   "y": 5.408,
+   "ruang": "DAK ATAP",
+   "ffl": 2.5,
+   "fflRuang": "DAK ATAP",
+   "tinggi": 0.0,
+   "tinggiDasar": "lubang di permukaan dak (denah PL-402)",
+   "arah": null,
+   "pasang": "dak",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-402",
+    "PL-403"
+   ],
+   "catatan": [
+    "Roof drain di dak atap +2,50 (AR-102)."
+   ],
+   "cek": [
+    "PL-403 menggambar RD ini juga (label 381 mm dari simbol PL-402)."
+   ]
+  },
+  {
+   "id": "RD-H4",
+   "jenis": "RD",
+   "sistem": "hujan",
+   "x": 14.743,
+   "y": 5.408,
+   "ruang": "DAK ATAP",
+   "ffl": 2.5,
+   "fflRuang": "DAK ATAP",
+   "tinggi": 0.0,
+   "tinggiDasar": "lubang di permukaan dak (denah PL-402)",
+   "arah": null,
+   "pasang": "dak",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-402",
+    "PL-403"
+   ],
+   "catatan": [
+    "Roof drain di dak atap +2,50 (AR-102)."
+   ],
+   "cek": [
+    "PL-403 menggambar RD ini juga (label 433 mm dari simbol PL-402)."
+   ]
+  },
+  {
+   "id": "BK-B1",
+   "jenis": "BK",
+   "sistem": "bekas",
+   "x": 5.848,
+   "y": 24.258,
+   "ruang": "LAUNDRY",
+   "ffl": -0.1,
+   "fflRuang": "LAUNDRY",
+   "tinggi": 0.0,
+   "tinggiDasar": "tutup bak rata muka tanah/lantai (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "lx": 0.5,
+    "ly": 0.5
+   },
+   "dalam": 0.5,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Ukuran 500 x 500 mm dan dalam 500 mm dari PL-502 (pasangan bata merah, plat tutup 100 mm, rabat 100 mm).",
+    "Simbol di PL-201 503 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "BK-B2",
+   "jenis": "BK",
+   "sistem": "bekas",
+   "x": 22.797,
+   "y": 17.933,
+   "ruang": "TAMAN",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "tutup bak rata muka tanah/lantai (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "lx": 0.5,
+    "ly": 0.5
+   },
+   "dalam": 0.5,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Ukuran 500 x 500 mm dan dalam 500 mm dari PL-502 (pasangan bata merah, plat tutup 100 mm, rabat 100 mm).",
+    "Simbol di PL-201 503 mm."
+   ],
+   "cek": [
+    "Muka taman −0,35 dari label FFL AR-101 terdekat (berjarak 2.374 mm)."
+   ]
+  },
+  {
+   "id": "BK-B3",
+   "jenis": "BK",
+   "sistem": "bekas",
+   "x": 3.242,
+   "y": 17.303,
+   "ruang": "TAMAN",
+   "ffl": -0.25,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "tutup bak rata muka tanah/lantai (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "lx": 0.5,
+    "ly": 0.5
+   },
+   "dalam": 0.5,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Ukuran 500 x 500 mm dan dalam 500 mm dari PL-502 (pasangan bata merah, plat tutup 100 mm, rabat 100 mm).",
+    "Simbol di PL-201 497 mm."
+   ],
+   "cek": [
+    "Muka taman −0,25 dari label FFL AR-101 terdekat (berjarak 5.242 mm)."
+   ]
+  },
+  {
+   "id": "BK-B4",
+   "jenis": "BK",
+   "sistem": "bekas",
+   "x": 3.216,
+   "y": 9.221,
+   "ruang": "TAMAN",
+   "ffl": -0.25,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "tutup bak rata muka tanah/lantai (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "lx": 0.5,
+    "ly": 0.5
+   },
+   "dalam": 0.5,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Ukuran 500 x 500 mm dan dalam 500 mm dari PL-502 (pasangan bata merah, plat tutup 100 mm, rabat 100 mm).",
+    "Simbol di PL-201 497 mm."
+   ],
+   "cek": [
+    "Muka taman −0,25 dari label FFL AR-101 terdekat (berjarak 2.588 mm)."
+   ]
+  },
+  {
+   "id": "SK-A1",
+   "jenis": "SK",
+   "sistem": "bersih",
+   "x": 15.593,
+   "y": 20.113,
+   "ruang": "SELASAR",
+   "ffl": -0.5,
+   "fflRuang": "SELASAR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": null,
+   "dalam": null,
+   "usulan": 0.3,
+   "usulanDasar": "stop kran umum 300 mm di atas lantai atau tanah; bukan dari DED, menunggu jawaban arsitek",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Stop kran di ujung cabang menuju kolam; denah tidak menunjukkan dinding atau bak kran."
+   ],
+   "cek": [
+    "Letak dari pusat simbol stop kran (dua segitiga) di PL-101."
+   ]
+  },
+  {
+   "id": "ST-K1",
+   "jenis": "ST",
+   "sistem": "kotor",
+   "x": 9.431,
+   "y": 27.256,
+   "ruang": "TAMAN",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat penutup rata muka tanah (PL-501 potongan A dan B)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "lx": 3.5,
+    "ly": 1.8
+   },
+   "dalam": 2.8,
+   "lembar": [
+    "PL-301",
+    "PL-501"
+   ],
+   "catatan": [
+    "Bioseptic 5 m3 dalam bak beton luar 3.500 x 1.800 mm, dalam galian 2.800 mm (plat 150 + ruang 2.250 + plat dasar 200 + urugan 200) dari muka tanah −0,25 (PL-501).",
+    "Denah PL-301 menggambar lingkaran Ø 1995 mm; arah sisi panjang tidak ditentukan, di sini sisi panjang searah sumbu x."
+   ],
+   "cek": [
+    "Muka taman −0,35 dari label FFL AR-101 terdekat (berjarak 2.027 mm)."
+   ]
+  },
+  {
+   "id": "ST-K2",
+   "jenis": "ST",
+   "sistem": "kotor",
+   "x": 5.726,
+   "y": 6.254,
+   "ruang": "TERAS DEPAN",
+   "ffl": -0.2,
+   "fflRuang": "TERAS DEPAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat penutup rata muka tanah (PL-501 potongan A dan B)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "lx": 3.5,
+    "ly": 1.8
+   },
+   "dalam": 2.8,
+   "lembar": [
+    "PL-301",
+    "PL-501"
+   ],
+   "catatan": [
+    "Bioseptic 5 m3 dalam bak beton luar 3.500 x 1.800 mm, dalam galian 2.800 mm (plat 150 + ruang 2.250 + plat dasar 200 + urugan 200) dari muka tanah −0,25 (PL-501).",
+    "Denah PL-301 menggambar lingkaran Ø 1995 mm; arah sisi panjang tidak ditentukan, di sini sisi panjang searah sumbu x.",
+    "Letaknya di bawah lantai TERAS DEPAN (−0,20) menurut PL-301; tutup dan lubang kontrol harus bisa dibuka dari lantai itu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "RS-B1",
+   "jenis": "RS",
+   "sistem": "bekas",
+   "x": 22.797,
+   "y": 21.28,
+   "ruang": "TAMAN",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "d": 0.95
+   },
+   "dalam": 3.3,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Sumur resapan air bekas: buis beton Ø 800 mm, luar 950 mm, dalam 3.300 mm (PL-502).",
+    "Lingkaran di PL-201 799 mm = garis dalam buis."
+   ],
+   "cek": [
+    "Muka taman −0,35 dari label FFL AR-101 terdekat (berjarak 979 mm)."
+   ]
+  },
+  {
+   "id": "RS-B2",
+   "jenis": "RS",
+   "sistem": "bekas",
+   "x": 3.303,
+   "y": 7.366,
+   "ruang": "TAMAN",
+   "ffl": -0.25,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "d": 0.95
+   },
+   "dalam": 3.3,
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Sumur resapan air bekas: buis beton Ø 800 mm, luar 950 mm, dalam 3.300 mm (PL-502).",
+    "Lingkaran di PL-201 799 mm = garis dalam buis."
+   ],
+   "cek": [
+    "Muka taman −0,25 dari label FFL AR-101 terdekat (berjarak 4.433 mm)."
+   ]
+  },
+  {
+   "id": "RS-K1",
+   "jenis": "RS",
+   "sistem": "kotor",
+   "x": 6.033,
+   "y": 27.24,
+   "ruang": "TAMAN",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "d": 0.95
+   },
+   "dalam": 3.3,
+   "lembar": [
+    "PL-301",
+    "PL-502"
+   ],
+   "catatan": [
+    "Resapan buangan septictank: buis beton Ø 800 mm, luar 950 mm, dalam 3.300 mm (PL-502).",
+    "Lingkaran di PL-301 799 mm = garis dalam buis."
+   ],
+   "cek": [
+    "Muka taman −0,35 dari label FFL AR-101 terdekat (berjarak 4.859 mm); label lain hampir sama dekat atau terlalu jauh, muka ragu."
+   ]
+  },
+  {
+   "id": "RS-K2",
+   "jenis": "RS",
+   "sistem": "kotor",
+   "x": 3.573,
+   "y": 6.53,
+   "ruang": "TAMAN",
+   "ffl": -0.25,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "d": 0.95
+   },
+   "dalam": 3.3,
+   "lembar": [
+    "PL-301",
+    "PL-502"
+   ],
+   "catatan": [
+    "Resapan buangan septictank: buis beton Ø 800 mm, luar 950 mm, dalam 3.300 mm (PL-502).",
+    "Lingkaran di PL-301 799 mm = garis dalam buis."
+   ],
+   "cek": [
+    "Muka taman −0,25 dari label FFL AR-101 terdekat (berjarak 5.266 mm)."
+   ]
+  },
+  {
+   "id": "SR-H1",
+   "jenis": "SR",
+   "sistem": "hujan",
+   "x": 22.654,
+   "y": 25.8,
+   "ruang": "TAMAN",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "d": 0.95
+   },
+   "dalam": 3.3,
+   "lembar": [
+    "PL-401",
+    "PL-502"
+   ],
+   "catatan": [
+    "Sumur resapan air hujan: buis beton Ø 800 mm, luar 950 mm, dalam 3.300 mm (PL-502).",
+    "Lingkaran di PL-401 799 mm = garis dalam buis."
+   ],
+   "cek": [
+    "Muka taman −0,35 dari label FFL AR-101 terdekat (berjarak 5.500 mm)."
+   ]
+  },
+  {
+   "id": "SR-H2",
+   "jenis": "SR",
+   "sistem": "hujan",
+   "x": 15.489,
+   "y": 4.577,
+   "ruang": "HALAMAN GERBANG",
+   "ffl": -0.3,
+   "fflRuang": "HALAMAN GERBANG",
+   "tinggi": 0.0,
+   "tinggiDasar": "plat tutup rata muka tanah (PL-502 potongan A-A)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": {
+    "d": 0.95
+   },
+   "dalam": 3.3,
+   "lembar": [
+    "PL-401",
+    "PL-502"
+   ],
+   "catatan": [
+    "Sumur resapan air hujan: buis beton Ø 800 mm, luar 950 mm, dalam 3.300 mm (PL-502).",
+    "Lingkaran di PL-401 799 mm = garis dalam buis."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SB-A1",
+   "jenis": "SB",
+   "sistem": "bersih",
+   "x": 15.619,
+   "y": 29.519,
+   "ruang": "TAMAN",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN",
+   "tinggi": 0.0,
+   "tinggiDasar": "kepala sumur di muka tanah (simbol PL-101)",
+   "arah": null,
+   "pasang": "tanah",
+   "ukuran": null,
+   "dalam": null,
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Kepala sumur bor. Kedalaman tidak ada di DED."
+   ],
+   "cek": [
+    "Letak dari ujung pipa di label SUMUR BORE PL-101.",
+    "Muka taman −0,35 dari label FFL AR-101 terdekat (berjarak 5.061 mm)."
+   ]
+  },
+  {
+   "id": "TR-A1",
+   "jenis": "TR",
+   "sistem": "bersih",
+   "x": 16.635,
+   "y": 23.784,
+   "ruang": "DAK TOREN",
+   "ffl": 2.85,
+   "fflRuang": "DAK TOREN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "dak",
+   "ukuran": {
+    "d": 1.032
+   },
+   "dalam": null,
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Toren di dak toren. Garis tengah 1032 mm dari lingkaran simbol PL-102; alas 1132 x 1117 mm. Kapasitas tidak ditulis."
+   ],
+   "cek": [
+    "Dak toren +2,85 dari label AR-102."
+   ]
+  },
+  {
+   "id": "TR-A2",
+   "jenis": "TR",
+   "sistem": "bersih",
+   "x": 16.635,
+   "y": 22.67,
+   "ruang": "DAK TOREN",
+   "ffl": 2.85,
+   "fflRuang": "DAK TOREN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "arah": null,
+   "pasang": "dak",
+   "ukuran": {
+    "d": 1.032
+   },
+   "dalam": null,
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Toren di dak toren. Garis tengah 1032 mm dari lingkaran simbol PL-102; alas 1132 x 1111 mm. Kapasitas tidak ditulis."
+   ],
+   "cek": [
+    "Dak toren +2,85 dari label AR-102."
+   ]
+  }
+ ],
+ "jalur": [
+  {
+   "id": "bersih-01",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "titik": [
+    [
+     15.619,
+     29.519,
+     -0.35
+    ],
+    [
+     15.619,
+     25.908,
+     -0.35
+    ],
+    [
+     15.619,
+     25.906,
+     -0.2
+    ],
+    [
+     15.619,
+     24.825,
+     -0.2
+    ],
+    [
+     15.619,
+     24.823,
+     -0.35
+    ],
+    [
+     15.619,
+     24.517,
+     -0.35
+    ],
+    [
+     15.651,
+     24.517,
+     -0.35
+    ],
+    [
+     15.653,
+     24.517,
+     0.0
+    ],
+    [
+     15.693,
+     24.517,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "SB-A1",
+   "ke": "tegak-A1",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-02",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     2.819,
+     27.216,
+     -0.25
+    ],
+    [
+     2.819,
+     23.977,
+     -0.25
+    ],
+    [
+     3.769,
+     23.977,
+     -0.25
+    ],
+    [
+     3.771,
+     23.977,
+     -0.1
+    ],
+    [
+     3.986,
+     23.977,
+     -0.1
+    ]
+   ],
+   "arah": null,
+   "dari": "KR-A1",
+   "ke": "sambungan dengan bersih-06, bersih-07",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Tidak ada panah aliran di ruas ini.",
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-03",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "titik": [
+    [
+     15.693,
+     24.517,
+     2.85
+    ],
+    [
+     17.201,
+     24.517,
+     2.85
+    ],
+    [
+     17.201,
+     23.784,
+     2.85
+    ]
+   ],
+   "arah": "maju",
+   "dari": "tegak-A1",
+   "ke": "sambungan dengan bersih-13, bersih-14",
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Pipa di atas dak toren +2,85 (AR-102).",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-04",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     15.691,
+     24.356,
+     0.0
+    ],
+    [
+     15.653,
+     24.293,
+     0.0
+    ],
+    [
+     15.652,
+     24.292,
+     -0.35
+    ],
+    [
+     15.619,
+     24.238,
+     -0.35
+    ],
+    [
+     15.619,
+     23.91,
+     -0.35
+    ],
+    [
+     15.619,
+     23.908,
+     -0.1
+    ],
+    [
+     15.619,
+     22.502,
+     -0.1
+    ],
+    [
+     15.619,
+     22.5,
+     -0.15
+    ],
+    [
+     15.619,
+     22.429,
+     -0.15
+    ]
+   ],
+   "arah": "maju",
+   "dari": "tegak-A2",
+   "ke": "sambungan dengan bersih-18, bersih-20",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-05",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     6.118,
+     24.263,
+     -0.1
+    ],
+    [
+     6.118,
+     23.977,
+     -0.1
+    ]
+   ],
+   "arah": null,
+   "dari": "KR-A2",
+   "ke": "sambungan dengan bersih-07, bersih-08",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Tidak ada panah aliran di ruas ini.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-06",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     3.986,
+     23.977,
+     -0.1
+    ],
+    [
+     3.984,
+     20.905,
+     -0.1
+    ],
+    [
+     3.984,
+     20.903,
+     0.0
+    ],
+    [
+     3.983,
+     18.578,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-02, bersih-07",
+   "ke": "sambungan dengan bersih-25, bersih-26",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-07",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     6.118,
+     23.977,
+     -0.1
+    ],
+    [
+     3.986,
+     23.977,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-05, bersih-08",
+   "ke": "sambungan dengan bersih-02, bersih-06",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-08",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     9.417,
+     23.977,
+     -0.35
+    ],
+    [
+     6.228,
+     23.977,
+     -0.35
+    ],
+    [
+     6.226,
+     23.977,
+     -0.1
+    ],
+    [
+     6.118,
+     23.977,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-09, bersih-10",
+   "ke": "sambungan dengan bersih-05, bersih-07",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-09",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     9.417,
+     23.977,
+     -0.35
+    ],
+    [
+     9.417,
+     23.905,
+     -0.35
+    ],
+    [
+     9.417,
+     23.903,
+     -0.1
+    ],
+    [
+     9.417,
+     23.13,
+     -0.1
+    ],
+    [
+     9.417,
+     23.128,
+     -0.05
+    ],
+    [
+     9.417,
+     22.339,
+     -0.05
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-08, bersih-10",
+   "ke": "sambungan dengan bersih-11, bersih-21",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-10",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     11.068,
+     23.977,
+     -0.35
+    ],
+    [
+     9.417,
+     23.977,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-11, bersih-12",
+   "ke": "sambungan dengan bersih-08, bersih-09",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-11",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     11.068,
+     23.977,
+     -0.35
+    ],
+    [
+     11.068,
+     23.905,
+     -0.35
+    ],
+    [
+     11.068,
+     23.903,
+     -0.1
+    ],
+    [
+     11.068,
+     23.13,
+     -0.1
+    ],
+    [
+     11.068,
+     23.128,
+     -0.05
+    ],
+    [
+     11.068,
+     22.339,
+     -0.05
+    ],
+    [
+     9.417,
+     22.339,
+     -0.05
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-10, bersih-12",
+   "ke": "sambungan dengan bersih-09, bersih-21",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-12",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     14.368,
+     22.429,
+     -0.15
+    ],
+    [
+     14.368,
+     22.5,
+     -0.15
+    ],
+    [
+     14.368,
+     22.502,
+     -0.1
+    ],
+    [
+     14.368,
+     23.903,
+     -0.1
+    ],
+    [
+     14.368,
+     23.905,
+     -0.35
+    ],
+    [
+     14.368,
+     23.977,
+     -0.35
+    ],
+    [
+     11.068,
+     23.977,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-18, bersih-19",
+   "ke": "sambungan dengan bersih-10, bersih-11",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-13",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "titik": [
+    [
+     17.201,
+     23.784,
+     2.85
+    ],
+    [
+     17.201,
+     22.669,
+     2.85
+    ],
+    [
+     16.777,
+     22.659,
+     2.85
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-03, bersih-14",
+   "ke": "TR-A2",
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Pipa di atas dak toren +2,85 (AR-102).",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-14",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "titik": [
+    [
+     17.201,
+     23.784,
+     2.85
+    ],
+    [
+     16.635,
+     23.784,
+     2.85
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-03, bersih-13",
+   "ke": "TR-A1",
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Pipa di atas dak toren +2,85 (AR-102).",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-15",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "titik": [
+    [
+     15.91,
+     23.585,
+     2.85
+    ],
+    [
+     15.91,
+     23.437,
+     2.85
+    ]
+   ],
+   "arah": null,
+   "dari": "B-A1",
+   "ke": "sambungan dengan bersih-16, bersih-17",
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Tidak ada panah aliran di ruas ini.",
+    "Pipa di atas dak toren +2,85 (AR-102).",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-16",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "titik": [
+    [
+     16.095,
+     22.664,
+     2.85
+    ],
+    [
+     15.91,
+     22.664,
+     2.85
+    ],
+    [
+     15.91,
+     23.437,
+     2.85
+    ]
+   ],
+   "arah": "maju",
+   "dari": "TR-A2",
+   "ke": "sambungan dengan bersih-15, bersih-17",
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Pipa di atas dak toren +2,85 (AR-102).",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-17",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "titik": [
+    [
+     16.265,
+     23.437,
+     2.85
+    ],
+    [
+     15.91,
+     23.437,
+     2.85
+    ]
+   ],
+   "arah": null,
+   "dari": "TR-A1",
+   "ke": "sambungan dengan bersih-15, bersih-16",
+   "lembar": [
+    "PL-102"
+   ],
+   "catatan": [
+    "Tidak ada panah aliran di ruas ini.",
+    "Pipa di atas dak toren +2,85 (AR-102).",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-18",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     15.619,
+     22.429,
+     -0.15
+    ],
+    [
+     14.368,
+     22.429,
+     -0.15
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-04, bersih-20",
+   "ke": "sambungan dengan bersih-12, bersih-19",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-19",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     15.619,
+     20.979,
+     -0.2
+    ],
+    [
+     14.368,
+     20.979,
+     -0.2
+    ],
+    [
+     14.368,
+     21.578,
+     -0.2
+    ],
+    [
+     14.368,
+     21.58,
+     -0.15
+    ],
+    [
+     14.368,
+     22.429,
+     -0.15
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-20, bersih-22",
+   "ke": "sambungan dengan bersih-12, bersih-18",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-20",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     15.619,
+     22.429,
+     -0.15
+    ],
+    [
+     15.619,
+     21.58,
+     -0.15
+    ],
+    [
+     15.619,
+     21.578,
+     -0.2
+    ],
+    [
+     15.619,
+     20.979,
+     -0.2
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-04, bersih-18",
+   "ke": "sambungan dengan bersih-19, bersih-22",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-21",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     9.417,
+     22.339,
+     -0.05
+    ],
+    [
+     9.417,
+     22.265,
+     -0.05
+    ],
+    [
+     9.417,
+     22.263,
+     0.0
+    ],
+    [
+     9.417,
+     18.578,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-09, bersih-11",
+   "ke": "sambungan dengan bersih-26, bersih-27",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-22",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     15.619,
+     20.979,
+     -0.2
+    ],
+    [
+     15.619,
+     20.886,
+     -0.2
+    ],
+    [
+     15.619,
+     20.884,
+     -0.5
+    ],
+    [
+     15.619,
+     20.828,
+     -0.5
+    ]
+   ],
+   "arah": null,
+   "dari": "sambungan dengan bersih-19, bersih-20",
+   "ke": "sambungan dengan bersih-23, bersih-24",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Tidak ada panah aliran di ruas ini.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-23",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     15.619,
+     20.828,
+     -0.5
+    ],
+    [
+     15.619,
+     20.251,
+     -0.5
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-22, bersih-24",
+   "ke": "ujung pipa dekat SK-A1 (ujung tidak diberi keterangan)",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-24",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     15.619,
+     20.828,
+     -0.5
+    ],
+    [
+     18.714,
+     20.828,
+     -0.5
+    ],
+    [
+     18.716,
+     20.828,
+     0.0
+    ],
+    [
+     21.244,
+     20.828,
+     0.0
+    ],
+    [
+     21.246,
+     20.828,
+     -0.2
+    ],
+    [
+     21.816,
+     20.828,
+     -0.2
+    ],
+    [
+     21.816,
+     5.403,
+     -0.2
+    ],
+    [
+     14.817,
+     5.41,
+     -0.2
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-22, bersih-23",
+   "ke": "sambungan dengan bersih-34, bersih-39",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 4 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-25",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     3.983,
+     18.578,
+     0.0
+    ],
+    [
+     3.983,
+     18.505,
+     0.0
+    ],
+    [
+     3.983,
+     18.503,
+     -0.1
+    ],
+    [
+     3.981,
+     16.355,
+     -0.1
+    ],
+    [
+     3.981,
+     16.353,
+     0.0
+    ],
+    [
+     3.977,
+     9.687,
+     0.0
+    ],
+    [
+     3.977,
+     9.685,
+     -0.1
+    ],
+    [
+     3.977,
+     9.607,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-06, bersih-26",
+   "ke": "sambungan dengan bersih-30, bersih-31",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-26",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     9.417,
+     18.578,
+     0.0
+    ],
+    [
+     3.983,
+     18.578,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-21, bersih-27",
+   "ke": "sambungan dengan bersih-06, bersih-25",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-27",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     12.169,
+     16.832,
+     0.0
+    ],
+    [
+     12.169,
+     18.578,
+     0.0
+    ],
+    [
+     9.417,
+     18.578,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-28, bersih-29",
+   "ke": "sambungan dengan bersih-21, bersih-26",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-28",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     9.343,
+     7.908,
+     0.1
+    ],
+    [
+     12.169,
+     7.908,
+     0.1
+    ],
+    [
+     12.169,
+     11.835,
+     0.1
+    ],
+    [
+     12.169,
+     11.837,
+     0.0
+    ],
+    [
+     12.169,
+     16.832,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-38, bersih-39",
+   "ke": "sambungan dengan bersih-27, bersih-29",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 3 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-29",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     12.169,
+     16.832,
+     0.0
+    ],
+    [
+     12.01,
+     16.832,
+     0.0
+    ]
+   ],
+   "arah": null,
+   "dari": "sambungan dengan bersih-27, bersih-28",
+   "ke": "ujung pipa dekat KZ-A2 (ujung tidak diberi keterangan)",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Tidak ada panah aliran di ruas ini.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-30",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     3.977,
+     9.607,
+     -0.1
+    ],
+    [
+     5.269,
+     9.607,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-25, bersih-31",
+   "ke": "sambungan dengan bersih-32, bersih-33",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-31",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     3.977,
+     9.607,
+     -0.1
+    ],
+    [
+     3.977,
+     8.712,
+     -0.1
+    ],
+    [
+     3.977,
+     8.71,
+     -0.15
+    ],
+    [
+     3.976,
+     7.908,
+     -0.15
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-25, bersih-30",
+   "ke": "sambungan dengan bersih-35, bersih-36",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-32",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     5.269,
+     9.607,
+     -0.1
+    ],
+    [
+     5.339,
+     9.607,
+     -0.1
+    ],
+    [
+     5.341,
+     9.607,
+     -0.15
+    ],
+    [
+     6.819,
+     9.607,
+     -0.15
+    ],
+    [
+     6.819,
+     8.912,
+     -0.15
+    ],
+    [
+     6.819,
+     8.91,
+     -0.1
+    ],
+    [
+     6.819,
+     7.908,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-30, bersih-33",
+   "ke": "sambungan dengan bersih-37, bersih-38",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-33",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     5.269,
+     9.607,
+     -0.1
+    ],
+    [
+     5.269,
+     8.712,
+     -0.1
+    ],
+    [
+     5.269,
+     8.71,
+     -0.15
+    ],
+    [
+     5.269,
+     7.908,
+     -0.15
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-30, bersih-32",
+   "ke": "sambungan dengan bersih-36, bersih-37",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-34",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     14.817,
+     5.41,
+     -0.2
+    ],
+    [
+     14.817,
+     8.835,
+     -0.2
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-24, bersih-39",
+   "ke": "KR-A6",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-35",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     3.976,
+     7.908,
+     -0.15
+    ],
+    [
+     3.771,
+     7.908,
+     -0.15
+    ],
+    [
+     3.769,
+     7.908,
+     -0.25
+    ],
+    [
+     2.819,
+     7.908,
+     -0.25
+    ],
+    [
+     2.819,
+     7.834,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-31, bersih-36",
+   "ke": "KR-A7",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-36",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     3.976,
+     7.908,
+     -0.15
+    ],
+    [
+     5.269,
+     7.908,
+     -0.15
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-31, bersih-35",
+   "ke": "sambungan dengan bersih-33, bersih-37",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-37",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     5.269,
+     7.908,
+     -0.15
+    ],
+    [
+     5.339,
+     7.908,
+     -0.15
+    ],
+    [
+     5.341,
+     7.908,
+     -0.1
+    ],
+    [
+     6.819,
+     7.908,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-33, bersih-36",
+   "ke": "sambungan dengan bersih-32, bersih-38",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bersih-38",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     6.819,
+     7.908,
+     -0.1
+    ],
+    [
+     6.889,
+     7.908,
+     -0.1
+    ],
+    [
+     6.891,
+     7.908,
+     0.1
+    ],
+    [
+     9.343,
+     7.908,
+     0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-32, bersih-37",
+   "ke": "sambungan dengan bersih-28, bersih-39",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bersih-39",
+   "sistem": "bersih",
+   "diameter": "Ø 1/2\"",
+   "d": 0.022,
+   "titik": [
+    [
+     14.817,
+     5.41,
+     -0.2
+    ],
+    [
+     14.621,
+     5.41,
+     -0.2
+    ],
+    [
+     14.619,
+     5.41,
+     -0.35
+    ],
+    [
+     12.704,
+     5.411,
+     -0.35
+    ],
+    [
+     12.702,
+     5.411,
+     -0.25
+    ],
+    [
+     12.361,
+     5.412,
+     -0.25
+    ],
+    [
+     12.359,
+     5.412,
+     -0.05
+    ],
+    [
+     10.659,
+     5.413,
+     -0.05
+    ],
+    [
+     10.277,
+     5.382,
+     -0.05
+    ],
+    [
+     10.275,
+     5.382,
+     -0.25
+    ],
+    [
+     9.343,
+     5.306,
+     -0.25
+    ],
+    [
+     9.343,
+     6.365,
+     -0.25
+    ],
+    [
+     9.343,
+     6.367,
+     -0.05
+    ],
+    [
+     9.343,
+     7.835,
+     -0.05
+    ],
+    [
+     9.343,
+     7.837,
+     0.1
+    ],
+    [
+     9.343,
+     7.908,
+     0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bersih-24, bersih-34",
+   "ke": "sambungan dengan bersih-28, bersih-38",
+   "lembar": [
+    "PL-101"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat; sebagian jalur di taman tanpa label FFL yang jelas, muka ragu.",
+    "Diameter dari 2 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-01",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     5.597,
+     24.258,
+     -0.1
+    ],
+    [
+     3.771,
+     24.258,
+     -0.1
+    ],
+    [
+     3.769,
+     24.258,
+     -0.25
+    ],
+    [
+     3.242,
+     24.258,
+     -0.25
+    ],
+    [
+     3.242,
+     18.578,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "BK-B1",
+   "ke": "sambungan dengan bekas-05, bekas-06",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 2 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-02",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     11.031,
+     23.48,
+     -0.1
+    ],
+    [
+     11.139,
+     23.48,
+     -0.1
+    ],
+    [
+     11.141,
+     23.48,
+     0.0
+    ],
+    [
+     14.289,
+     23.48,
+     0.0
+    ],
+    [
+     14.291,
+     23.48,
+     -0.1
+    ],
+    [
+     15.689,
+     23.48,
+     -0.1
+    ],
+    [
+     15.691,
+     23.48,
+     0.0
+    ],
+    [
+     20.7,
+     23.48,
+     0.0
+    ],
+    [
+     20.702,
+     23.48,
+     -0.2
+    ],
+    [
+     21.934,
+     23.48,
+     -0.2
+    ],
+    [
+     21.936,
+     23.48,
+     -0.35
+    ],
+    [
+     22.795,
+     23.48,
+     -0.35
+    ],
+    [
+     22.795,
+     21.278,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "FD-B1",
+   "ke": "RS-B1",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 4 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-03",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     15.577,
+     21.278,
+     -0.2
+    ],
+    [
+     15.689,
+     21.278,
+     -0.2
+    ],
+    [
+     15.691,
+     21.278,
+     0.0
+    ],
+    [
+     20.7,
+     21.278,
+     0.0
+    ],
+    [
+     20.702,
+     21.278,
+     -0.2
+    ],
+    [
+     21.934,
+     21.278,
+     -0.2
+    ],
+    [
+     21.936,
+     21.278,
+     -0.35
+    ],
+    [
+     22.795,
+     21.278,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "FD-B2",
+   "ke": "RS-B1",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 2 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-04",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     22.795,
+     21.278,
+     -0.35
+    ],
+    [
+     22.795,
+     18.626,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "RS-B1",
+   "ke": "sambungan dengan bekas-07, bekas-08",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-05",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     4.639,
+     18.878,
+     0.0
+    ],
+    [
+     4.277,
+     18.578,
+     0.0
+    ],
+    [
+     3.771,
+     18.578,
+     0.0
+    ],
+    [
+     3.769,
+     18.578,
+     -0.25
+    ],
+    [
+     3.242,
+     18.578,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "KZ-B1",
+   "ke": "sambungan dengan bekas-01, bekas-06",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-06",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     3.242,
+     18.578,
+     -0.25
+    ],
+    [
+     3.216,
+     17.303,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bekas-01, bekas-05",
+   "ke": "BK-B3",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bekas-07",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     20.297,
+     18.626,
+     -1.0
+    ],
+    [
+     20.633,
+     18.626,
+     -1.0
+    ],
+    [
+     20.635,
+     18.626,
+     -0.2
+    ],
+    [
+     21.934,
+     18.626,
+     -0.2
+    ],
+    [
+     21.936,
+     18.626,
+     -0.35
+    ],
+    [
+     22.795,
+     18.626,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "kolam ikan (PIPA BUANG KOLAM IKAN)",
+   "ke": "sambungan dengan bekas-04, bekas-08",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-08",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     22.795,
+     18.626,
+     -0.35
+    ],
+    [
+     22.795,
+     17.933,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bekas-04, bekas-07",
+   "ke": "BK-B2",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bekas-09",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     22.795,
+     17.933,
+     -0.35
+    ],
+    [
+     22.795,
+     3.15,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "BK-B2",
+   "ke": "saluran lingkungan",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat; sebagian jalur di taman tanpa label FFL yang jelas, muka ragu.",
+    "Diameter dari 3 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-10",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     3.216,
+     17.303,
+     -0.25
+    ],
+    [
+     3.216,
+     9.258,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "BK-B3",
+   "ke": "BK-B4",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 3 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-11",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     12.169,
+     16.848,
+     0.0
+    ],
+    [
+     6.891,
+     16.848,
+     0.0
+    ],
+    [
+     6.889,
+     16.848,
+     -0.1
+    ],
+    [
+     4.558,
+     16.848,
+     -0.1
+    ],
+    [
+     3.82,
+     17.303,
+     -0.1
+    ],
+    [
+     3.771,
+     17.303,
+     -0.1
+    ],
+    [
+     3.769,
+     17.303,
+     -0.25
+    ],
+    [
+     3.216,
+     17.303,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "KZ-B2",
+   "ke": "BK-B3",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 2 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-12",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     3.216,
+     9.258,
+     -0.25
+    ],
+    [
+     3.216,
+     7.75,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "BK-B4",
+   "ke": "RS-B2",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bekas-13",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     5.118,
+     9.258,
+     -0.1
+    ],
+    [
+     3.771,
+     9.258,
+     -0.1
+    ],
+    [
+     3.769,
+     9.258,
+     -0.25
+    ],
+    [
+     3.216,
+     9.258,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan bekas-14, bekas-15",
+   "ke": "BK-B4",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "bekas-14",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     5.118,
+     8.686,
+     -0.15
+    ],
+    [
+     5.118,
+     8.71,
+     -0.15
+    ],
+    [
+     5.118,
+     8.712,
+     -0.1
+    ],
+    [
+     5.118,
+     9.258,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "FD-B4",
+   "ke": "sambungan dengan bekas-13, bekas-15",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bekas-15",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     6.666,
+     9.258,
+     -0.15
+    ],
+    [
+     5.341,
+     9.258,
+     -0.15
+    ],
+    [
+     5.339,
+     9.258,
+     -0.1
+    ],
+    [
+     5.118,
+     9.258,
+     -0.1
+    ]
+   ],
+   "arah": "maju",
+   "dari": "FD-B3",
+   "ke": "sambungan dengan bekas-13, bekas-14",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "bekas-16",
+   "sistem": "bekas",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     3.3,
+     6.961,
+     -0.25
+    ],
+    [
+     3.3,
+     4.706,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "RS-B2",
+   "ke": "saluran lingkungan",
+   "lembar": [
+    "PL-201"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat; sebagian jalur di taman tanpa label FFL yang jelas, muka ragu.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-01",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     10.994,
+     27.253,
+     -0.35
+    ],
+    [
+     10.428,
+     27.253,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan kotor-02, kotor-03",
+   "ke": "ST-K1",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "kotor-02",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     10.597,
+     22.789,
+     -0.05
+    ],
+    [
+     10.994,
+     22.789,
+     -0.05
+    ],
+    [
+     10.994,
+     23.128,
+     -0.05
+    ],
+    [
+     10.994,
+     23.13,
+     -0.1
+    ],
+    [
+     10.994,
+     23.903,
+     -0.1
+    ],
+    [
+     10.994,
+     23.905,
+     -0.35
+    ],
+    [
+     10.994,
+     24.828,
+     -0.35
+    ],
+    [
+     10.994,
+     24.83,
+     -0.2
+    ],
+    [
+     10.994,
+     25.906,
+     -0.2
+    ],
+    [
+     10.994,
+     25.908,
+     -0.35
+    ],
+    [
+     10.994,
+     27.253,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "CL-K1",
+   "ke": "sambungan dengan kotor-01, kotor-03",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-03",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     15.54,
+     21.976,
+     -0.15
+    ],
+    [
+     14.365,
+     21.976,
+     -0.15
+    ],
+    [
+     14.365,
+     22.5,
+     -0.15
+    ],
+    [
+     14.365,
+     22.502,
+     -0.1
+    ],
+    [
+     14.365,
+     23.903,
+     -0.1
+    ],
+    [
+     14.365,
+     23.905,
+     -0.35
+    ],
+    [
+     14.365,
+     24.828,
+     -0.35
+    ],
+    [
+     14.365,
+     24.83,
+     -0.2
+    ],
+    [
+     14.365,
+     25.906,
+     -0.2
+    ],
+    [
+     14.365,
+     25.908,
+     -0.35
+    ],
+    [
+     14.365,
+     27.253,
+     -0.35
+    ],
+    [
+     10.994,
+     27.253,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "CL-K2",
+   "ke": "sambungan dengan kotor-01, kotor-02",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 3 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-04",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     5.629,
+     27.237,
+     -0.25
+    ],
+    [
+     3.02,
+     27.237,
+     -0.25
+    ],
+    [
+     3.02,
+     4.706,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "RS-K1",
+   "ke": "saluran lingkungan",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat; sebagian jalur di taman tanpa label FFL yang jelas, muka ragu.",
+    "Diameter dari 4 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-05",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     8.428,
+     27.237,
+     -0.35
+    ],
+    [
+     6.428,
+     27.237,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "ST-K1",
+   "ke": "RS-K1",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat; sebagian jalur di taman tanpa label FFL yang jelas, muka ragu.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-06",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     4.343,
+     9.152,
+     -0.1
+    ],
+    [
+     3.967,
+     9.152,
+     -0.1
+    ],
+    [
+     3.967,
+     8.712,
+     -0.1
+    ],
+    [
+     3.967,
+     8.71,
+     -0.15
+    ],
+    [
+     3.967,
+     7.837,
+     -0.15
+    ],
+    [
+     3.967,
+     7.835,
+     0.0
+    ],
+    [
+     3.967,
+     7.76,
+     0.0
+    ],
+    [
+     5.721,
+     7.76,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "CL-K3",
+   "ke": "sambungan dengan kotor-07, kotor-08",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Diameter dari 2 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-07",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     6.528,
+     8.358,
+     -0.1
+    ],
+    [
+     6.819,
+     8.358,
+     -0.1
+    ],
+    [
+     6.819,
+     7.837,
+     -0.1
+    ],
+    [
+     6.819,
+     7.835,
+     0.0
+    ],
+    [
+     6.819,
+     7.76,
+     0.0
+    ],
+    [
+     5.721,
+     7.76,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "CL-K4",
+   "ke": "sambungan dengan kotor-06, kotor-08",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-08",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     5.721,
+     7.76,
+     0.0
+    ],
+    [
+     5.721,
+     7.252,
+     0.0
+    ]
+   ],
+   "arah": "maju",
+   "dari": "sambungan dengan kotor-06, kotor-07",
+   "ke": "ST-K2",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "kotor-09",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     3.573,
+     6.53,
+     -0.25
+    ],
+    [
+     3.57,
+     6.53,
+     -0.25
+    ],
+    [
+     3.57,
+     4.664,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "RS-K2",
+   "ke": "saluran lingkungan",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat; sebagian jalur di taman tanpa label FFL yang jelas, muka ragu.",
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "kotor-10",
+   "sistem": "kotor",
+   "diameter": "Ø 4\"",
+   "d": 0.114,
+   "titik": [
+    [
+     4.782,
+     6.53,
+     0.0
+    ],
+    [
+     3.771,
+     6.53,
+     0.0
+    ],
+    [
+     3.769,
+     6.53,
+     -0.25
+    ],
+    [
+     3.573,
+     6.53,
+     -0.25
+    ]
+   ],
+   "arah": "maju",
+   "dari": "ST-K2",
+   "ke": "RS-K2",
+   "lembar": [
+    "PL-301"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "hujan-01",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     15.619,
+     24.617,
+     -0.35
+    ],
+    [
+     15.619,
+     24.823,
+     -0.35
+    ],
+    [
+     15.619,
+     24.825,
+     -0.2
+    ],
+    [
+     15.619,
+     25.787,
+     -0.2
+    ],
+    [
+     21.934,
+     25.787,
+     -0.2
+    ],
+    [
+     21.936,
+     25.787,
+     -0.35
+    ],
+    [
+     22.255,
+     25.787,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "tegak-H1",
+   "ke": "SR-H1",
+   "lembar": [
+    "PL-401"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat.",
+    "Diameter dari 3 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "hujan-02",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     22.654,
+     25.395,
+     -0.35
+    ],
+    [
+     22.654,
+     3.161,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "SR-H1",
+   "ke": "saluran lingkungan",
+   "lembar": [
+    "PL-401"
+   ],
+   "catatan": [
+    "Muka taman/halaman dari label FFL AR-101 terdekat; sebagian jalur di taman tanpa label FFL yang jelas, muka ragu.",
+    "Diameter dari 4 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "hujan-03",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     15.693,
+     21.045,
+     0.0
+    ],
+    [
+     15.691,
+     21.045,
+     0.0
+    ],
+    [
+     15.689,
+     21.045,
+     -0.2
+    ],
+    [
+     15.619,
+     21.045,
+     -0.2
+    ],
+    [
+     15.619,
+     21.578,
+     -0.2
+    ],
+    [
+     15.619,
+     21.58,
+     -0.15
+    ],
+    [
+     15.619,
+     22.5,
+     -0.15
+    ],
+    [
+     15.619,
+     22.502,
+     -0.1
+    ],
+    [
+     15.619,
+     23.908,
+     -0.1
+    ],
+    [
+     15.619,
+     23.91,
+     -0.35
+    ],
+    [
+     15.619,
+     24.617,
+     -0.35
+    ]
+   ],
+   "arah": "maju",
+   "dari": "tegak-H2",
+   "ke": "tegak-H1",
+   "lembar": [
+    "PL-401"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "hujan-04",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     12.243,
+     5.405,
+     -0.05
+    ],
+    [
+     12.359,
+     5.405,
+     -0.05
+    ],
+    [
+     12.361,
+     5.405,
+     -0.25
+    ],
+    [
+     12.701,
+     5.405,
+     -0.25
+    ],
+    [
+     12.703,
+     5.405,
+     -0.35
+    ],
+    [
+     14.619,
+     5.405,
+     -0.35
+    ],
+    [
+     14.621,
+     5.405,
+     -0.2
+    ],
+    [
+     14.743,
+     5.405,
+     -0.2
+    ]
+   ],
+   "arah": "maju",
+   "dari": "tegak-H3",
+   "ke": "tegak-H4",
+   "lembar": [
+    "PL-401"
+   ],
+   "catatan": [
+    "Diameter dari 1 label PIPA PVC di ruas ini."
+   ]
+  },
+  {
+   "id": "hujan-05",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     14.743,
+     5.405,
+     -0.2
+    ],
+    [
+     15.487,
+     5.405,
+     -0.2
+    ],
+    [
+     15.487,
+     5.194,
+     -0.2
+    ],
+    [
+     15.487,
+     5.192,
+     -0.3
+    ],
+    [
+     15.487,
+     4.971,
+     -0.3
+    ]
+   ],
+   "arah": "maju",
+   "dari": "tegak-H4",
+   "ke": "SR-H2",
+   "lembar": [
+    "PL-401"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada di ruas ini; diameter mengikuti ruas sambungan."
+   ]
+  },
+  {
+   "id": "hujan-06",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "titik": [
+    [
+     15.487,
+     4.172,
+     -0.3
+    ],
+    [
+     15.487,
+     3.732,
+     -0.3
+    ]
+   ],
+   "arah": "maju",
+   "dari": "SR-H2",
+   "ke": "saluran lingkungan",
+   "lembar": [
+    "PL-401"
+   ],
+   "catatan": [
+    "Diameter ragu: label diameter tidak ada; diameter mengikuti pipa yang masuk ke bak/sumur yang sama."
+   ]
+  }
+ ],
+ "tegak": [
+  {
+   "id": "tegak-A1",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "x": 15.696,
+   "y": 24.52,
+   "z0": 0.0,
+   "z1": 2.85,
+   "lembar": [
+    "PL-101",
+    "PL-102",
+    "PL-103"
+   ],
+   "catatan": [
+    "Pipa PVC Ø 1\" naik dari sumur bor ke toren (label KE TOREN AIR / DARI SUMUR BORE).",
+    "z0 = muka KANTOR ±0,00 di kaki pipa (pipa tanam, kedalaman tidak ada di DED); z1 = dak toren +2,85 (AR-102).",
+    "Lingkaran di PL-101 dan PL-102 berselisih 0 mm."
+   ]
+  },
+  {
+   "id": "tegak-A2",
+   "sistem": "bersih",
+   "diameter": "Ø 1\"",
+   "d": 0.032,
+   "x": 15.696,
+   "y": 24.355,
+   "z0": 0.0,
+   "z1": 2.85,
+   "lembar": [
+    "PL-101",
+    "PL-102",
+    "PL-103"
+   ],
+   "catatan": [
+    "Pipa PVC Ø 1\" turun dari toren ke jaringan rumah (label DARI TOREN / KE BAWAH).",
+    "z0 = muka KANTOR ±0,00 di kaki pipa (pipa tanam, kedalaman tidak ada di DED); z1 = dak toren +2,85 (AR-102).",
+    "Lingkaran di PL-101 dan PL-102 berselisih 0 mm.",
+    "Di dak, ujung atas pipa ini langsung menempel kotak B-A1 (pompa dorong), tanpa jalur terpisah di PL-102."
+   ]
+  },
+  {
+   "id": "tegak-H1",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "x": 15.696,
+   "y": 24.62,
+   "z0": 0.0,
+   "z1": 2.85,
+   "lembar": [
+    "PL-401",
+    "PL-402"
+   ],
+   "catatan": [
+    "Pipa PVC Ø 3\" KE BAWAH dari RD-H1.",
+    "z1 = dak toren +2,85 (AR-102); z0 = muka KANTOR ±0,00 di kaki pipa PL-401.",
+    "Kaki pipa di PL-401 berselisih 4 mm dari roof drain PL-402."
+   ]
+  },
+  {
+   "id": "tegak-H2",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "x": 15.696,
+   "y": 21.048,
+   "z0": 0.0,
+   "z1": 2.85,
+   "lembar": [
+    "PL-401",
+    "PL-402"
+   ],
+   "catatan": [
+    "Pipa PVC Ø 3\" KE BAWAH dari RD-H2.",
+    "z1 = dak toren +2,85 (AR-102); z0 = muka KANTOR ±0,00 di kaki pipa PL-401.",
+    "Kaki pipa di PL-401 berselisih 4 mm dari roof drain PL-402."
+   ]
+  },
+  {
+   "id": "tegak-H3",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "x": 12.246,
+   "y": 5.408,
+   "z0": -0.05,
+   "z1": 2.5,
+   "lembar": [
+    "PL-401",
+    "PL-402"
+   ],
+   "catatan": [
+    "Pipa PVC Ø 3\" KE BAWAH dari RD-H3.",
+    "z1 = dak atap +2,50 (AR-102); z0 = muka TERAS TENGAH −0,05 di kaki pipa PL-401.",
+    "Kaki pipa di PL-401 berselisih 4 mm dari roof drain PL-402."
+   ]
+  },
+  {
+   "id": "tegak-H4",
+   "sistem": "hujan",
+   "diameter": "Ø 3\"",
+   "d": 0.089,
+   "x": 14.743,
+   "y": 5.408,
+   "z0": -0.2,
+   "z1": 2.5,
+   "lembar": [
+    "PL-401",
+    "PL-402"
+   ],
+   "catatan": [
+    "Pipa PVC Ø 3\" KE BAWAH dari RD-H4.",
+    "z1 = dak atap +2,50 (AR-102); z0 = muka CARPORT −0,20 di kaki pipa PL-401.",
+    "Kaki pipa di PL-401 berselisih 3 mm dari roof drain PL-402."
+   ]
+  }
+ ],
+ "konflik": [
+  {
+   "tempat": "Seluruh pipa air bersih",
+   "ded": "PL-101 dan PL-102 menulis PIPA PVC (Ø 1\" dari sumur bor dan toren, Ø 1/2\" ke titik kran); skema PL-103 menulis PPR Ø 1/2\" untuk distribusi dan sirkuit tertutup tiap toilet, PVC Ø 1\" hanya dari sumur bor ke tandon. Kelas tekanan tidak ditulis di mana pun.",
+   "dipakai": "Diameter dari denah PL-101/PL-102; bahan (PVC atau PPR) belum ditentukan.",
+   "lembar": [
+    "PL-101",
+    "PL-102",
+    "PL-103"
+   ],
+   "elemen": [
+    "bersih-01",
+    "bersih-02",
+    "bersih-03",
+    "bersih-04",
+    "bersih-05",
+    "bersih-06",
+    "bersih-07",
+    "bersih-08",
+    "bersih-09",
+    "bersih-10",
+    "bersih-11",
+    "bersih-12",
+    "bersih-13",
+    "bersih-14",
+    "bersih-15",
+    "bersih-16",
+    "bersih-17",
+    "bersih-18",
+    "bersih-19",
+    "bersih-20",
+    "bersih-21",
+    "bersih-22",
+    "bersih-23",
+    "bersih-24",
+    "bersih-25",
+    "bersih-26",
+    "bersih-27",
+    "bersih-28",
+    "bersih-29",
+    "bersih-30",
+    "bersih-31",
+    "bersih-32",
+    "bersih-33",
+    "bersih-34",
+    "bersih-35",
+    "bersih-36",
+    "bersih-37",
+    "bersih-38",
+    "bersih-39"
+   ],
+   "kelompok": "bahan-pipa"
+  },
+  {
+   "tempat": "Toren di dak toren",
+   "ded": "PL-102 menggambar 2 toren berdampingan dengan pipa masuk ke masing-masing; skema PL-103 menggambar 1 TANDON. Kapasitas toren tidak ditulis.",
+   "dipakai": "2 toren sesuai denah PL-102.",
+   "lembar": [
+    "PL-102",
+    "PL-103"
+   ],
+   "elemen": [
+    "TR-A1",
+    "TR-A2"
+   ],
+   "kelompok": "toren-pompa"
+  },
+  {
+   "tempat": "Pompa air bersih",
+   "ded": "Legenda menulis P (pompa) dan B (booster). PL-103: POMPA SIBEL di sumur bor dan POMPA DORONG (simbol P) setelah tandon dengan JALUR BAYPASS. PL-102 menggambar kotak B setelah toren; tidak ada simbol P di denah mana pun. Daya dan kapasitas pompa tidak ditulis.",
+   "dipakai": "B-A1 = pompa dorong di dak toren (PL-102); P-A1 = pompa sibel di dalam sumur bor (letak sumur bor). Jalur bypass tidak digambar di denah.",
+   "lembar": [
+    "PL-101",
+    "PL-102",
+    "PL-103"
+   ],
+   "elemen": [
+    "B-A1",
+    "P-A1"
+   ],
+   "kelompok": "toren-pompa"
+  },
+  {
+   "tempat": "Shower toilet tamu, toilet kamar utama, toilet kamar anak",
+   "ded": "PL-103 menggambar 3 WH (water heater) dengan pipa air panas (merah) ke shower toilet tamu, toilet kamar utama, toilet kamar anak. PL-101 tidak menggambar WH maupun pipa air panas, legenda tidak punya kode WH.",
+   "dipakai": "Hanya pipa air dingin dari PL-101; letak WH dan pipa panas belum ada.",
+   "lembar": [
+    "PL-101",
+    "PL-103"
+   ],
+   "elemen": [
+    "SW-A1",
+    "SW-A3",
+    "SW-A2"
+   ],
+   "kelompok": "water-heater"
+  },
+  {
+   "tempat": "Semua pipa air bekas, kotor dan hujan",
+   "ded": "PL-201, PL-301 dan PL-401 hanya menulis diameter dan arah aliran. Kemiringan pipa, kedalaman dasar pipa (invert) di bak kontrol, septictank dan sumur resapan tidak ditulis.",
+   "dipakai": "Jalur di muka lantai/tanah (kolom muka); kedalaman pipa dibiarkan kosong.",
+   "lembar": [
+    "PL-201",
+    "PL-301",
+    "PL-401"
+   ],
+   "elemen": [
+    "bekas-01",
+    "bekas-02",
+    "bekas-03",
+    "bekas-04",
+    "bekas-05",
+    "bekas-06",
+    "bekas-07",
+    "bekas-08",
+    "bekas-09",
+    "bekas-10",
+    "bekas-11",
+    "bekas-12",
+    "bekas-13",
+    "bekas-14",
+    "bekas-15",
+    "bekas-16",
+    "kotor-01",
+    "kotor-02",
+    "kotor-03",
+    "kotor-04",
+    "kotor-05",
+    "kotor-06",
+    "kotor-07",
+    "kotor-08",
+    "kotor-09",
+    "kotor-10",
+    "hujan-01",
+    "hujan-02",
+    "hujan-03",
+    "hujan-04",
+    "hujan-05",
+    "hujan-06"
+   ],
+   "kelompok": "kemiringan"
+  },
+  {
+   "tempat": "Pipa air kotor",
+   "ded": "PL-301 tidak menggambar pipa udara (vent) dari kloset maupun dari septictank biofil.",
+   "dipakai": "Tanpa pipa udara.",
+   "lembar": [
+    "PL-301",
+    "PL-501"
+   ],
+   "elemen": [
+    "kotor-01",
+    "kotor-02",
+    "kotor-03",
+    "kotor-04",
+    "kotor-05",
+    "kotor-06",
+    "kotor-07",
+    "kotor-08",
+    "kotor-09",
+    "kotor-10"
+   ],
+   "kelompok": "kemiringan"
+  },
+  {
+   "tempat": "Buangan bak cuci piring",
+   "ded": "PL-201 menyambung buangan KZ langsung ke pipa air bekas dan bak kontrol; bak penangkap lemak (grease trap) tidak digambar.",
+   "dipakai": "Tanpa bak penangkap lemak.",
+   "lembar": [
+    "PL-201"
+   ],
+   "elemen": [
+    "KZ-B1",
+    "KZ-B2"
+   ],
+   "kelompok": "kemiringan"
+  },
+  {
+   "tempat": "Pipa air bersih melewati garis dinding",
+   "ded": "Jalur bersih di PL-101 melintasi garis dinding atau batas ruang 42 kali (di bawah dinding ada sloof dan pondasi). DED tidak menggambar lubang atau selongsong di pondasi dan sloof.",
+   "dipakai": "Jalur menembus dinding seperti digambar; titik ganti muka lantai disisipkan di kolom titik jalur.",
+   "lembar": [
+    "PL-101"
+   ],
+   "elemen": [
+    "bersih-01",
+    "bersih-02",
+    "bersih-04",
+    "bersih-06",
+    "bersih-08",
+    "bersih-09",
+    "bersih-11",
+    "bersih-12",
+    "bersih-19",
+    "bersih-20",
+    "bersih-21",
+    "bersih-22",
+    "bersih-24",
+    "bersih-25",
+    "bersih-26",
+    "bersih-28",
+    "bersih-31",
+    "bersih-32",
+    "bersih-33",
+    "bersih-35",
+    "bersih-37",
+    "bersih-38",
+    "bersih-39"
+   ],
+   "kelompok": "tembus"
+  },
+  {
+   "tempat": "Pipa air bekas melewati garis dinding",
+   "ded": "Jalur bekas di PL-201 melintasi garis dinding atau batas ruang 17 kali (di bawah dinding ada sloof dan pondasi). DED tidak menggambar lubang atau selongsong di pondasi dan sloof.",
+   "dipakai": "Jalur menembus dinding seperti digambar; titik ganti muka lantai disisipkan di kolom titik jalur.",
+   "lembar": [
+    "PL-201"
+   ],
+   "elemen": [
+    "bekas-01",
+    "bekas-02",
+    "bekas-03",
+    "bekas-05",
+    "bekas-07",
+    "bekas-11",
+    "bekas-13",
+    "bekas-14",
+    "bekas-15"
+   ],
+   "kelompok": "tembus"
+  },
+  {
+   "tempat": "Pipa air kotor melewati garis dinding",
+   "ded": "Jalur kotor di PL-301 melintasi garis dinding atau batas ruang 12 kali (di bawah dinding ada sloof dan pondasi). DED tidak menggambar lubang atau selongsong di pondasi dan sloof.",
+   "dipakai": "Jalur menembus dinding seperti digambar; titik ganti muka lantai disisipkan di kolom titik jalur.",
+   "lembar": [
+    "PL-301"
+   ],
+   "elemen": [
+    "kotor-02",
+    "kotor-03",
+    "kotor-06",
+    "kotor-07",
+    "kotor-10"
+   ],
+   "kelompok": "tembus"
+  },
+  {
+   "tempat": "Pipa air hujan melewati garis dinding",
+   "ded": "Jalur hujan di PL-401 melintasi garis dinding atau batas ruang 10 kali (di bawah dinding ada sloof dan pondasi). DED tidak menggambar lubang atau selongsong di pondasi dan sloof.",
+   "dipakai": "Jalur menembus dinding seperti digambar; titik ganti muka lantai disisipkan di kolom titik jalur.",
+   "lembar": [
+    "PL-401"
+   ],
+   "elemen": [
+    "hujan-01",
+    "hujan-03",
+    "hujan-04",
+    "hujan-05"
+   ],
+   "kelompok": "tembus"
+  },
+  {
+   "tempat": "Septictank biofil",
+   "ded": "PL-301 menggambar 2 septictank berupa lingkaran Ø 1995 mm; PL-501 hanya satu detail: Bioseptic 5 m3 dalam bak beton luar 3.500 x 1.800 mm, dalam galian 2.800 mm.",
+   "dipakai": "Ukuran dan dalam dari PL-501 untuk kedua septictank; sisi panjang searah sumbu x (tidak ditentukan DED).",
+   "lembar": [
+    "PL-301",
+    "PL-501"
+   ],
+   "elemen": [
+    "ST-K1",
+    "ST-K2"
+   ],
+   "kelompok": "septictank"
+  },
+  {
+   "tempat": "Buangan resapan septictank",
+   "ded": "PL-301 menyambung pipa PVC Ø 4\" dari resapan septictank ke saluran lingkungan.",
+   "dipakai": "Jalur digambar sampai saluran lingkungan seperti PL-301.",
+   "lembar": [
+    "PL-301"
+   ],
+   "elemen": [
+    "kotor-04",
+    "kotor-09"
+   ],
+   "kelompok": "septictank"
+  },
+  {
+   "tempat": "Sumur bor",
+   "ded": "PL-101 menaruh sumur bor 6.589 mm dari septictank biofil ST-K1 (PL-301, pusat ke pusat). Kedalaman sumur bor dan pompa sibel tidak ditulis.",
+   "dipakai": "Letak sesuai denah; kedalaman kosong.",
+   "lembar": [
+    "PL-101",
+    "PL-103",
+    "PL-301"
+   ],
+   "elemen": [
+    "SB-A1",
+    "ST-K1",
+    "P-A1"
+   ],
+   "kelompok": "sumur-bor"
+  },
+  {
+   "tempat": "Atap utama",
+   "ded": "PL-403 (denah air hujan atap) hanya memberi 2 roof drain di void dak atap; atap utama tidak diberi talang maupun pipa tegak. PL-401 hanya menerima air dari roof drain dak toren dan dak atap.",
+   "dipakai": "Hanya roof drain dan pipa yang digambar.",
+   "lembar": [
+    "PL-401",
+    "PL-402",
+    "PL-403"
+   ],
+   "elemen": [
+    "RD-H3",
+    "RD-H4",
+    "RD-H1",
+    "RD-H2"
+   ],
+   "kelompok": "air-hujan"
+  },
+  {
+   "tempat": "Kran air bersih",
+   "ded": "PL-101 menggambar 8 KR (2 di CARPORT, 1 di LAUNDRY, 1 di SHOWER TOILET KANTOR, 2 di TAMAN, 1 di TAMAN DALAM, 1 di TERAS TENGAH) dan 2 KZ. Skema PL-103 hanya 5 kran (keran cuci jemur, keran wudhu, keran caport, keran taman outdoor, keran kitchen zink) ditambah 1 kran toilet kantor. Tidak ada KR di dekat MUSHOLA untuk keran wudhu.",
+   "dipakai": "semua KR dan KZ di PL-101",
+   "lembar": [
+    "PL-101",
+    "PL-103"
+   ],
+   "elemen": [
+    "KR-A4",
+    "KR-A2",
+    "KR-A1",
+    "KR-A3",
+    "KR-A5",
+    "KR-A6",
+    "KR-A8",
+    "KR-A7",
+    "KZ-A1",
+    "KZ-A2"
+   ],
+   "kelompok": "kran"
+  },
+  {
+   "tempat": "Tinggi kran, jet washer, stop kran kloset, kitchen zink, shower toilet anak",
+   "ded": "Legenda PL tidak memberi tinggi. Detail toilet AR-901/902/903 hanya memberi 1.050 mm untuk kran shower toilet tamu dan utama; AR-905..908 tidak memberi angka. Tinggi kran taman, laundry, dapur dan stop kran kloset tidak ada.",
+   "dipakai": "usulan dari lantai jadi atau muka tanah, bukan dari DED: shower toilet anak 1.050 mm, jet washer 500 mm, stop kran kloset 200 mm, kran 600 mm, kran kitchen zink 500 mm, stop kran 300 mm, tengah pompa dorong 150 mm, tengah toren 550 mm, buangan kitchen zink 450 mm",
+   "lembar": [
+    "AR-901",
+    "AR-902",
+    "AR-903",
+    "AR-905",
+    "AR-906",
+    "AR-907",
+    "AR-908",
+    "PL-101"
+   ],
+   "elemen": [
+    "B-A1",
+    "CL-A1",
+    "CL-A2",
+    "CL-A3",
+    "CL-A4",
+    "JW-A1",
+    "JW-A2",
+    "JW-A3",
+    "JW-A4",
+    "KR-A1",
+    "KR-A2",
+    "KR-A3",
+    "KR-A4",
+    "KR-A5",
+    "KR-A6",
+    "KR-A7",
+    "KZ-A1",
+    "KZ-A2",
+    "KZ-B1",
+    "KZ-B2",
+    "SK-A1",
+    "SW-A1",
+    "TR-A1",
+    "TR-A2"
+   ],
+   "kelompok": "tinggi-keluaran"
+  },
+  {
+   "tempat": "Taman tanpa label FFL",
+   "ded": "AR-101 hanya memberi 5 label FFL taman (−0,25 taman barat, −0,35 taman utara, −0,35 taman timur); TAMAN MIRING di depan teras tengah dan sudut taman di antara label yang berbeda tidak diberi muka.",
+   "dipakai": "muka label FFL taman terdekat",
+   "lembar": [
+    "AR-101"
+   ],
+   "elemen": [
+    "RS-K1",
+    "bersih-39",
+    "bekas-09",
+    "bekas-16",
+    "kotor-04",
+    "kotor-05",
+    "kotor-09",
+    "hujan-02"
+   ],
+   "kelompok": "muka-taman"
+  },
+  {
+   "tempat": "Pipa air bersih mendatar",
+   "ded": "Catatan legenda: semua pipa vertikal ditanam di pasangan dinding. Tidak ada keterangan pipa mendatar lewat bawah lantai atau di atas plafon.",
+   "dipakai": "di 3D jalur digambar di muka lantai atau tanah di atasnya; tinggi pipa belum ada",
+   "lembar": [
+    "PL-101"
+   ],
+   "elemen": [
+    "bersih-01",
+    "bersih-02",
+    "bersih-03",
+    "bersih-04",
+    "bersih-05",
+    "bersih-06",
+    "bersih-07",
+    "bersih-08",
+    "bersih-09",
+    "bersih-10",
+    "bersih-11",
+    "bersih-12",
+    "bersih-13",
+    "bersih-14",
+    "bersih-15",
+    "bersih-16",
+    "bersih-17",
+    "bersih-18",
+    "bersih-19",
+    "bersih-20",
+    "bersih-21",
+    "bersih-22",
+    "bersih-23",
+    "bersih-24",
+    "bersih-25",
+    "bersih-26",
+    "bersih-27",
+    "bersih-28",
+    "bersih-29",
+    "bersih-30",
+    "bersih-31",
+    "bersih-32",
+    "bersih-33",
+    "bersih-34",
+    "bersih-35",
+    "bersih-36",
+    "bersih-37",
+    "bersih-38",
+    "bersih-39"
+   ],
+   "kelompok": "jalur-bersih"
+  }
+ ],
+ "kelompok": {
+  "bahan-pipa": {
+   "judul": "Bahan pipa air bersih: PVC di denah, PPR di skema",
+   "kenapa": "Pipa PPR disambung dengan las panas dan butuh alat berbeda; harus pasti sebelum pipa ditanam di dinding.",
+   "pertanyaan": "pipa-air-bersih-pvc-vs-ppr-kelas"
+  },
+  "toren-pompa": {
+   "judul": "Jumlah toren dan pompa berbeda antar lembar",
+   "kenapa": "Jumlah toren menentukan beban dak dan sambungan pipa di atas dak.",
+   "pertanyaan": "toren-pompa-spesifikasi"
+  },
+  "water-heater": {
+   "judul": "Water heater dan pipa air panas tidak ada di denah",
+   "kenapa": "Pipa air panas harus ditanam bersama pipa dingin sebelum dinding diplester.",
+   "pertanyaan": "water-heater-spesifikasi"
+  },
+  "kemiringan": {
+   "judul": "Kemiringan, kedalaman pipa buang, pipa udara dan bak lemak tidak ada",
+   "kenapa": "Tanpa kemiringan dan kedalaman, tukang tidak bisa menentukan galian dan ujung pipa di bak kontrol.",
+   "pertanyaan": "air-kotor-bekas-kemiringan-vent-grease-trap"
+  },
+  "tembus": {
+   "judul": "Pipa menembus pondasi dan sloof",
+   "kenapa": "Lubang di sloof harus disiapkan (selongsong) sebelum dicor; membobok sloof sesudahnya merusak struktur.",
+   "pertanyaan": "pipa-tembus"
+  },
+  "septictank": {
+   "judul": "Septictank dan resapan: bentuk, jumlah dan buangan",
+   "kenapa": "Ukuran galian septictank dan letak resapan harus pasti sebelum menggali.",
+   "pertanyaan": "septictank-resapan-jumlah-detail"
+  },
+  "sumur-bor": {
+   "judul": "Kedalaman sumur bor dan jaraknya ke septictank/resapan",
+   "pertanyaan": "sumur-bor-kedalaman-jarak-septictank"
+  },
+  "air-hujan": {
+   "judul": "Air hujan atap utama",
+   "pertanyaan": "air-hujan-atap"
+  },
+  "kran": {
+   "judul": "Jumlah dan letak kran berbeda antara denah PL-101 dan skema PL-103",
+   "kenapa": "Setiap kran butuh cabang pipa yang ditanam di dinding atau tanah."
+  },
+  "tinggi-keluaran": {
+   "judul": "Tinggi titik keluaran air dari lantai tidak ada di DED",
+   "jenis": "kurang",
+   "kenapa": "Pipa vertikal ditanam di dinding; ujungnya harus tepat di tinggi kran sebelum diplester."
+  },
+  "muka-taman": {
+   "judul": "Muka tanah taman yang tidak diberi FFL",
+   "jenis": "kurang",
+   "kenapa": "Kedalaman galian pipa dan tinggi kran taman diukur dari muka tanah."
+  },
+  "jalur-bersih": {
+   "judul": "Pipa air bersih mendatar lewat lantai atau plafon",
+   "jenis": "kurang",
+   "kenapa": "Menentukan apakah pipa ditanam di bawah lantai sebelum dicor atau digantung di atas plafon."
+  }
+ }
+}

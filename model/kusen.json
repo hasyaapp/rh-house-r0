@@ -1,0 +1,1953 @@
+{
+ "versi": "2026-12-08",
+ "sumber": "DED R0 Geo Arsitek 22-10-2026: denah kusen AR-601 (bawah) dan AR-602 (atas), lembar tipe AR-603 s.d. AR-616, lantai AR-101, cek tinggi AR-201/202/301/302. Letak dari vektor PDF lewat sheets.json link.affine. Panjang meter; a/b = ujung bukaan jadi di garis tengah dinding (koordinat model); ambang/kepala dari lantai jadi fflRuang (elevasi DED ffl). Objek model: names.json / model.json.",
+ "aturan": [
+  {
+   "keluarga": "alu",
+   "teks": "Kusen aluminium (P-1, P-2, P-3, J-3, J-4). AR-603, AR-604, AR-609 menggambar kusen rapat ke muka plester kolom dan menulis sealant keliling. Lubang kasar = ukuran kusen + 2 x (plester 15 + celah sealant 5): lebar +40, kepala +20. Pintu: kusen berdiri di lantai jadi, ambang kasar 0 (bata mulai dari lantai kasar). Jendela: ambang kasar 20 di bawah ambang kusen, tinggi +40. Plester 15: kolom praktis 120 (STR-002) digambar 150 di AR-601. Celah 5: usulan. Kusen dibuat setelah plester selesai dan diukur ulang di lapangan.",
+   "dasar": "usulan"
+  },
+  {
+   "keluarga": "geser",
+   "teks": "Pintu/jendela geser tanpa kusen tetap (PS-1, PS-2, PS-3, J-5). AR-604, AR-605, AR-606, AR-610: frameless, rel atas dan bawah Dekkson, sealant keliling; lebar bukaan jadi = jumlah lebar panel. Lubang kasar = bukaan jadi + plester 15 tiap sisi: lebar +30, kepala +15. Pintu: ambang kasar 0 (bata mulai dari lantai kasar). J-5: ambang kasar 15 di bawah ambang jadi, tinggi +30. Plester 15: kolom praktis 120 (STR-002) digambar 150 di AR-601.",
+   "dasar": "DED AR-604, AR-605, AR-606, AR-610, AR-601, STR-002"
+  },
+  {
+   "keluarga": "kaca",
+   "teks": "Kaca mati tanpa kusen (J-1, J-2, J-6 s.d. J-13) di antara kolom dan balok. AR-608 dan AR-611 hanya menulis sealant keliling. Lubang kasar = bukaan jadi + plester 15 tiap sisi beton/bata: lebar +30, tinggi +30 (J-1 duduk di lantai: +15). DED tidak menggambar cara kaca dijepit (alur, profil U atau hanya sealant), jadi ukuran ini MENUNGGU JAWABAN ARSITEK sebelum kolom dan balok di sekitar kaca dicor.",
+   "dasar": "usulan"
+  },
+  {
+   "keluarga": "pintu-kaca",
+   "teks": "Pintu kaca tempered tanpa kusen (PJ-1). AR-607 hanya memberi tampak, potongan dan denah. Lubang kasar = bukaan jadi + plester 15 tiap sisi: lebar +30, kepala +15; ambang kasar 0. Patch fitting bawah butuh lubang floor hinge/pivot di lantai dan patch atas butuh tumpuan di balok atas; DED tidak menggambar detailnya, MENUNGGU JAWABAN ARSITEK.",
+   "dasar": "usulan"
+  }
+ ],
+ "tipe": {
+  "P-1": {
+   "nama": "Pintu pivot",
+   "keluarga": "alu",
+   "lebar": 1.2,
+   "tinggi": 2.4,
+   "ambang": 0.0,
+   "kepala": 2.4,
+   "fflLembar": 0.0,
+   "bahan": "Kusen aluminium powder coating urat kayu (disesuaikan dengan HPL)",
+   "daun": "1 daun multiplek 8 mm fin. HPL, lebar daun 1.100 (kusen 50 tiap sisi), pivot, push/pull handle",
+   "lembar": [
+    "AR-603"
+   ],
+   "jumlah": 2
+  },
+  "P-2": {
+   "nama": "Pintu pivot",
+   "keluarga": "alu",
+   "lebar": 0.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "fflLembar": 0.0,
+   "bahan": "Kusen aluminium powder coating urat kayu (disesuaikan dengan HPL)",
+   "daun": "1 daun multiplek 8 mm fin. HPL, lebar daun 800 (kusen 50 tiap sisi), pivot, push/pull handle",
+   "lembar": [
+    "AR-603"
+   ],
+   "jumlah": 6
+  },
+  "P-3": {
+   "nama": "Pintu engsel",
+   "keluarga": "alu",
+   "lebar": 0.7,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "fflLembar": 0.0,
+   "bahan": "Kusen aluminium powder coating warna putih",
+   "daun": "1 daun aluminium powder coating putih, lebar daun 600 (kusen 50 tiap sisi), butt hinge, push/pull handle",
+   "lembar": [
+    "AR-604"
+   ],
+   "jumlah": 6
+  },
+  "PS-1": {
+   "nama": "Pintu geser kaca",
+   "keluarga": "geser",
+   "lebar": 2.35,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), sliding track atas & bawah, sealant keliling warna menyesuaikan kusen",
+   "daun": "2 panel aluminium 4\" ex. Inkalum + clear glass 8 mm, @1.175, handle Dekkson",
+   "lembar": [
+    "AR-604"
+   ],
+   "jumlah": 1
+  },
+  "PS-2": {
+   "nama": "Pintu geser kaca",
+   "keluarga": "geser",
+   "lebar": 3.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), sliding track atas & bawah, sealant keliling warna menyesuaikan kusen",
+   "daun": "4 panel aluminium 4\" ex. Inkalum + clear glass 8 mm, @975, handle Dekkson",
+   "lembar": [
+    "AR-605"
+   ],
+   "jumlah": 1
+  },
+  "PS-3": {
+   "nama": "Pintu geser kaca",
+   "keluarga": "geser",
+   "lebar": 3.65,
+   "tinggi": 2.4,
+   "ambang": 0.0,
+   "kepala": 2.4,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), sliding track atas & bawah, sealant keliling warna menyesuaikan kusen",
+   "daun": "4 panel aluminium 4\" ex. Inkalum + clear glass 8 mm, @913, handle Dekkson",
+   "lembar": [
+    "AR-606"
+   ],
+   "jumlah": 1
+  },
+  "PJ-1": {
+   "nama": "Pintu kaca pivot",
+   "keluarga": "pintu-kaca",
+   "lebar": 3.95,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), tempered glass 12 mm, patch fitting atas & bawah (180)",
+   "daun": "2 daun kaca tempered 12 mm @1.000 di tengah, pivot, handle hollow stainless 30x30x1,2; panel mati 975 di kedua ujung",
+   "lembar": [
+    "AR-607"
+   ],
+   "jumlah": 1
+  },
+  "J-1": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 2.85,
+   "tinggi": 0.4,
+   "ambang": 0.0,
+   "kepala": 0.4,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm, sealant keliling warna clear",
+   "daun": "2 lembar kaca @1.425, di bawah balok B2 120x250",
+   "lembar": [
+    "AR-608"
+   ],
+   "jumlah": 1
+  },
+  "J-2": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 0.2,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm, sealant keliling warna clear",
+   "daun": "1 lembar kaca",
+   "lembar": [
+    "AR-608"
+   ],
+   "jumlah": 1
+  },
+  "J-3": {
+   "nama": "Jendela pivot",
+   "keluarga": "alu",
+   "lebar": 0.65,
+   "tinggi": 1.6,
+   "ambang": 1.25,
+   "kepala": 2.85,
+   "fflLembar": -0.05,
+   "bahan": "Kusen aluminium powder coating hitam ex. Incalum, sealant keliling warna menyesuaikan kusen",
+   "daun": "1 daun aluminium hitam + clear glass 5 mm, pivot, push/pull handle",
+   "lembar": [
+    "AR-609"
+   ],
+   "jumlah": 1
+  },
+  "J-4": {
+   "nama": "Jendela geser",
+   "keluarga": "alu",
+   "lebar": 2.85,
+   "tinggi": 0.8,
+   "ambang": 0.8,
+   "kepala": 1.6,
+   "fflLembar": 0.0,
+   "bahan": "Kusen aluminium powder coating hitam ex. Incalum, top & bottom rail Dekkson, sealant keliling",
+   "daun": "2 panel aluminium hitam + clear glass 5 mm @1.425, di bawah balok B2 120x250",
+   "lembar": [
+    "AR-609"
+   ],
+   "jumlah": 1
+  },
+  "J-5": {
+   "nama": "Jendela geser",
+   "keluarga": "geser",
+   "lebar": 2.4,
+   "tinggi": 1.1,
+   "ambang": 0.8,
+   "kepala": 1.9,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen tetap (FRAMELESS di tabel), top & bottom rail Dekkson, sealant keliling warna menyesuaikan kusen",
+   "daun": "2 panel aluminium hitam ex. Incalum + clear glass 5 mm @1.200, di bawah balok B3 120x200",
+   "lembar": [
+    "AR-610"
+   ],
+   "jumlah": 2
+  },
+  "J-6": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 4.75,
+   "tinggi": 1.2,
+   "ambang": 0.8,
+   "kepala": 2.0,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm, sambungan kaca, sealant keliling",
+   "daun": "4 lembar kaca @1.187, di bawah balok B3 120x200",
+   "lembar": [
+    "AR-611"
+   ],
+   "jumlah": 1
+  },
+  "J-7": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 5.2,
+   "tinggi": 0.4,
+   "ambang": 2.6,
+   "kepala": 3.0,
+   "fflLembar": 0.1,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm, sambungan kaca",
+   "daun": "4 lembar kaca @1.300",
+   "lembar": [
+    "AR-612"
+   ],
+   "jumlah": 1
+  },
+  "J-8": {
+   "nama": "Kaca mati miring",
+   "keluarga": "kaca",
+   "lebar": 2.0,
+   "tinggi": 0.8,
+   "ambang": 3.0,
+   "kepala": 3.8,
+   "fflLembar": 0.1,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm, sambungan kaca",
+   "daun": "2 lembar kaca @1.000, sisi atas miring mengikuti atap: tinggi 400 di satu ujung, 800 di ujung lain",
+   "lembar": [
+    "AR-613"
+   ],
+   "jumlah": 1,
+   "catatan": "Kepala 3.400 (ujung selatan) s.d. 3.800 (ujung utara) dari FFL +0,10, mengikuti kemiringan atap (AR-613)."
+  },
+  "J-9": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 1.4,
+   "tinggi": 0.4,
+   "ambang": 2.7,
+   "kepala": 3.1,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm",
+   "daun": "1 lembar kaca",
+   "lembar": [
+    "AR-613"
+   ],
+   "jumlah": 1
+  },
+  "J-10": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 1.3,
+   "tinggi": 0.4,
+   "ambang": 2.7,
+   "kepala": 3.1,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm",
+   "daun": "1 lembar kaca",
+   "lembar": [
+    "AR-614"
+   ],
+   "jumlah": 1
+  },
+  "J-11": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 1.65,
+   "tinggi": 1.0,
+   "ambang": 2.7,
+   "kepala": 3.7,
+   "fflLembar": -0.05,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm",
+   "daun": "1 lembar kaca",
+   "lembar": [
+    "AR-614"
+   ],
+   "jumlah": 1
+  },
+  "J-12": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 4.12,
+   "tinggi": 0.7,
+   "ambang": 3.1,
+   "kepala": 3.8,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm",
+   "daun": "4 lembar kaca @1.030",
+   "lembar": [
+    "AR-615"
+   ],
+   "jumlah": 1
+  },
+  "J-13": {
+   "nama": "Kaca mati",
+   "keluarga": "kaca",
+   "lebar": 4.4,
+   "tinggi": 0.7,
+   "ambang": 3.1,
+   "kepala": 3.8,
+   "fflLembar": 0.0,
+   "bahan": "Tanpa kusen (frameless), clear glass 8 mm",
+   "daun": "4 lembar kaca @1.100",
+   "lembar": [
+    "AR-616"
+   ],
+   "jumlah": 1
+  }
+ },
+ "kusen": [
+  {
+   "id": "P-1-01",
+   "tipe": "P-1",
+   "obj": 50,
+   "ruang": [
+    "R. KELUARGA + MAKAN",
+    "SELASAR"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "a": [
+    12.24,
+    19.627
+   ],
+   "b": [
+    12.24,
+    20.827
+   ],
+   "tebal": 0.15,
+   "lebar": 1.2,
+   "tinggi": 2.4,
+   "ambang": 0.0,
+   "kepala": 2.4,
+   "kasar": {
+    "lebar": 1.24,
+    "tinggi": 2.42,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke R. KELUARGA + MAKAN, poros pivot di ujung selatan (dekat as 9)",
+   "lembar": [
+    "AR-601",
+    "AR-603",
+    "AR-301"
+   ],
+   "catatan": [
+    "Lantai SELASAR −0,50 lebih rendah 500 dari lantai R. KELUARGA + MAKAN ±0,00: ada turunan di ambang."
+   ],
+   "cek": [
+    "Cocok dengan AR-301 Potongan B: tinggi 2.400, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "P-1-02",
+   "tipe": "P-1",
+   "obj": 24,
+   "ruang": [
+    "TERAS",
+    "VESTIBULE"
+   ],
+   "ffl": -0.05,
+   "fflRuang": "TERAS",
+   "a": [
+    13.574,
+    6.559
+   ],
+   "b": [
+    13.574,
+    7.759
+   ],
+   "tebal": 0.1,
+   "lebar": 1.2,
+   "tinggi": 2.4,
+   "ambang": 0.0,
+   "kepala": 2.4,
+   "kasar": {
+    "lebar": 1.24,
+    "tinggi": 2.42,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke TERAS, poros pivot di ujung selatan (dekat as 3)",
+   "lembar": [
+    "AR-601",
+    "AR-603",
+    "AR-301"
+   ],
+   "catatan": [
+    "Kusen berdiri bebas di antara dua dinding melintang, tidak di dalam dinding; tebal = tebal kusen 101."
+   ],
+   "cek": [
+    "Model 3D memasang kaki kusen di +0,10, lantai acuan −0,05.",
+    "Cocok dengan AR-301 Potongan B: tinggi 2.400, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "P-2-01",
+   "tipe": "P-2",
+   "obj": 111,
+   "ruang": [
+    "KANTOR",
+    "TERAS KANTOR"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "a": [
+    15.691,
+    22.58
+   ],
+   "b": [
+    15.691,
+    23.48
+   ],
+   "tebal": 0.15,
+   "lebar": 0.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 0.94,
+    "tinggi": 2.32,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke KANTOR, poros pivot di ujung selatan (dekat as 12)",
+   "lembar": [
+    "AR-601",
+    "AR-603"
+   ],
+   "catatan": [
+    "Lantai TERAS KANTOR −0,10 lebih rendah 100 dari lantai KANTOR ±0,00: ada turunan di ambang."
+   ],
+   "cek": []
+  },
+  {
+   "id": "P-2-02",
+   "tipe": "P-2",
+   "obj": 101,
+   "ruang": [
+    "R. TIDUR 1",
+    "LOBI"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 1",
+   "a": [
+    9.341,
+    20.979
+   ],
+   "b": [
+    9.341,
+    21.878
+   ],
+   "tebal": 0.15,
+   "lebar": 0.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 0.94,
+    "tinggi": 2.32,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke R. TIDUR 1, poros pivot di ujung selatan (dekat as 10)",
+   "lembar": [
+    "AR-601",
+    "AR-603"
+   ],
+   "catatan": [
+    "Antara kusen dan kolom di sisi as 11 ada dinding bata ±310 (AR-601)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "P-2-03",
+   "tipe": "P-2",
+   "obj": 102,
+   "ruang": [
+    "R. TIDUR 2",
+    "LOBI"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 2",
+   "a": [
+    11.14,
+    20.979
+   ],
+   "b": [
+    11.14,
+    21.878
+   ],
+   "tebal": 0.15,
+   "lebar": 0.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 0.94,
+    "tinggi": 2.32,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke R. TIDUR 2, poros pivot di ujung selatan (dekat as 10)",
+   "lembar": [
+    "AR-601",
+    "AR-603",
+    "AR-301"
+   ],
+   "catatan": [
+    "Antara kusen dan kolom di sisi as 11 ada dinding bata ±310 (AR-601)."
+   ],
+   "cek": [
+    "Cocok dengan AR-301 Potongan B: tinggi 2.300, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "P-2-04",
+   "tipe": "P-2",
+   "obj": 100,
+   "ruang": [
+    "R. TIDUR UTAMA",
+    "R. KELUARGA + MAKAN"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "a": [
+    6.891,
+    12.378
+   ],
+   "b": [
+    6.891,
+    13.277
+   ],
+   "tebal": 0.15,
+   "lebar": 0.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 0.94,
+    "tinggi": 2.32,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke R. TIDUR UTAMA, poros pivot di ujung selatan (dekat as 6)",
+   "lembar": [
+    "AR-601",
+    "AR-603",
+    "AR-301"
+   ],
+   "catatan": [],
+   "cek": [
+    "Cocok dengan AR-301 Potongan A: tinggi 2.300, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "P-2-05",
+   "tipe": "P-2",
+   "obj": 105,
+   "ruang": [
+    "KAMAR TAMU",
+    "OPEN SPACE"
+   ],
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "a": [
+    12.24,
+    10.861
+   ],
+   "b": [
+    12.24,
+    11.761
+   ],
+   "tebal": 0.15,
+   "lebar": 0.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 0.94,
+    "tinggi": 2.32,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke KAMAR TAMU, poros pivot di ujung utara (dekat as 6)",
+   "lembar": [
+    "AR-601",
+    "AR-603",
+    "AR-301"
+   ],
+   "catatan": [],
+   "cek": [
+    "Cocok dengan AR-301 Potongan B: tinggi 2.300, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "P-2-06",
+   "tipe": "P-2",
+   "obj": 110,
+   "ruang": [
+    "TERAS TENGAH",
+    "luar sisi barat (tanpa nama ruang di AR-101)"
+   ],
+   "ffl": -0.05,
+   "fflRuang": "TERAS TENGAH",
+   "a": [
+    9.716,
+    5.49
+   ],
+   "b": [
+    9.716,
+    6.39
+   ],
+   "tebal": 0.1,
+   "lebar": 0.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 0.94,
+    "tinggi": 2.32,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke luar sisi barat (tanpa nama ruang di AR-101), poros pivot di ujung selatan (dekat as 2)",
+   "lembar": [
+    "AR-601",
+    "AR-603"
+   ],
+   "catatan": [
+    "Kusen berdiri bebas di antara dua dinding melintang, tidak di dalam dinding; tebal = tebal kusen 101."
+   ],
+   "cek": [
+    "Model 3D memasang kaki kusen di +0,10, lantai acuan −0,05."
+   ]
+  },
+  {
+   "id": "P-3-01",
+   "tipe": "P-3",
+   "obj": 104,
+   "ruang": [
+    "LAUNDRY",
+    "SELASAR UTARA"
+   ],
+   "ffl": -0.1,
+   "fflRuang": "LAUNDRY",
+   "a": [
+    6.187,
+    24.939
+   ],
+   "b": [
+    6.187,
+    25.639
+   ],
+   "tebal": 0.15,
+   "lebar": 0.7,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 0.74,
+    "tinggi": 2.02,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke LAUNDRY, engsel di ujung utara (dekat as 15)",
+   "lembar": [
+    "AR-601",
+    "AR-604",
+    "AR-301"
+   ],
+   "catatan": [
+    "Celah denah AR-601 800 (kusen 700 + daun). Dipakai kusen P-3 700 di sisi engsel, sisa ±100 diisi dinding bata (docs/spesifikasi-teknis.md §15 no. 2).",
+    "Lantai SELASAR UTARA −0,20 lebih rendah 100 dari lantai LAUNDRY −0,10: ada turunan di ambang."
+   ],
+   "cek": [
+    "Cocok dengan AR-301 Potongan A: tinggi 2.000, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "P-3-02",
+   "tipe": "P-3",
+   "obj": 109,
+   "ruang": [
+    "TERAS KANTOR",
+    "TOILET KANTOR"
+   ],
+   "ffl": -0.1,
+   "fflRuang": "TERAS KANTOR",
+   "a": [
+    14.365,
+    22.503
+   ],
+   "b": [
+    15.065,
+    22.503
+   ],
+   "tebal": 0.15,
+   "lebar": 0.7,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 0.74,
+    "tinggi": 2.02,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke TOILET KANTOR, engsel di ujung barat (dekat as I)",
+   "lembar": [
+    "AR-601",
+    "AR-604"
+   ],
+   "catatan": [
+    "Antara kusen dan kolom di sisi as K ada dinding bata ±550 (AR-601).",
+    "Lantai TOILET KANTOR −0,15 lebih rendah 50 dari lantai TERAS KANTOR −0,10: ada turunan di ambang."
+   ],
+   "cek": []
+  },
+  {
+   "id": "P-3-03",
+   "tipe": "P-3",
+   "obj": 103,
+   "ruang": [
+    "LOBI",
+    "TOILET ANAK"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "LOBI",
+   "a": [
+    9.414,
+    22.265
+   ],
+   "b": [
+    10.114,
+    22.265
+   ],
+   "tebal": 0.15,
+   "lebar": 0.7,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 0.74,
+    "tinggi": 2.02,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke TOILET ANAK, engsel di ujung barat (dekat as F)",
+   "lembar": [
+    "AR-601",
+    "AR-604",
+    "AR-302"
+   ],
+   "catatan": [
+    "Antara kusen dan kolom di sisi as G ada dinding bata ±950 (AR-601).",
+    "Lantai TOILET ANAK −0,05 lebih rendah 50 dari lantai LOBI ±0,00: ada turunan di ambang."
+   ],
+   "cek": [
+    "Cocok dengan AR-302 Potongan C: tinggi 2.000, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "P-3-04",
+   "tipe": "P-3",
+   "obj": 108,
+   "ruang": [
+    "WALK-IN",
+    "TOILET"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "WALK-IN",
+   "a": [
+    4.564,
+    9.684
+   ],
+   "b": [
+    5.264,
+    9.684
+   ],
+   "tebal": 0.15,
+   "lebar": 0.7,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 0.74,
+    "tinggi": 2.02,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke TOILET, engsel di ujung timur (dekat as C)",
+   "lembar": [
+    "AR-601",
+    "AR-604"
+   ],
+   "catatan": [
+    "Antara kusen dan kolom di sisi as B ada dinding bata ±595 (AR-601).",
+    "Lantai TOILET −0,10 lebih rendah 100 dari lantai WALK-IN ±0,00: ada turunan di ambang."
+   ],
+   "cek": []
+  },
+  {
+   "id": "P-3-05",
+   "tipe": "P-3",
+   "obj": 107,
+   "ruang": [
+    "TERAS",
+    "TOILET TAMU"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "TERAS",
+   "a": [
+    5.416,
+    7.834
+   ],
+   "b": [
+    6.116,
+    7.834
+   ],
+   "tebal": 0.15,
+   "lebar": 0.7,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 0.74,
+    "tinggi": 2.02,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke TOILET TAMU, engsel di ujung barat (dekat as C)",
+   "lembar": [
+    "AR-601",
+    "AR-604"
+   ],
+   "catatan": [
+    "Antara kusen dan kolom di sisi as E ada dinding bata ±700 (AR-601).",
+    "Lantai TOILET TAMU −0,10 lebih rendah 100 dari lantai TERAS ±0,00: ada turunan di ambang."
+   ],
+   "cek": []
+  },
+  {
+   "id": "P-3-06",
+   "tipe": "P-3",
+   "obj": 74,
+   "ruang": [
+    "GUDANG",
+    "VESTIBULE"
+   ],
+   "ffl": 0.1,
+   "fflRuang": "GUDANG",
+   "a": [
+    12.317,
+    6.482
+   ],
+   "b": [
+    13.017,
+    6.482
+   ],
+   "tebal": 0.15,
+   "lebar": 0.7,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 0.74,
+    "tinggi": 2.02,
+    "ambang": 0.0
+   },
+   "arah": "daun membuka ke GUDANG, engsel di ujung barat (dekat as H)",
+   "lembar": [
+    "AR-601",
+    "AR-604"
+   ],
+   "catatan": [
+    "Celah denah AR-601 900 (kusen 800 + daun). Dipakai kusen P-3 700 di sisi engsel, sisa ±200 diisi dinding bata (docs/spesifikasi-teknis.md §15 no. 2).",
+    "Lantai VESTIBULE −0,05 lebih rendah 150 dari lantai GUDANG +0,10: ada turunan di ambang."
+   ],
+   "cek": [
+    "Di model daun pintu ini objek terpisah (obj 73)."
+   ]
+  },
+  {
+   "id": "PS-1-01",
+   "tipe": "PS-1",
+   "obj": 6,
+   "ruang": [
+    "KAMAR TAMU",
+    "SELASAR -0.20"
+   ],
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "a": [
+    12.317,
+    11.836
+   ],
+   "b": [
+    14.667,
+    11.836
+   ],
+   "tebal": 0.15,
+   "lebar": 2.35,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 2.38,
+    "tinggi": 2.315,
+    "ambang": 0.0
+   },
+   "arah": "2 panel pintu kaca geser di rel atas dan bawah, sejajar dinding, tidak ada daun berayun",
+   "lembar": [
+    "AR-601",
+    "AR-604"
+   ],
+   "catatan": [
+    "Lantai SELASAR -0.20 lebih rendah 300 dari lantai KAMAR TAMU +0,10: ada turunan di ambang."
+   ],
+   "cek": []
+  },
+  {
+   "id": "PS-2-01",
+   "tipe": "PS-2",
+   "obj": 7,
+   "ruang": [
+    "R. TIDUR UTAMA",
+    "TAMAN"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "a": [
+    3.89,
+    12.376
+   ],
+   "b": [
+    3.89,
+    16.276
+   ],
+   "tebal": 0.15,
+   "lebar": 3.9,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 3.93,
+    "tinggi": 2.315,
+    "ambang": 0.0
+   },
+   "arah": "4 panel pintu kaca geser di rel atas dan bawah, sejajar dinding, tidak ada daun berayun",
+   "lembar": [
+    "AR-601",
+    "AR-605"
+   ],
+   "catatan": [
+    "Lantai TAMAN −0,25 lebih rendah 250 dari lantai R. TIDUR UTAMA ±0,00: ada turunan di ambang."
+   ],
+   "cek": []
+  },
+  {
+   "id": "PS-3-01",
+   "tipe": "PS-3",
+   "obj": 106,
+   "ruang": [
+    "R. KELUARGA + MAKAN",
+    "SELASAR ±0.00"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "a": [
+    12.24,
+    12.376
+   ],
+   "b": [
+    12.24,
+    16.026
+   ],
+   "tebal": 0.15,
+   "lebar": 3.65,
+   "tinggi": 2.4,
+   "ambang": 0.0,
+   "kepala": 2.4,
+   "kasar": {
+    "lebar": 3.68,
+    "tinggi": 2.415,
+    "ambang": 0.0
+   },
+   "arah": "4 panel pintu kaca geser di rel atas dan bawah, sejajar dinding, tidak ada daun berayun",
+   "lembar": [
+    "AR-601",
+    "AR-606",
+    "AR-301"
+   ],
+   "catatan": [],
+   "cek": [
+    "Cocok dengan AR-301 Potongan B: tinggi 2.400, ambang 0 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "PJ-1-01",
+   "tipe": "PJ-1",
+   "obj": 65,
+   "ruang": [
+    "KANTOR",
+    "SELASAR"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "a": [
+    16.565,
+    20.902
+   ],
+   "b": [
+    20.515,
+    20.902
+   ],
+   "tebal": 0.15,
+   "lebar": 3.95,
+   "tinggi": 2.0,
+   "ambang": 0.0,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 3.98,
+    "tinggi": 2.015,
+    "ambang": 0.0
+   },
+   "arah": "2 daun kaca pivot di tengah membuka dua arah (ke SELASAR dan ke KANTOR), poros di sisi panel mati; panel mati 975 di kedua ujung",
+   "lembar": [
+    "AR-601",
+    "AR-607"
+   ],
+   "catatan": [
+    "Lantai SELASAR −0,50 lebih rendah 500 dari lantai KANTOR ±0,00: ada turunan di ambang.",
+    "Lubang kasar = bukaan antara muka beton sebelum plester. Tumpuan patch fitting atas dan lubang pivot lantai belum digambar di DED; menunggu jawaban arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-1-01",
+   "tipe": "J-1",
+   "obj": 12,
+   "ruang": [
+    "R. TIDUR UTAMA",
+    "R. TRANSIT"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "a": [
+    3.966,
+    16.353
+   ],
+   "b": [
+    6.816,
+    16.353
+   ],
+   "tebal": 0.15,
+   "lebar": 2.85,
+   "tinggi": 0.4,
+   "ambang": 0.0,
+   "kepala": 0.4,
+   "kasar": {
+    "lebar": 2.88,
+    "tinggi": 0.415,
+    "ambang": 0.0
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-601",
+    "AR-608"
+   ],
+   "catatan": [
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-2-01",
+   "tipe": "J-2",
+   "obj": 82,
+   "ruang": [
+    "WALK-IN",
+    "TAMAN"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "WALK-IN",
+   "a": [
+    3.89,
+    11.56
+   ],
+   "b": [
+    3.89,
+    11.76
+   ],
+   "tebal": 0.15,
+   "lebar": 0.2,
+   "tinggi": 2.3,
+   "ambang": 0.0,
+   "kepala": 2.3,
+   "kasar": {
+    "lebar": 0.23,
+    "tinggi": 2.315,
+    "ambang": 0.0
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-601",
+    "AR-608"
+   ],
+   "catatan": [
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-3-01",
+   "tipe": "J-3",
+   "obj": 52,
+   "ruang": [
+    "SHOWER TOILET",
+    "TAMAN"
+   ],
+   "ffl": -0.15,
+   "fflRuang": "SHOWER TOILET",
+   "a": [
+    3.89,
+    8.06
+   ],
+   "b": [
+    3.89,
+    8.71
+   ],
+   "tebal": 0.15,
+   "lebar": 0.65,
+   "tinggi": 1.6,
+   "ambang": 1.25,
+   "kepala": 2.85,
+   "kasar": {
+    "lebar": 0.69,
+    "tinggi": 1.64,
+    "ambang": 1.23
+   },
+   "arah": "daun jendela pivot membuka ke TAMAN",
+   "lembar": [
+    "AR-601",
+    "AR-609"
+   ],
+   "catatan": [
+    "Antara kusen dan kolom di sisi as 4 ada dinding bata ±150 (AR-601).",
+    "Antara kusen dan kolom di sisi as 5 ada dinding bata ±895 (AR-601).",
+    "Lembar tipe AR-609 menulis FFL −0,05; lantai di depan kaca SHOWER TOILET −0,15 (AR-101). Ambang dan kepala diukur dari lantai ini.",
+    "Letak poros pivot J-3 tidak diberi ukuran di AR-609; ikuti pemasok kusen."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-4-01",
+   "tipe": "J-4",
+   "obj": 39,
+   "ruang": [
+    "DAPUR",
+    "R. TRANSIT"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "DAPUR",
+   "a": [
+    3.966,
+    18.504
+   ],
+   "b": [
+    6.816,
+    18.504
+   ],
+   "tebal": 0.15,
+   "lebar": 2.85,
+   "tinggi": 0.8,
+   "ambang": 0.8,
+   "kepala": 1.6,
+   "kasar": {
+    "lebar": 2.89,
+    "tinggi": 0.84,
+    "ambang": 0.78
+   },
+   "arah": "2 panel jendela kaca geser di rel atas dan bawah, sejajar dinding, tidak ada daun berayun",
+   "lembar": [
+    "AR-601",
+    "AR-609",
+    "AR-302"
+   ],
+   "catatan": [],
+   "cek": [
+    "Cocok dengan AR-302 Potongan C: tinggi 800."
+   ]
+  },
+  {
+   "id": "J-5-01",
+   "tipe": "J-5",
+   "obj": 99,
+   "ruang": [
+    "R. TIDUR 1",
+    "TAMAN DALAM"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 1",
+   "a": [
+    6.265,
+    23.903
+   ],
+   "b": [
+    8.665,
+    23.903
+   ],
+   "tebal": 0.15,
+   "lebar": 2.4,
+   "tinggi": 1.1,
+   "ambang": 0.8,
+   "kepala": 1.9,
+   "kasar": {
+    "lebar": 2.43,
+    "tinggi": 1.13,
+    "ambang": 0.785
+   },
+   "arah": "2 panel jendela kaca geser di rel atas dan bawah, sejajar dinding, tidak ada daun berayun",
+   "lembar": [
+    "AR-601",
+    "AR-610"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "J-5-02",
+   "tipe": "J-5",
+   "obj": 98,
+   "ruang": [
+    "R. TIDUR 2",
+    "TAMAN DALAM"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 2",
+   "a": [
+    11.816,
+    23.903
+   ],
+   "b": [
+    14.215,
+    23.903
+   ],
+   "tebal": 0.15,
+   "lebar": 2.4,
+   "tinggi": 1.1,
+   "ambang": 0.8,
+   "kepala": 1.9,
+   "kasar": {
+    "lebar": 2.43,
+    "tinggi": 1.13,
+    "ambang": 0.785
+   },
+   "arah": "2 panel jendela kaca geser di rel atas dan bawah, sejajar dinding, tidak ada daun berayun",
+   "lembar": [
+    "AR-601",
+    "AR-610"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "J-6-01",
+   "tipe": "J-6",
+   "obj": 30,
+   "ruang": [
+    "KANTOR",
+    "SELASAR UTARA"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "a": [
+    15.763,
+    24.755
+   ],
+   "b": [
+    20.513,
+    24.755
+   ],
+   "tebal": 0.15,
+   "lebar": 4.75,
+   "tinggi": 1.2,
+   "ambang": 0.8,
+   "kepala": 2.0,
+   "kasar": {
+    "lebar": 4.78,
+    "tinggi": 1.23,
+    "ambang": 0.785
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-601",
+    "AR-611"
+   ],
+   "catatan": [
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-7-01",
+   "tipe": "J-7",
+   "obj": 70,
+   "ruang": [
+    "OPEN SPACE",
+    "TERAS SAMPING"
+   ],
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "a": [
+    6.966,
+    7.834
+   ],
+   "b": [
+    12.165,
+    7.834
+   ],
+   "tebal": 0.15,
+   "lebar": 5.2,
+   "tinggi": 0.4,
+   "ambang": 2.6,
+   "kepala": 3.0,
+   "kasar": {
+    "lebar": 5.23,
+    "tinggi": 0.43,
+    "ambang": 2.585
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-602",
+    "AR-612"
+   ],
+   "catatan": [
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": [
+    "Model 3D memasang ambang di +2,67, DED +2,70 (selisih 30)."
+   ]
+  },
+  {
+   "id": "J-8-01",
+   "tipe": "J-8",
+   "obj": 36,
+   "ruang": [
+    "OPEN SPACE",
+    "WALK-IN"
+   ],
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "a": [
+    6.891,
+    9.761
+   ],
+   "b": [
+    6.891,
+    11.761
+   ],
+   "tebal": 0.15,
+   "lebar": 2.0,
+   "tinggi": 0.8,
+   "ambang": 3.0,
+   "kepala": 3.8,
+   "kasar": {
+    "lebar": 2.03,
+    "tinggi": 0.83,
+    "ambang": 2.985
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-602",
+    "AR-613",
+    "AR-301"
+   ],
+   "catatan": [
+    "Sisi atas kaca miring mengikuti atap: kepala 3.400 dari lantai di ujung selatan (as 5), 3.800 di ujung utara (as 6); ujung utara lebih tinggi juga terlihat di AR-301 Potongan A. AR-613: ketinggian dan kemiringan kaca mengikuti ukuran atap di lapangan.",
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-9-01",
+   "tipe": "J-9",
+   "obj": 71,
+   "ruang": [
+    "TERAS",
+    "TOILET TAMU"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "TERAS",
+   "a": [
+    5.415,
+    7.834
+   ],
+   "b": [
+    6.816,
+    7.834
+   ],
+   "tebal": 0.15,
+   "lebar": 1.4,
+   "tinggi": 0.4,
+   "ambang": 2.7,
+   "kepala": 3.1,
+   "kasar": {
+    "lebar": 1.43,
+    "tinggi": 0.43,
+    "ambang": 2.685
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-602",
+    "AR-613"
+   ],
+   "catatan": [
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-10-01",
+   "tipe": "J-10",
+   "obj": 72,
+   "ruang": [
+    "TERAS",
+    "SHOWER TOILET"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "TERAS",
+   "a": [
+    3.965,
+    7.834
+   ],
+   "b": [
+    5.265,
+    7.834
+   ],
+   "tebal": 0.15,
+   "lebar": 1.3,
+   "tinggi": 0.4,
+   "ambang": 2.7,
+   "kepala": 3.1,
+   "kasar": {
+    "lebar": 1.33,
+    "tinggi": 0.43,
+    "ambang": 2.685
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-602",
+    "AR-614"
+   ],
+   "catatan": [
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "J-11-01",
+   "tipe": "J-11",
+   "obj": 15,
+   "ruang": [
+    "TOILET ANAK",
+    "SHOWER TOILET ANAK",
+    "TAMAN DALAM"
+   ],
+   "ffl": -0.05,
+   "fflRuang": "TOILET ANAK",
+   "a": [
+    9.413,
+    23.903
+   ],
+   "b": [
+    11.062,
+    23.903
+   ],
+   "tebal": 0.15,
+   "lebar": 1.65,
+   "tinggi": 1.0,
+   "ambang": 2.7,
+   "kepala": 3.7,
+   "kasar": {
+    "lebar": 1.68,
+    "tinggi": 1.03,
+    "ambang": 2.685
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-602",
+    "AR-614"
+   ],
+   "catatan": [
+    "FFL −0,05 di AR-614 = lantai TOILET ANAK; kaca ada di dinding SHOWER TOILET ANAK −0,10, dari lantai itu ambang 2.750.",
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": [
+    "Model 3D memasang ambang di +2,60, DED +2,65 (selisih 50)."
+   ]
+  },
+  {
+   "id": "J-12-01",
+   "tipe": "J-12",
+   "obj": 40,
+   "ruang": [
+    "R. KELUARGA + MAKAN",
+    "SELASAR ±0.00"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "a": [
+    12.24,
+    11.909
+   ],
+   "b": [
+    12.24,
+    16.029
+   ],
+   "tebal": 0.15,
+   "lebar": 4.12,
+   "tinggi": 0.7,
+   "ambang": 3.1,
+   "kepala": 3.8,
+   "kasar": {
+    "lebar": 4.15,
+    "tinggi": 0.73,
+    "ambang": 3.085
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-602",
+    "AR-615",
+    "AR-301"
+   ],
+   "catatan": [
+    "Kaca 4.120 menerus di atas kolom praktis di as H, 390 s.d. 540 di utara as 6 (kolom yang mengapit PS-3). Kolom itu harus berhenti di balok bawah kaca +3,10; kalau kolom naik sampai balok atas, kaca terpotong. Tunggu jawaban arsitek.",
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": [
+    "Cocok dengan AR-301 Potongan B: tinggi 700, ambang 3.090 dari garis lantai gambar."
+   ]
+  },
+  {
+   "id": "J-13-01",
+   "tipe": "J-13",
+   "obj": 38,
+   "ruang": [
+    "R. KELUARGA + MAKAN",
+    "MUSHOLA"
+   ],
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "a": [
+    12.24,
+    16.429
+   ],
+   "b": [
+    12.24,
+    20.829
+   ],
+   "tebal": 0.15,
+   "lebar": 4.4,
+   "tinggi": 0.7,
+   "ambang": 3.1,
+   "kepala": 3.8,
+   "kasar": {
+    "lebar": 4.43,
+    "tinggi": 0.73,
+    "ambang": 3.085
+   },
+   "arah": "kaca mati",
+   "lembar": [
+    "AR-602",
+    "AR-616",
+    "AR-301"
+   ],
+   "catatan": [
+    "Lubang kasar = bukaan antara muka beton/bata sebelum plester. DED belum menggambar cara kaca dijepit; ukuran ini menunggu jawaban arsitek."
+   ],
+   "cek": [
+    "Cocok dengan AR-301 Potongan B: tinggi 700."
+   ]
+  }
+ ],
+ "konflik": [
+  {
+   "tempat": "Legenda kusen PS-1",
+   "ded": "legenda AR-601/602 menulis PS-1 3.650 x 2.400, lembar tipe AR-604 2.350 x 2.300 (ukuran legenda itu = tipe PS-3 di AR-606).",
+   "dipakai": "2.350 x 2.300 sesuai lembar tipe dan celah di denah AR-601/602",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-604"
+   ],
+   "elemen": [
+    "PS-1-01"
+   ],
+   "kelompok": "legenda"
+  },
+  {
+   "tempat": "Legenda kusen PS-3",
+   "ded": "legenda AR-601/602 menulis PS-3 2.350 x 2.300, lembar tipe AR-606 3.650 x 2.400 (ukuran legenda itu = tipe PS-1 di AR-604).",
+   "dipakai": "3.650 x 2.400 sesuai lembar tipe dan celah di denah AR-601/602",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-606"
+   ],
+   "elemen": [
+    "PS-3-01"
+   ],
+   "kelompok": "legenda"
+  },
+  {
+   "tempat": "Legenda kusen J-7",
+   "ded": "legenda AR-601/602 menulis J-7 5.600 x 400, lembar tipe AR-612 5.200 x 400.",
+   "dipakai": "5.200 x 400 sesuai lembar tipe dan celah di denah AR-601/602",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-612"
+   ],
+   "elemen": [
+    "J-7-01"
+   ],
+   "kelompok": "legenda"
+  },
+  {
+   "tempat": "Legenda kusen J-11",
+   "ded": "legenda AR-601/602 menulis J-11 4.400 x 700, lembar tipe AR-614 1.650 x 1.000 (ukuran legenda itu = tipe J-13 di AR-616).",
+   "dipakai": "1.650 x 1.000 sesuai lembar tipe dan celah di denah AR-601/602",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-614"
+   ],
+   "elemen": [
+    "J-11-01"
+   ],
+   "kelompok": "legenda"
+  },
+  {
+   "tempat": "Legenda kusen J-12",
+   "ded": "legenda AR-601/602 menulis J-12 4.100 x 700, lembar tipe AR-615 4.120 x 700.",
+   "dipakai": "4.120 x 700 sesuai lembar tipe dan celah di denah AR-601/602",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-615"
+   ],
+   "elemen": [
+    "J-12-01"
+   ],
+   "kelompok": "legenda"
+  },
+  {
+   "tempat": "Legenda kusen J-13",
+   "ded": "legenda AR-601/602 menulis J-13 1.650 x 1.000, lembar tipe AR-616 4.400 x 700 (ukuran legenda itu = tipe J-11 di AR-614).",
+   "dipakai": "4.400 x 700 sesuai lembar tipe dan celah di denah AR-601/602",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-616"
+   ],
+   "elemen": [
+    "J-13-01"
+   ],
+   "kelompok": "legenda"
+  },
+  {
+   "tempat": "Legenda kusen J-8",
+   "ded": "legenda AR-601/602 menulis J-8 2000x400x900; AR-613 menggambar kaca miring 2.000 lebar, tinggi 400 di ujung rendah dan 800 di ujung tinggi (kepala 3.400 s.d. 3.800 dari FFL +0,10).",
+   "dipakai": "AR-613: 400 s.d. 800, kemiringan diukur ulang mengikuti atap di lapangan",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-613"
+   ],
+   "elemen": [
+    "J-8-01"
+   ],
+   "kelompok": "legenda"
+  },
+  {
+   "tempat": "Lebar P-3 di lembar tipe",
+   "ded": "AR-604 tampak: kusen 700 (50 + 600 + 50), tinggi 2.000. AR-604 denah masih menulis 800 (50 + 700 + 50).",
+   "dipakai": "700 x 2.000 (tampak AR-604, legenda AR-601/602, celah pintu toilet di denah)",
+   "lembar": [
+    "AR-604"
+   ],
+   "elemen": [
+    "P-3-01",
+    "P-3-02",
+    "P-3-03",
+    "P-3-04",
+    "P-3-05",
+    "P-3-06"
+   ]
+  },
+  {
+   "tempat": "Celah pintu P-3 gudang dan laundry",
+   "ded": "AR-601 menggambar kusen 900 (daun 800) di gudang dan kusen 800 di laundry, lembar tipe P-3 700. Sudah diputuskan di docs/spesifikasi-teknis.md §15 no. 2.",
+   "dipakai": "kusen 700 di sisi engsel, sisa celah 200 (gudang) dan 100 (laundry) diisi dinding bata",
+   "lembar": [
+    "AR-601",
+    "AR-604"
+   ],
+   "elemen": [
+    "P-3-01",
+    "P-3-06"
+   ],
+   "kelompok": "celah-p3"
+  },
+  {
+   "tempat": "Judul lembar AR-606",
+   "ded": "Kepala gambar AR-606 berjudul \"DETAIL KUSEN P1 & P2\", isinya tipe PS-3.",
+   "dipakai": "isi gambar: PS-3",
+   "lembar": [
+    "AR-606"
+   ],
+   "elemen": [
+    "PS-3-01"
+   ]
+  },
+  {
+   "tempat": "Letak J-9 di tabel tipe",
+   "ded": "Tabel AR-613 kolom POSITION: \"TOILET OPEN SPACE\". Denah AR-602: J-9-01 antara TERAS dan TOILET TAMU.",
+   "dipakai": "letak dari denah kusen",
+   "lembar": [
+    "AR-613",
+    "AR-601",
+    "AR-602"
+   ],
+   "elemen": [
+    "J-9-01"
+   ],
+   "kelompok": "letak-tabel"
+  },
+  {
+   "tempat": "Letak J-11 di tabel tipe",
+   "ded": "Tabel AR-614 kolom POSITION: \"TOILET OPEN SPACE\". Denah AR-602: J-11-01 antara TOILET ANAK dan SHOWER TOILET ANAK dan TAMAN DALAM.",
+   "dipakai": "letak dari denah kusen",
+   "lembar": [
+    "AR-614",
+    "AR-601",
+    "AR-602"
+   ],
+   "elemen": [
+    "J-11-01"
+   ],
+   "kelompok": "letak-tabel"
+  },
+  {
+   "tempat": "Letak J-12 di tabel tipe",
+   "ded": "Tabel AR-615 kolom POSITION: \"TOILET R. TIDUR UTAMA\". Denah AR-602: J-12-01 antara R. KELUARGA + MAKAN dan SELASAR ±0.00.",
+   "dipakai": "letak dari denah kusen",
+   "lembar": [
+    "AR-615",
+    "AR-601",
+    "AR-602"
+   ],
+   "elemen": [
+    "J-12-01"
+   ],
+   "kelompok": "letak-tabel"
+  },
+  {
+   "tempat": "Letak J-13 di tabel tipe",
+   "ded": "Tabel AR-616 kolom POSITION: \"TOILET R. TIDUR UTAMA\". Denah AR-602: J-13-01 antara R. KELUARGA + MAKAN dan MUSHOLA.",
+   "dipakai": "letak dari denah kusen",
+   "lembar": [
+    "AR-616",
+    "AR-601",
+    "AR-602"
+   ],
+   "elemen": [
+    "J-13-01"
+   ],
+   "kelompok": "letak-tabel"
+  },
+  {
+   "tempat": "Letak P-1 di tabel tipe",
+   "ded": "Tabel AR-603 kolom POSITION: \"OPEN SPACE & SELASAR\". Denah AR-601: P-1-01 antara R. KELUARGA + MAKAN dan SELASAR, P-1-02 antara TERAS dan VESTIBULE.",
+   "dipakai": "letak dari denah kusen",
+   "lembar": [
+    "AR-603",
+    "AR-601",
+    "AR-602"
+   ],
+   "elemen": [
+    "P-1-01",
+    "P-1-02"
+   ],
+   "kelompok": "letak-tabel"
+  },
+  {
+   "tempat": "Letak P-2 di tabel tipe",
+   "ded": "Tabel AR-603 kolom POSITION: \"R. TIDUR & R. TAMU\". Denah AR-601: P-2-01 antara KANTOR dan TERAS KANTOR, P-2-02 antara R. TIDUR 1 dan LOBI, P-2-03 antara R. TIDUR 2 dan LOBI, P-2-04 antara R. TIDUR UTAMA dan R. KELUARGA + MAKAN, P-2-05 antara KAMAR TAMU dan OPEN SPACE, P-2-06 antara TERAS TENGAH dan luar sisi barat (tanpa nama ruang di AR-101).",
+   "dipakai": "letak dari denah kusen",
+   "lembar": [
+    "AR-603",
+    "AR-601",
+    "AR-602"
+   ],
+   "elemen": [
+    "P-2-01",
+    "P-2-02",
+    "P-2-03",
+    "P-2-04",
+    "P-2-05",
+    "P-2-06"
+   ],
+   "kelompok": "letak-tabel"
+  },
+  {
+   "tempat": "Letak J-2 di tabel tipe",
+   "ded": "Tabel AR-608 kolom POSITION: \"R. TIDUR UTAMA\". Denah AR-601: J-2-01 antara WALK-IN dan TAMAN.",
+   "dipakai": "letak dari denah kusen",
+   "lembar": [
+    "AR-608",
+    "AR-601",
+    "AR-602"
+   ],
+   "elemen": [
+    "J-2-01"
+   ],
+   "kelompok": "letak-tabel"
+  },
+  {
+   "tempat": "Lantai acuan J-3",
+   "ded": "AR-609 menggambar ambang 1.250 di atas FFL −0,05; tidak ada lantai −0,05 di sebelah J-3 (AR-101: SHOWER TOILET, TAMAN).",
+   "dipakai": "ambang 1.250 dan kepala 2.850 dari lantai SHOWER TOILET −0,15 (elevasi ambang +1,10)",
+   "lembar": [
+    "AR-609",
+    "AR-101"
+   ],
+   "elemen": [
+    "J-3-01"
+   ],
+   "kelompok": "lantai-acuan"
+  },
+  {
+   "tempat": "Lantai acuan J-9",
+   "ded": "AR-613 menulis FFL ±0,00 (= TERAS), kaca ada di dinding TOILET TAMU yang lantainya −0,10 (AR-101).",
+   "dipakai": "FFL ±0,00 sesuai lembar tipe; dari lantai TOILET TAMU ambang menjadi 2.800",
+   "lembar": [
+    "AR-613",
+    "AR-101"
+   ],
+   "elemen": [
+    "J-9-01"
+   ],
+   "kelompok": "lantai-acuan"
+  },
+  {
+   "tempat": "Lantai acuan J-10",
+   "ded": "AR-614 menulis FFL ±0,00 (= TERAS), kaca ada di dinding SHOWER TOILET yang lantainya −0,15 (AR-101).",
+   "dipakai": "FFL ±0,00 sesuai lembar tipe; dari lantai SHOWER TOILET ambang menjadi 2.850",
+   "lembar": [
+    "AR-614",
+    "AR-101"
+   ],
+   "elemen": [
+    "J-10-01"
+   ],
+   "kelompok": "lantai-acuan"
+  },
+  {
+   "tempat": "Lantai acuan J-11",
+   "ded": "AR-614 menulis FFL −0,05 (= TOILET ANAK), kaca ada di dinding SHOWER TOILET ANAK yang lantainya −0,10 (AR-101).",
+   "dipakai": "FFL −0,05 sesuai lembar tipe; dari lantai SHOWER TOILET ANAK ambang menjadi 2.750",
+   "lembar": [
+    "AR-614",
+    "AR-101"
+   ],
+   "elemen": [
+    "J-11-01"
+   ],
+   "kelompok": "lantai-acuan"
+  },
+  {
+   "tempat": "Garis TOP KUSEN +2,40",
+   "ded": "AR-201, AR-202, AR-301, AR-302 menandai level \"TOP KUSEN +2.40\". Kepala kusen di lembar tipe: P-1 dan PS-3 2.400, P-2, PS-1, PS-2 2.300, P-3 2.000, PJ-1 2.000, J-6 2.000, J-5 1.900, J-4 1.600, J-3 2.850.",
+   "dipakai": "kepala dari lembar tipe; +2,40 dibaca sebagai level umum, bukan kepala tiap kusen",
+   "lembar": [
+    "AR-201",
+    "AR-202",
+    "AR-301",
+    "AR-302"
+   ],
+   "elemen": [
+    "J-3-01",
+    "J-4-01",
+    "J-5-01",
+    "J-5-02",
+    "J-6-01",
+    "P-1-02",
+    "P-2-01",
+    "P-2-02",
+    "P-2-03",
+    "P-2-04",
+    "P-2-06",
+    "P-3-01",
+    "P-3-02",
+    "P-3-03",
+    "P-3-04",
+    "P-3-05",
+    "P-3-06",
+    "PJ-1-01",
+    "PS-2-01"
+   ]
+  },
+  {
+   "tempat": "Kolom praktis di bawah J-12",
+   "ded": "AR-602 menggambar kaca J-12 menerus 4.120 di atas kolom praktis as H yang mengapit PS-3 (AR-601); AR-615 menggambar 4 lembar kaca @1.030 tanpa kolom di tengah. Tinggi kolom itu tidak tertulis.",
+   "dipakai": "kaca menerus 4.120, kolom berhenti di balok bawah kaca +3,10 (tunggu jawaban arsitek)",
+   "lembar": [
+    "AR-601",
+    "AR-602",
+    "AR-615"
+   ],
+   "elemen": [
+    "J-12-01",
+    "PS-3-01"
+   ]
+  }
+ ],
+ "kelompok": {
+  "legenda": {
+   "judul": "Ukuran di legenda kusen AR-601/602 berbeda dengan lembar tipe",
+   "kenapa": "Tukang kaca dan aplikator biasanya memesan dari legenda; ukuran tertukar membuat kaca 8 mm dipotong ulang."
+  },
+  "letak-tabel": {
+   "judul": "Kolom POSITION di tabel lembar tipe tidak sama dengan denah kusen",
+   "kenapa": "Tabel itu dipakai menghitung pesanan per ruang."
+  },
+  "lantai-acuan": {
+   "judul": "Lantai acuan tinggi jendela di lembar tipe",
+   "kenapa": "Tinggi ambang diukur dari lantai yang salah membuat lubang kasar bergeser 50 sampai 150."
+  },
+  "celah-p3": {
+   "judul": "Celah pintu P-3 gudang dan laundry",
+   "pertanyaan": "p3-celah"
+  }
+ }
+}

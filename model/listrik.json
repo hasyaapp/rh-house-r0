@@ -1,0 +1,3525 @@
+{
+ "versi": "2026-12-08",
+ "sumber": "DED R0 Geo Arsitek 22-10-2026. EL-101: lampu, saklar, kWh meter, MCB, panel, garis saklar oranye dan ukuran letak lampu. EL-201: stop kontak dan label tingginya ('+ 40cm' dengan garis penunjuk). EL-202: stop kontak pompa di dak toren. Legenda tiap lembar EL: nama, tinggi saklar dan stop kontak, kolom jumlah. AR-101 (EL-202: AR-102): muka plester dinding untuk alat dinding dan tag FFL. AR-401: label plafon CFL per ruang dan garis jurai atap. AR-301 potongan A dan AR-302 potongan C: garis plafon PVC miring untuk ruang 'CFL +VAR'. AR-102: elevasi dak toren. Letak dari vektor PDF lewat sheets.json link.affine, meter model; tinggi = dari lantai jadi fflRuang (elevasi DED).",
+ "jenis": {
+  "DL": {
+   "nama": "Lampu downlight outbow 12 W",
+   "keluarga": "lampu",
+   "pasang": "plafon",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 38,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "DS": {
+   "nama": "Lampu downlight spot LED 6 W",
+   "keluarga": "lampu",
+   "pasang": "plafon",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "SP": {
+   "nama": "Lampu sorot LED 6 W warna kuning hangat",
+   "keluarga": "lampu",
+   "pasang": "plafon",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 18,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "LED": {
+   "nama": "Lampu LED strip dalam ruang 3600 K 12 V dengan housing",
+   "keluarga": "lampu",
+   "pasang": "plafon",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 10,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "LEDX": {
+   "nama": "Lampu LED strip luar ruang 5 W per meter dengan housing",
+   "keluarga": "lampu",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 3,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "HL": {
+   "nama": "Lampu gantung",
+   "keluarga": "lampu",
+   "pasang": "plafon",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 3,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "KWH": {
+   "nama": "kWh meter PLN",
+   "keluarga": "panel",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 1.6,
+   "usulanDasar": "Usulan, bukan dari DED: tengah kotak kWh meter 1600 mm dari lantai, supaya angka meter terbaca petugas PLN tanpa tangga (praktik umum 1500 sampai 1800 mm). Pastikan ke PLN atau arsitek.",
+   "jumlahLegenda": 1,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "MCB": {
+   "nama": "Kotak MCB",
+   "keluarga": "panel",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 1.6,
+   "usulanDasar": "Usulan, bukan dari DED: tengah kotak MCB 1600 mm dari lantai, sejajar kWh meter, terjangkau tangan tanpa tangga.",
+   "jumlahLegenda": 1,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "PB": {
+   "nama": "Kotak panel",
+   "keluarga": "panel",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 1.6,
+   "usulanDasar": "Usulan, bukan dari DED: tengah kotak panel 1600 mm dari lantai, sejajar kWh meter dan MCB.",
+   "jumlahLegenda": 1,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "S1": {
+   "nama": "Saklar tunggal",
+   "keluarga": "saklar",
+   "pasang": "dinding",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101/201/202: +1500 mm",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 8,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "S2": {
+   "nama": "Saklar ganda",
+   "keluarga": "saklar",
+   "pasang": "dinding",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101/201/202: +1500 mm",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 16,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "KK": {
+   "nama": "Stop kontak dinding",
+   "keluarga": "kotak-kontak",
+   "pasang": "dinding",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101/201/202: +1500 mm",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 13,
+   "lembar": [
+    "EL-201"
+   ]
+  },
+  "KK2": {
+   "nama": "Stop kontak dinding ganda",
+   "keluarga": "kotak-kontak",
+   "pasang": "dinding",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101/201/202: +1500 mm",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 8,
+   "lembar": [
+    "EL-201"
+   ]
+  },
+  "KKW": {
+   "nama": "Stop kontak tahan cuaca",
+   "keluarga": "kotak-kontak",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 5,
+   "lembar": [
+    "EL-201",
+    "EL-202"
+   ]
+  },
+  "KKTV": {
+   "nama": "Stop kontak TV",
+   "keluarga": "kotak-kontak",
+   "pasang": "dinding",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101/201/202: +1500 mm",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": 1,
+   "lembar": [
+    "EL-201"
+   ]
+  },
+  "KKAC": {
+   "nama": "Stop kontak AC",
+   "keluarga": "kotak-kontak",
+   "pasang": "dinding",
+   "tinggi": 2.5,
+   "tinggiDasar": "legenda EL-101/201/202: +2500 mm",
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "AC": {
+   "nama": "AC unit dalam (dinding)",
+   "keluarga": "ac",
+   "pasang": "dinding",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "EL-101"
+   ]
+  },
+  "ACO": {
+   "nama": "AC unit luar",
+   "keluarga": "ac",
+   "pasang": "lantai",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": null,
+   "usulanDasar": null,
+   "jumlahLegenda": null,
+   "lembar": [
+    "EL-101"
+   ]
+  }
+ },
+ "titik": [
+  {
+   "id": "DL-01",
+   "jenis": "DL",
+   "x": 7.068,
+   "y": 25.311,
+   "ruang": "SELASAR UTARA",
+   "ffl": -0.2,
+   "fflRuang": "SELASAR UTARA",
+   "tinggi": 3.504,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20",
+   "arah": null,
+   "saklar": "S2-05",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 3500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3500 mm, selisih +0 mm",
+    "ukuran 800 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 799 mm, selisih -1 mm"
+   ]
+  },
+  {
+   "id": "DL-02",
+   "jenis": "DL",
+   "x": 10.568,
+   "y": 25.311,
+   "ruang": "SELASAR UTARA",
+   "ffl": -0.2,
+   "fflRuang": "SELASAR UTARA",
+   "tinggi": 3.504,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20",
+   "arah": null,
+   "saklar": "S2-05",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 3500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3500 mm, selisih +0 mm",
+    "ukuran 3500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3500 mm, selisih +0 mm"
+   ]
+  },
+  {
+   "id": "DL-03",
+   "jenis": "DL",
+   "x": 14.069,
+   "y": 25.311,
+   "ruang": "SELASAR UTARA",
+   "ffl": -0.2,
+   "fflRuang": "SELASAR UTARA",
+   "tinggi": 3.504,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,30 di titik ini, dikurangi lantai SELASAR UTARA −0,20",
+   "arah": null,
+   "saklar": "S2-05",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 3500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3500 mm, selisih +0 mm"
+   ]
+  },
+  {
+   "id": "LED-01",
+   "jenis": "LED",
+   "x": 18.141,
+   "y": 24.652,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 2.0,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00.",
+   "arah": null,
+   "garis": [
+    [
+     15.767,
+     24.652
+    ],
+    [
+     20.514,
+     24.652
+    ]
+   ],
+   "saklar": "S2-04",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 4747 mm (diukur di denah EL-101)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "S2-01",
+   "jenis": "S2",
+   "x": 15.762,
+   "y": 23.98,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-06",
+    "SP-01",
+    "SP-02",
+    "SP-03",
+    "SP-04",
+    "SP-05",
+    "SP-06"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 8 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "LED-02",
+   "jenis": "LED",
+   "x": 7.764,
+   "y": 23.8,
+   "ruang": "R. TIDUR 1",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 1",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 3.829,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,83 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00.",
+   "arah": null,
+   "garis": [
+    [
+     6.264,
+     23.8
+    ],
+    [
+     9.264,
+     23.8
+    ]
+   ],
+   "saklar": "S2-02",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 3000 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3829 mm dan 3829 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "LED-03",
+   "jenis": "LED",
+   "x": 12.717,
+   "y": 23.8,
+   "ruang": "R. TIDUR 2",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 2",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 3.808,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,81 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00.",
+   "arah": null,
+   "garis": [
+    [
+     11.216,
+     23.8
+    ],
+    [
+     14.217,
+     23.8
+    ]
+   ],
+   "saklar": "S2-03",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 3000 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3829 mm dan 3413 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "S1-01",
+   "jenis": "S1",
+   "x": 15.762,
+   "y": 23.794,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Satu garis dari saklar ini menuju 'SUMUR BORE POMPA SIBEL' di EL-101 (saklar pompa sumur bor), bukan ke lampu."
+   ],
+   "cek": [
+    "sisi datar simbol EL-101 8 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "DL-04",
+   "jenis": "DL",
+   "x": 5.015,
+   "y": 23.638,
+   "ruang": "LAUNDRY",
+   "ffl": -0.1,
+   "fflRuang": "LAUNDRY",
+   "tinggi": 3.985,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +3,89 di titik ini, dikurangi lantai LAUNDRY −0,10",
+   "arah": null,
+   "saklar": "S2-05",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 1100 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1101 mm, selisih +1 mm",
+    "ukuran 2000 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 2000 mm, selisih +0 mm"
+   ]
+  },
+  {
+   "id": "DL-05",
+   "jenis": "DL",
+   "x": 10.24,
+   "y": 23.083,
+   "ruang": "TOILET ANAK",
+   "ffl": -0.05,
+   "fflRuang": "TOILET ANAK",
+   "tinggi": 4.128,
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,08 di titik ini, dikurangi lantai TOILET ANAK −0,05",
+   "arah": null,
+   "saklar": "S1-03",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-06",
+   "jenis": "DL",
+   "x": 15.005,
+   "y": 23.067,
+   "ruang": "TERAS KANTOR",
+   "ffl": -0.1,
+   "fflRuang": "TERAS KANTOR",
+   "tinggi": 3.306,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TERAS KANTOR −0,10",
+   "arah": null,
+   "saklar": "S2-01",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": []
+  },
+  {
+   "id": "LED-04",
+   "jenis": "LED",
+   "x": 18.141,
+   "y": 23.18,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 2.0,
+   "usulanDasar": "Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 1500 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00.",
+   "arah": null,
+   "garis": [
+    [
+     16.64,
+     23.18
+    ],
+    [
+     19.641,
+     23.18
+    ]
+   ],
+   "saklar": "S2-04",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 3000 mm (diukur di denah EL-101)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-07",
+   "jenis": "DL",
+   "x": 7.766,
+   "y": 22.405,
+   "ruang": "R. TIDUR 1",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 1",
+   "tinggi": 4.314,
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap utara 19°: plafon +4,31 di titik ini, dikurangi lantai R. TIDUR 1 ±0,00",
+   "arah": null,
+   "saklar": "S2-02",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 1500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1500 mm, selisih +0 mm",
+    "ukuran 1425 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 1426 mm, selisih +1 mm"
+   ]
+  },
+  {
+   "id": "DL-08",
+   "jenis": "DL",
+   "x": 12.73,
+   "y": 22.405,
+   "ruang": "R. TIDUR 2",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 2",
+   "tinggi": 3.805,
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,80 di titik ini, dikurangi lantai R. TIDUR 2 ±0,00",
+   "arah": null,
+   "saklar": "S2-03",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 1500 di EL-101 (arah x model) BEDA: jarak titik ini ke ujung lain ukuran 1484 mm, selisih -16 mm",
+    "ukuran 1425 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 1426 mm, selisih +1 mm"
+   ]
+  },
+  {
+   "id": "S1-02",
+   "jenis": "S1",
+   "x": 15.32,
+   "y": 22.426,
+   "ruang": "TOILET KANTOR",
+   "ffl": -0.15,
+   "fflRuang": "TOILET KANTOR",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    -0.0,
+    -1.0
+   ],
+   "lampu": [
+    "DL-09"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S2-02",
+   "jenis": "S2",
+   "x": 9.264,
+   "y": 22.133,
+   "ruang": "R. TIDUR 1",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 1",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-07",
+    "LED-02"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S1-03",
+   "jenis": "S1",
+   "x": 10.367,
+   "y": 22.188,
+   "ruang": "LOBI",
+   "ffl": 0.0,
+   "fflRuang": "LOBI",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    -0.0,
+    -1.0
+   ],
+   "lampu": [
+    "DL-05"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S2-03",
+   "jenis": "S2",
+   "x": 11.216,
+   "y": 22.133,
+   "ruang": "R. TIDUR 2",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 2",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-08",
+    "LED-03"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "SP-01",
+   "jenis": "SP",
+   "x": 16.84,
+   "y": 21.899,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 2.0,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00",
+   "arah": null,
+   "saklar": "S2-01",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "SP-02",
+   "jenis": "SP",
+   "x": 17.041,
+   "y": 21.899,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 2.0,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00",
+   "arah": null,
+   "saklar": "S2-01",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "SP-03",
+   "jenis": "SP",
+   "x": 18.041,
+   "y": 21.899,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 2.0,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00",
+   "arah": null,
+   "saklar": "S2-01",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "SP-04",
+   "jenis": "SP",
+   "x": 18.24,
+   "y": 21.899,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 2.0,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00",
+   "arah": null,
+   "saklar": "S2-01",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "SP-05",
+   "jenis": "SP",
+   "x": 19.24,
+   "y": 21.899,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 2.0,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00",
+   "arah": null,
+   "saklar": "S2-01",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "SP-06",
+   "jenis": "SP",
+   "x": 19.441,
+   "y": 21.899,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 2.0,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai KANTOR ±0,00",
+   "arah": null,
+   "saklar": "S2-01",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": []
+  },
+  {
+   "id": "DL-09",
+   "jenis": "DL",
+   "x": 15.005,
+   "y": 21.704,
+   "ruang": "TOILET KANTOR",
+   "ffl": -0.15,
+   "fflRuang": "TOILET KANTOR",
+   "tinggi": 3.356,
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,21 di titik ini, dikurangi lantai TOILET KANTOR −0,15",
+   "arah": null,
+   "saklar": "S1-02",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "S2-04",
+   "jenis": "S2",
+   "x": 20.514,
+   "y": 21.582,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lampu": [
+    "LED-01",
+    "LED-04"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S2-05",
+   "jenis": "S2",
+   "x": 6.115,
+   "y": 21.079,
+   "ruang": "LAUNDRY",
+   "ffl": -0.1,
+   "fflRuang": "LAUNDRY",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-01",
+    "DL-02",
+    "DL-03",
+    "DL-04"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "DL-10",
+   "jenis": "DL",
+   "x": 13.555,
+   "y": 20.378,
+   "ruang": "SELASAR",
+   "ffl": -0.5,
+   "fflRuang": "SELASAR",
+   "tinggi": 4.087,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,59 di titik ini, dikurangi lantai SELASAR −0,50",
+   "arah": null,
+   "saklar": "S2-06",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 2500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 2498 mm, selisih -2 mm",
+    "ukuran 1240 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1241 mm, selisih +1 mm"
+   ]
+  },
+  {
+   "id": "DL-11",
+   "jenis": "DL",
+   "x": 16.053,
+   "y": 20.378,
+   "ruang": "SELASAR",
+   "ffl": -0.5,
+   "fflRuang": "SELASAR",
+   "tinggi": 2.5,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai SELASAR −0,50",
+   "arah": null,
+   "saklar": "S2-06",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Titik ini di dalam garis bidang plafon KANTOR AR-401 ('KANTOR CFL + 2.00'), di atas lantai SELASAR."
+   ],
+   "cek": [
+    "ukuran 2500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 2500 mm, selisih +0 mm",
+    "ukuran 2500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 2498 mm, selisih -2 mm"
+   ]
+  },
+  {
+   "id": "DL-12",
+   "jenis": "DL",
+   "x": 18.556,
+   "y": 20.378,
+   "ruang": "SELASAR",
+   "ffl": -0.5,
+   "fflRuang": "SELASAR",
+   "tinggi": 2.5,
+   "tinggiDasar": "label plafon AR-401 'KANTOR CFL + 2.00' (elevasi +2,00) dikurangi lantai SELASAR −0,50",
+   "arah": null,
+   "saklar": "S2-06",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Titik ini di dalam garis bidang plafon KANTOR AR-401 ('KANTOR CFL + 2.00'), di atas lantai SELASAR."
+   ],
+   "cek": [
+    "ukuran 2500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 2503 mm, selisih +3 mm"
+   ]
+  },
+  {
+   "id": "DL-13",
+   "jenis": "DL",
+   "x": 5.39,
+   "y": 20.002,
+   "ruang": "DAPUR",
+   "ffl": 0.0,
+   "fflRuang": "DAPUR",
+   "tinggi": 4.149,
+   "tinggiDasar": "plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00",
+   "arah": null,
+   "saklar": "S2-07",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 825 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 825 mm, selisih +0 mm",
+    "ukuran 1425 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1426 mm, selisih +1 mm",
+    "ukuran 1425 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1421 mm, selisih -4 mm"
+   ]
+  },
+  {
+   "id": "S2-06",
+   "jenis": "S2",
+   "x": 12.164,
+   "y": 19.386,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-10",
+    "DL-11",
+    "DL-12",
+    "SP-08"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S2-07",
+   "jenis": "S2",
+   "x": 6.814,
+   "y": 18.941,
+   "ruang": "DAPUR",
+   "ffl": 0.0,
+   "fflRuang": "DAPUR",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-13",
+    "LED-06"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S2-08",
+   "jenis": "S2",
+   "x": 6.967,
+   "y": 18.941,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "HL-01",
+    "HL-02",
+    "HL-03",
+    "SP-07",
+    "SP-09",
+    "SP-10",
+    "SP-11"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "LED-05",
+   "jenis": "LED",
+   "x": 13.516,
+   "y": 19.047,
+   "ruang": "MUSHOLA",
+   "ffl": 0.1,
+   "fflRuang": "MUSHOLA",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 3.498,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.",
+   "arah": null,
+   "garis": [
+    [
+     12.317,
+     19.047
+    ],
+    [
+     14.714,
+     19.047
+    ]
+   ],
+   "saklar": "S2-09",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 2397 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3813 mm dan 3183 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "LED-06",
+   "jenis": "LED",
+   "x": 5.39,
+   "y": 18.608,
+   "ruang": "DAPUR",
+   "ffl": 0.0,
+   "fflRuang": "DAPUR",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 4.149,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'DAPUR CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai DAPUR ±0,00.",
+   "arah": null,
+   "garis": [
+    [
+     3.967,
+     18.608
+    ],
+    [
+     6.814,
+     18.608
+    ]
+   ],
+   "saklar": "S2-07",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 2847 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3427 mm dan 4872 mm.",
+    "Strip ini tepat di garis meja dapur EL-101; bisa juga lampu di bawah kabinet atas. Tanyakan arsitek."
+   ],
+   "cek": []
+  },
+  {
+   "id": "S1-04",
+   "jenis": "S1",
+   "x": 6.967,
+   "y": 18.608,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-15"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "SP-07",
+   "jenis": "SP",
+   "x": 10.245,
+   "y": 18.43,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.458,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-08",
+   "jenis": "SP",
+   "x": 17.094,
+   "y": 18.51,
+   "ruang": "KOLAM",
+   "ffl": -1.0,
+   "fflRuang": "KOLAM",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.65,
+   "usulanDasar": "Usulan, bukan dari DED: lampu sorot di pot pohon di tengah kolam (lingkaran AR-101). Muka tanah pot tidak ada di DED; dipakai datum TAMAN −0,35 (potongan AR-301), 650 mm di atas dasar kolam −1,00.",
+   "pasang": "tanah",
+   "arah": null,
+   "saklar": "S2-06",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Lampu sorot taman di tanah: pipa kabel ditanam di bawah tanah dari dinding terdekat."
+   ],
+   "cek": []
+  },
+  {
+   "id": "HL-01",
+   "jenis": "HL",
+   "x": 9.468,
+   "y": 18.221,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.663,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Tinggi ini titik gantungan di plafon; panjang kabel gantung lampu tidak ada di DED."
+   ],
+   "cek": [
+    "ukuran 700 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 698 mm, selisih -2 mm",
+    "ukuran 2500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 2503 mm, selisih +3 mm"
+   ]
+  },
+  {
+   "id": "SP-09",
+   "jenis": "SP",
+   "x": 10.245,
+   "y": 18.231,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.458,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "HL-02",
+   "jenis": "HL",
+   "x": 9.468,
+   "y": 17.835,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.663,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Tinggi ini titik gantungan di plafon; panjang kabel gantung lampu tidak ada di DED."
+   ],
+   "cek": [
+    "ukuran 700 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 698 mm, selisih -2 mm",
+    "ukuran 2500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 2503 mm, selisih +3 mm"
+   ]
+  },
+  {
+   "id": "DL-14",
+   "jenis": "DL",
+   "x": 13.513,
+   "y": 17.753,
+   "ruang": "MUSHOLA",
+   "ffl": 0.1,
+   "fflRuang": "MUSHOLA",
+   "tinggi": 3.499,
+   "tinggiDasar": "plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10",
+   "arah": null,
+   "saklar": "S2-09",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 1200 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1199 mm, selisih -1 mm"
+   ]
+  },
+  {
+   "id": "LED-07",
+   "jenis": "LED",
+   "x": 14.685,
+   "y": 17.753,
+   "ruang": "MUSHOLA",
+   "ffl": 0.1,
+   "fflRuang": "MUSHOLA",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 3.19,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,29 di titik ini, dikurangi lantai MUSHOLA +0,10.",
+   "arah": null,
+   "garis": [
+    [
+     14.685,
+     16.43
+    ],
+    [
+     14.685,
+     19.076
+    ]
+   ],
+   "saklar": "S2-09",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 2646 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3190 mm dan 3190 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-15",
+   "jenis": "DL",
+   "x": 5.39,
+   "y": 17.43,
+   "ruang": "R. TRANSIT",
+   "ffl": -0.1,
+   "fflRuang": "R. TRANSIT",
+   "tinggi": 4.249,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,15 di titik ini, dikurangi lantai R. TRANSIT −0,10",
+   "arah": null,
+   "saklar": "S1-04",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 1425 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1426 mm, selisih +1 mm",
+    "ukuran 1425 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1426 mm, selisih +1 mm"
+   ]
+  },
+  {
+   "id": "HL-03",
+   "jenis": "HL",
+   "x": 9.468,
+   "y": 17.443,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.663,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,66 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Tinggi ini titik gantungan di plafon; panjang kabel gantung lampu tidak ada di DED."
+   ],
+   "cek": [
+    "ukuran 700 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 698 mm, selisih -2 mm",
+    "ukuran 2500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 2503 mm, selisih +3 mm"
+   ]
+  },
+  {
+   "id": "SP-10",
+   "jenis": "SP",
+   "x": 10.245,
+   "y": 17.231,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.458,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-11",
+   "jenis": "SP",
+   "x": 10.245,
+   "y": 17.029,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.458,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +4,46 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "S2-09",
+   "jenis": "S2",
+   "x": 12.317,
+   "y": 16.962,
+   "ruang": "MUSHOLA",
+   "ffl": 0.1,
+   "fflRuang": "MUSHOLA",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-14",
+    "LED-05",
+    "LED-07",
+    "LED-08"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "LED-08",
+   "jenis": "LED",
+   "x": 13.516,
+   "y": 16.459,
+   "ruang": "MUSHOLA",
+   "ffl": 0.1,
+   "fflRuang": "MUSHOLA",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 3.498,
+   "usulanDasar": "Usulan, bukan dari DED: strip di tengah ruang (jarak ke muka dinding terdekat 431 mm) di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'MUSHOLA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,60 di titik ini, dikurangi lantai MUSHOLA +0,10.",
+   "arah": null,
+   "garis": [
+    [
+     12.317,
+     16.459
+    ],
+    [
+     14.714,
+     16.459
+    ]
+   ],
+   "saklar": "S2-09",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 2397 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3813 mm dan 3183 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-16",
+   "jenis": "DL",
+   "x": 4.464,
+   "y": 15.779,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": 3.68,
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "arah": null,
+   "saklar": "S2-11",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 1850 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1852 mm, selisih +2 mm",
+    "ukuran 500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 3368 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 3368 mm, selisih +0 mm"
+   ]
+  },
+  {
+   "id": "DL-17",
+   "jenis": "DL",
+   "x": 6.316,
+   "y": 15.779,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": 4.619,
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +4,62 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "arah": null,
+   "saklar": "S2-11",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 1850 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1852 mm, selisih +2 mm",
+    "ukuran 500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 3368 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 3368 mm, selisih +0 mm"
+   ]
+  },
+  {
+   "id": "LEDX-01",
+   "jenis": "LEDX",
+   "x": 14.822,
+   "y": 15.449,
+   "ruang": "SELASAR -0.20",
+   "ffl": -0.2,
+   "fflRuang": "SELASAR -0.20",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.3,
+   "usulanDasar": "Usulan, bukan dari DED: strip LED luar dengan housing di kaki dinding taman, 300 mm dari muka tanah, menyinari dinding. DED tidak menulis tingginya.",
+   "arah": null,
+   "garis": [
+    [
+     20.514,
+     17.287
+    ],
+    [
+     17.133,
+     17.287
+    ],
+    [
+     16.916,
+     17.276
+    ],
+    [
+     16.699,
+     17.245
+    ],
+    [
+     16.482,
+     17.197
+    ],
+    [
+     16.275,
+     17.123
+    ],
+    [
+     16.074,
+     17.038
+    ],
+    [
+     15.884,
+     16.927
+    ],
+    [
+     15.704,
+     16.805
+    ],
+    [
+     15.534,
+     16.662
+    ],
+    [
+     15.381,
+     16.509
+    ],
+    [
+     15.238,
+     16.34
+    ],
+    [
+     15.116,
+     16.16
+    ],
+    [
+     15.005,
+     15.969
+    ],
+    [
+     14.921,
+     15.768
+    ],
+    [
+     14.847,
+     15.562
+    ],
+    [
+     14.799,
+     15.345
+    ],
+    [
+     14.767,
+     15.128
+    ],
+    [
+     14.757,
+     14.911
+    ],
+    [
+     14.757,
+     11.91
+    ],
+    [
+     14.778,
+     11.91
+    ],
+    [
+     14.778,
+     14.911
+    ]
+   ],
+   "saklar": "S2-14",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 13133 mm (diukur di denah EL-101)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-18",
+   "jenis": "DL",
+   "x": 12.767,
+   "y": 15.17,
+   "ruang": "SELASAR ±0.00",
+   "ffl": 0.0,
+   "fflRuang": "SELASAR ±0.00",
+   "tinggi": 3.795,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
+   "arah": null,
+   "saklar": "S2-12",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 1200 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 1201 mm, selisih +1 mm",
+    "ukuran 450 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 452 mm, selisih +2 mm"
+   ]
+  },
+  {
+   "id": "LED-09",
+   "jenis": "LED",
+   "x": 3.996,
+   "y": 14.093,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 3.442,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,44 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00.",
+   "arah": null,
+   "garis": [
+    [
+     3.996,
+     16.276
+    ],
+    [
+     3.996,
+     11.91
+    ]
+   ],
+   "saklar": "S2-11",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 4366 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3442 mm dan 3442 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "S2-10",
+   "jenis": "S2",
+   "x": 6.967,
+   "y": 13.871,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "SP-12",
+    "SP-13",
+    "SP-14",
+    "SP-15"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101",
+    "jumlah rangkaian dari saklar ini di EL-101: 1 (saklar ganda)"
+   ]
+  },
+  {
+   "id": "SP-12",
+   "jenis": "SP",
+   "x": 8.916,
+   "y": 13.833,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.343,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-10",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-13",
+   "jenis": "SP",
+   "x": 9.416,
+   "y": 13.833,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.343,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-10",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-14",
+   "jenis": "SP",
+   "x": 9.917,
+   "y": 13.833,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.343,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-10",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-15",
+   "jenis": "SP",
+   "x": 10.416,
+   "y": 13.833,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 4.343,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG KELUARGA CFL +VAR' dan 'RUANG MAKAN CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,34 di titik ini, dikurangi lantai R. KELUARGA + MAKAN ±0,00",
+   "arah": null,
+   "saklar": "S2-10",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-19",
+   "jenis": "DL",
+   "x": 12.767,
+   "y": 13.968,
+   "ruang": "SELASAR ±0.00",
+   "ffl": 0.0,
+   "fflRuang": "SELASAR ±0.00",
+   "tinggi": 3.795,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
+   "arah": null,
+   "saklar": "S2-12",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 1200 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 1201 mm, selisih +1 mm",
+    "ukuran 1200 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 1199 mm, selisih -1 mm",
+    "ukuran 450 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 452 mm, selisih +2 mm"
+   ]
+  },
+  {
+   "id": "S2-11",
+   "jenis": "S2",
+   "x": 6.814,
+   "y": 13.532,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-16",
+    "DL-17",
+    "DL-21",
+    "DL-22",
+    "LED-09"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S2-12",
+   "jenis": "S2",
+   "x": 6.967,
+   "y": 13.532,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-18",
+    "DL-19",
+    "DL-20",
+    "DL-23",
+    "DL-24",
+    "DL-32",
+    "DL-33"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "DL-20",
+   "jenis": "DL",
+   "x": 12.767,
+   "y": 12.767,
+   "ruang": "SELASAR ±0.00",
+   "ffl": 0.0,
+   "fflRuang": "SELASAR ±0.00",
+   "tinggi": 3.795,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,79 di titik ini, dikurangi lantai SELASAR ±0.00 ±0,00",
+   "arah": null,
+   "saklar": "S2-12",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 1200 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 1201 mm, selisih +1 mm",
+    "ukuran 860 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 857 mm, selisih -3 mm"
+   ]
+  },
+  {
+   "id": "DL-21",
+   "jenis": "DL",
+   "x": 4.464,
+   "y": 12.41,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": 3.68,
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap barat 27°: plafon +3,68 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "arah": null,
+   "saklar": "S2-11",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 3368 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 3368 mm, selisih +0 mm",
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm"
+   ]
+  },
+  {
+   "id": "DL-22",
+   "jenis": "DL",
+   "x": 6.316,
+   "y": 12.41,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": 4.055,
+   "tinggiDasar": "plafon miring (label AR-401 'R. TIDUR UTAMA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +4,05 di titik ini, dikurangi lantai R. TIDUR UTAMA ±0,00",
+   "arah": null,
+   "saklar": "S2-11",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 3368 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 3368 mm, selisih +0 mm",
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm"
+   ]
+  },
+  {
+   "id": "MCB-01",
+   "jenis": "MCB",
+   "x": 12.164,
+   "y": 12.161,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 1.6,
+   "usulanDasar": "Usulan, bukan dari DED: tengah kotak MCB 1600 mm dari lantai, sejajar kWh meter, terjangkau tangan tanpa tangga.",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "DED tidak memberi tinggi kotak ini; tinggi di 3D adalah usulan.",
+    "Pipa kabel utama dari kWh meter ke panel dan MCB ditanam di dinding sebelum plester."
+   ],
+   "cek": [
+    "tengah simbol EL-101 103 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S1-05",
+   "jenis": "S1",
+   "x": 5.07,
+   "y": 11.761,
+   "ruang": "WALK-IN",
+   "ffl": 0.0,
+   "fflRuang": "WALK-IN",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    0.0,
+    -1.0
+   ],
+   "lampu": [
+    "DL-27"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "DL-23",
+   "jenis": "DL",
+   "x": 7.967,
+   "y": 11.259,
+   "ruang": "OPEN SPACE",
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "tinggi": 3.721,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "arah": null,
+   "saklar": "S2-12",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-24",
+   "jenis": "DL",
+   "x": 11.164,
+   "y": 11.259,
+   "ruang": "OPEN SPACE",
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "tinggi": 3.721,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,82 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "arah": null,
+   "saklar": "S2-12",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 3000 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 2998 mm, selisih -2 mm"
+   ]
+  },
+  {
+   "id": "DL-25",
+   "jenis": "DL",
+   "x": 12.815,
+   "y": 11.259,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": 3.682,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,78 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "arah": null,
+   "saklar": "S2-13",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 2850 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 2850 mm, selisih -0 mm"
+   ]
+  },
+  {
+   "id": "DL-26",
+   "jenis": "DL",
+   "x": 14.164,
+   "y": 11.259,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": 3.327,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,43 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "arah": null,
+   "saklar": "S2-13",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 2850 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 2850 mm, selisih -0 mm"
+   ]
+  },
+  {
+   "id": "DL-27",
+   "jenis": "DL",
+   "x": 5.39,
+   "y": 10.761,
+   "ruang": "WALK-IN",
+   "ffl": 0.0,
+   "fflRuang": "WALK-IN",
+   "tinggi": 3.721,
+   "tinggiDasar": "plafon miring (AR-401 tidak memberi label CFL untuk ruang ini); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,72 di titik ini, dikurangi lantai WALK-IN ±0,00",
+   "arah": null,
+   "saklar": "S1-05",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu.",
+    "Denah plafon AR-401 tidak menulis CFL untuk ruang ini; tinggi plafon diambil dari potongan."
+   ],
+   "cek": [
+    "ukuran 1425 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1426 mm, selisih +1 mm",
+    "ukuran 1425 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1426 mm, selisih +1 mm"
+   ]
+  },
+  {
+   "id": "S2-13",
+   "jenis": "S2",
+   "x": 12.317,
+   "y": 10.61,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lampu": [
+    "DL-25",
+    "DL-26",
+    "DL-30",
+    "DL-31",
+    "LED-10"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S1-06",
+   "jenis": "S1",
+   "x": 5.52,
+   "y": 9.761,
+   "ruang": "WALK-IN",
+   "ffl": 0.0,
+   "fflRuang": "WALK-IN",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    -0.0,
+    1.0
+   ],
+   "lampu": [
+    "DL-28"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "LED-10",
+   "jenis": "LED",
+   "x": 14.638,
+   "y": 9.835,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 3.203,
+   "usulanDasar": "Usulan, bukan dari DED: strip sepanjang dinding di denah lampu EL-101 dibaca sebagai profil LED di plafon; tinggi plafon dari plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan C AR-302, bidang atap timur 15°: plafon +3,30 di titik ini, dikurangi lantai KAMAR TAMU +0,10.",
+   "arah": null,
+   "garis": [
+    [
+     14.638,
+     11.761
+    ],
+    [
+     14.638,
+     7.908
+    ]
+   ],
+   "saklar": "S2-13",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Panjang strip 3853 mm (diukur di denah EL-101).",
+    "Plafon miring: tinggi plafon di ujung strip 3203 mm dan 3043 mm."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-28",
+   "jenis": "DL",
+   "x": 4.615,
+   "y": 8.835,
+   "ruang": "TOILET",
+   "ffl": -0.1,
+   "fflRuang": "TOILET",
+   "tinggi": 3.43,
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,33 di titik ini, dikurangi lantai TOILET −0,10",
+   "arah": null,
+   "saklar": "S1-06",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 650 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 651 mm, selisih +1 mm",
+    "ukuran 780 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 781 mm, selisih +1 mm"
+   ]
+  },
+  {
+   "id": "DL-29",
+   "jenis": "DL",
+   "x": 6.115,
+   "y": 8.76,
+   "ruang": "TOILET TAMU",
+   "ffl": -0.1,
+   "fflRuang": "TOILET TAMU",
+   "tinggi": 3.415,
+   "tinggiDasar": "plafon miring (label AR-401 'TOILET CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,32 di titik ini, dikurangi lantai TOILET TAMU −0,10",
+   "arah": null,
+   "saklar": "S1-07",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 700 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 701 mm, selisih +1 mm",
+    "ukuran 850 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 849 mm, selisih -1 mm"
+   ]
+  },
+  {
+   "id": "DL-30",
+   "jenis": "DL",
+   "x": 12.815,
+   "y": 8.411,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": 3.145,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "arah": null,
+   "saklar": "S2-13",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 1350 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1349 mm, selisih -1 mm",
+    "ukuran 2850 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 2847 mm, selisih -3 mm",
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 503 mm, selisih +3 mm"
+   ]
+  },
+  {
+   "id": "DL-31",
+   "jenis": "DL",
+   "x": 14.164,
+   "y": 8.411,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": 3.145,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TAMU CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,24 di titik ini, dikurangi lantai KAMAR TAMU +0,10",
+   "arah": null,
+   "saklar": "S2-13",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 1350 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1349 mm, selisih -1 mm",
+    "ukuran 500 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 500 mm, selisih +0 mm",
+    "ukuran 2850 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 2847 mm, selisih -3 mm",
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 503 mm, selisih +3 mm"
+   ]
+  },
+  {
+   "id": "DL-32",
+   "jenis": "DL",
+   "x": 7.967,
+   "y": 8.258,
+   "ruang": "OPEN SPACE",
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "tinggi": 3.114,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "arah": null,
+   "saklar": "S2-12",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 1000 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1003 mm, selisih +3 mm",
+    "ukuran 3200 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3199 mm, selisih -1 mm"
+   ]
+  },
+  {
+   "id": "DL-33",
+   "jenis": "DL",
+   "x": 11.164,
+   "y": 8.258,
+   "ruang": "OPEN SPACE",
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "tinggi": 3.114,
+   "tinggiDasar": "plafon miring (label AR-401 'RUANG TERBUKA CFL +VAR'); garis plafon PVC potongan A AR-301, bidang atap selatan 11°: plafon +3,21 di titik ini, dikurangi lantai OPEN SPACE +0,10",
+   "arah": null,
+   "saklar": "S2-12",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Plafon di sini miring mengikuti atap; ukur ulang tinggi plafon di lapangan sebelum memasang lampu."
+   ],
+   "cek": [
+    "ukuran 3200 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3199 mm, selisih -1 mm",
+    "ukuran 1000 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1003 mm, selisih +3 mm",
+    "ukuran 3000 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 3000 mm, selisih +0 mm",
+    "ukuran 500 di EL-101 (arah y model) cocok: jarak titik ini ke ujung lain ukuran 497 mm, selisih -3 mm"
+   ]
+  },
+  {
+   "id": "S1-07",
+   "jenis": "S1",
+   "x": 6.367,
+   "y": 7.908,
+   "ruang": "TOILET TAMU",
+   "ffl": -0.1,
+   "fflRuang": "TOILET TAMU",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    -0.0,
+    1.0
+   ],
+   "lampu": [
+    "DL-29"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S2-14",
+   "jenis": "S2",
+   "x": 12.164,
+   "y": 8.012,
+   "ruang": "OPEN SPACE",
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lampu": [
+    "LEDX-01",
+    "LEDX-02",
+    "SP-16"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "DL-34",
+   "jenis": "DL",
+   "x": 5.359,
+   "y": 7.159,
+   "ruang": "TERAS",
+   "ffl": 0.0,
+   "fflRuang": "TERAS",
+   "tinggi": 2.4,
+   "tinggiDasar": "label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai TERAS ±0,00",
+   "arah": null,
+   "saklar": "S2-15",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Titik ini di dalam garis bidang plafon TERAS AR-401 ('TERAS CFL +2.40'), di atas lantai TERAS."
+   ],
+   "cek": []
+  },
+  {
+   "id": "DL-35",
+   "jenis": "DL",
+   "x": 14.18,
+   "y": 7.159,
+   "ruang": "VESTIBULE",
+   "ffl": -0.05,
+   "fflRuang": "VESTIBULE",
+   "tinggi": 2.45,
+   "tinggiDasar": "label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai VESTIBULE −0,05",
+   "arah": null,
+   "saklar": "S2-15",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Titik ini di dalam garis bidang plafon TERAS AR-401 ('TERAS CFL +2.40'), di atas lantai VESTIBULE."
+   ],
+   "cek": [
+    "ukuran 1350 di EL-101 (arah x model) BEDA: jarak titik ini ke ujung lain ukuran 1365 mm, selisih +15 mm",
+    "ukuran 500 di EL-101 (arah x model) BEDA: jarak titik ini ke ujung lain ukuran 484 mm, selisih -16 mm"
+   ]
+  },
+  {
+   "id": "LEDX-02",
+   "jenis": "LEDX",
+   "x": 23.181,
+   "y": 7.218,
+   "ruang": "TAMAN MIRING",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN (datum TAMAN −0,35 potongan AR-301)",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.3,
+   "usulanDasar": "Usulan, bukan dari DED: strip LED luar dengan housing di kaki dinding taman, 300 mm dari muka tanah, menyinari dinding. DED tidak menulis tingginya.",
+   "arah": null,
+   "garis": [
+    [
+     21.959,
+     8.07
+    ],
+    [
+     24.403,
+     6.366
+    ]
+   ],
+   "saklar": "S2-14",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Muka tanah TAMAN MIRING tidak diberi elevasi di AR-101; dipakai datum TAMAN −0,35 dari potongan AR-301.",
+    "Panjang strip 2980 mm (diukur di denah EL-101)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "S2-15",
+   "jenis": "S2",
+   "x": 13.368,
+   "y": 6.559,
+   "ruang": "VESTIBULE",
+   "ffl": -0.05,
+   "fflRuang": "VESTIBULE",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "lampu": [
+    "DL-34",
+    "DL-35",
+    "DL-36",
+    "DL-37"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "PB-01",
+   "jenis": "PB",
+   "x": 13.889,
+   "y": 6.559,
+   "ruang": "VESTIBULE",
+   "ffl": -0.05,
+   "fflRuang": "VESTIBULE",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 1.6,
+   "usulanDasar": "Usulan, bukan dari DED: tengah kotak panel 1600 mm dari lantai, sejajar kWh meter dan MCB.",
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "DED tidak memberi tinggi kotak ini; tinggi di 3D adalah usulan.",
+    "Pipa kabel utama dari kWh meter ke panel dan MCB ditanam di dinding sebelum plester."
+   ],
+   "cek": [
+    "tengah simbol EL-101 119 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KWH-01",
+   "jenis": "KWH",
+   "x": 14.452,
+   "y": 6.559,
+   "ruang": "VESTIBULE",
+   "ffl": -0.05,
+   "fflRuang": "VESTIBULE",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 1.6,
+   "usulanDasar": "Usulan, bukan dari DED: tengah kotak kWh meter 1600 mm dari lantai, supaya angka meter terbaca petugas PLN tanpa tangga (praktik umum 1500 sampai 1800 mm). Pastikan ke PLN atau arsitek.",
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "DED tidak memberi tinggi kotak ini; tinggi di 3D adalah usulan.",
+    "Pipa kabel utama dari kWh meter ke panel dan MCB ditanam di dinding sebelum plester."
+   ],
+   "cek": [
+    "tengah simbol EL-101 119 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "S1-08",
+   "jenis": "S1",
+   "x": 13.468,
+   "y": 6.41,
+   "ruang": "GUDANG",
+   "ffl": 0.1,
+   "fflRuang": "GUDANG",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: single switch (+1500 mm )",
+   "arah": [
+    0.0,
+    -1.0
+   ],
+   "lampu": [
+    "DL-38"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "DL-36",
+   "jenis": "DL",
+   "x": 16.715,
+   "y": 6.114,
+   "ruang": "CARPORT",
+   "ffl": -0.2,
+   "fflRuang": "CARPORT",
+   "tinggi": 2.6,
+   "tinggiDasar": "label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai CARPORT −0,20",
+   "arah": null,
+   "saklar": "S2-15",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Titik ini di dalam garis bidang plafon TERAS AR-401 ('TERAS CFL +2.40'), di atas lantai CARPORT."
+   ],
+   "cek": [
+    "ukuran 3200 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3201 mm, selisih +1 mm",
+    "ukuran 1900 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1900 mm, selisih -0 mm"
+   ]
+  },
+  {
+   "id": "DL-37",
+   "jenis": "DL",
+   "x": 19.916,
+   "y": 6.114,
+   "ruang": "CARPORT",
+   "ffl": -0.2,
+   "fflRuang": "CARPORT",
+   "tinggi": 2.6,
+   "tinggiDasar": "label plafon AR-401 'TERAS CFL +2.40' (elevasi +2,40) dikurangi lantai CARPORT −0,20",
+   "arah": null,
+   "saklar": "S2-15",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Titik ini di dalam garis bidang plafon TERAS AR-401 ('TERAS CFL +2.40'), di atas lantai CARPORT."
+   ],
+   "cek": [
+    "ukuran 3200 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 3201 mm, selisih +1 mm",
+    "ukuran 1900 di EL-101 (arah x model) cocok: jarak titik ini ke ujung lain ukuran 1900 mm, selisih -0 mm"
+   ]
+  },
+  {
+   "id": "S2-16",
+   "jenis": "S2",
+   "x": 9.171,
+   "y": 5.444,
+   "ruang": "TERAS",
+   "ffl": -0.05,
+   "fflRuang": "TERAS",
+   "tinggi": 1.5,
+   "tinggiDasar": "legenda EL-101: double switch (+1500 mm)",
+   "arah": [
+    -0.081,
+    0.997
+   ],
+   "lampu": [
+    "LEDX-03",
+    "SP-17",
+    "SP-18"
+   ],
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-101 1 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "DL-38",
+   "jenis": "DL",
+   "x": 13.492,
+   "y": 5.225,
+   "ruang": "GUDANG",
+   "ffl": 0.1,
+   "fflRuang": "GUDANG",
+   "tinggi": 2.3,
+   "tinggiDasar": "label plafon AR-401 'GUDANG CFL +2.40' (elevasi +2,40) dikurangi lantai GUDANG +0,10",
+   "arah": null,
+   "saklar": "S1-08",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [],
+   "cek": [
+    "ukuran 1200 di EL-101 (arah x model) BEDA: jarak titik ini ke ujung lain ukuran 1172 mm, selisih -28 mm",
+    "ukuran 1200 di EL-101 (arah y model) BEDA: jarak titik ini ke ujung lain ukuran 1185 mm, selisih -15 mm"
+   ]
+  },
+  {
+   "id": "LEDX-03",
+   "jenis": "LEDX",
+   "x": 6.684,
+   "y": 5.079,
+   "ruang": "TAMAN MIRING",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN (datum TAMAN −0,35 potongan AR-301)",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.3,
+   "usulanDasar": "Usulan, bukan dari DED: strip LED luar dengan housing di kaki dinding taman, 300 mm dari muka tanah, menyinari dinding. DED tidak menulis tingginya.",
+   "arah": null,
+   "garis": [
+    [
+     10.677,
+     5.405
+    ],
+    [
+     2.692,
+     4.754
+    ]
+   ],
+   "saklar": "S2-16",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Muka tanah TAMAN MIRING tidak diberi elevasi di AR-101; dipakai datum TAMAN −0,35 dari potongan AR-301.",
+    "Panjang strip 8012 mm (diukur di denah EL-101)."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-16",
+   "jenis": "SP",
+   "x": 23.826,
+   "y": 4.872,
+   "ruang": "TAMAN MIRING",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN (datum TAMAN −0,35 potongan AR-301)",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.0,
+   "usulanDasar": "Usulan, bukan dari DED: simbol lampu sorot ada di bidang taman di dekat pohon, dibaca sebagai lampu sorot tanam di tanah yang menyorot pohon (tinggi 0 dari muka tanah).",
+   "pasang": "tanah",
+   "arah": null,
+   "saklar": "S2-14",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Muka tanah TAMAN MIRING tidak diberi elevasi di AR-101; dipakai datum TAMAN −0,35 dari potongan AR-301.",
+    "Lampu sorot taman di tanah: pipa kabel ditanam di bawah tanah dari dinding terdekat."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-17",
+   "jenis": "SP",
+   "x": 8.414,
+   "y": 4.419,
+   "ruang": "TAMAN MIRING",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN (datum TAMAN −0,35 potongan AR-301)",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.0,
+   "usulanDasar": "Usulan, bukan dari DED: simbol lampu sorot ada di bidang taman di dekat pohon, dibaca sebagai lampu sorot tanam di tanah yang menyorot pohon (tinggi 0 dari muka tanah).",
+   "pasang": "tanah",
+   "arah": null,
+   "saklar": "S2-16",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Muka tanah TAMAN MIRING tidak diberi elevasi di AR-101; dipakai datum TAMAN −0,35 dari potongan AR-301.",
+    "Lampu sorot taman di tanah: pipa kabel ditanam di bawah tanah dari dinding terdekat.",
+    "Di atas titik ini ada dak/plafon (tinggi 2750 mm); kalau arsitek bermaksud lampu di plafon, pakai tinggi itu."
+   ],
+   "cek": []
+  },
+  {
+   "id": "SP-18",
+   "jenis": "SP",
+   "x": 10.151,
+   "y": 4.242,
+   "ruang": "TAMAN MIRING",
+   "ffl": -0.35,
+   "fflRuang": "TAMAN (datum TAMAN −0,35 potongan AR-301)",
+   "tinggi": null,
+   "tinggiDasar": null,
+   "usulan": 0.0,
+   "usulanDasar": "Usulan, bukan dari DED: simbol lampu sorot ada di bidang taman di dekat pohon, dibaca sebagai lampu sorot tanam di tanah yang menyorot pohon (tinggi 0 dari muka tanah).",
+   "pasang": "tanah",
+   "arah": null,
+   "saklar": "S2-16",
+   "lembar": [
+    "EL-101"
+   ],
+   "catatan": [
+    "Muka tanah TAMAN MIRING tidak diberi elevasi di AR-101; dipakai datum TAMAN −0,35 dari potongan AR-301.",
+    "Lampu sorot taman di tanah: pipa kabel ditanam di bawah tanah dari dinding terdekat.",
+    "Titik ini di bawah lubang bulat dak teras untuk pohon (lingkaran AR-401), terbuka ke langit."
+   ],
+   "cek": []
+  },
+  {
+   "id": "KK-01",
+   "jenis": "KK",
+   "x": 16.643,
+   "y": 24.681,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    0.0,
+    -1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-02",
+   "jenis": "KK",
+   "x": 18.141,
+   "y": 24.681,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    0.0,
+    -1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-03",
+   "jenis": "KK",
+   "x": 19.643,
+   "y": 24.681,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    0.0,
+    -1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-01",
+   "jenis": "KK2",
+   "x": 6.115,
+   "y": 23.442,
+   "ruang": "LAUNDRY",
+   "ffl": -0.1,
+   "fflRuang": "LAUNDRY",
+   "tinggi": 1.2,
+   "tinggiDasar": "label denah EL-201: + 120cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-04",
+   "jenis": "KK",
+   "x": 6.264,
+   "y": 23.382,
+   "ruang": "R. TIDUR 1",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 1",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-05",
+   "jenis": "KK",
+   "x": 14.217,
+   "y": 23.382,
+   "ruang": "R. TIDUR 2",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 2",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-06",
+   "jenis": "KK",
+   "x": 20.514,
+   "y": 21.582,
+   "ruang": "KANTOR",
+   "ffl": 0.0,
+   "fflRuang": "KANTOR",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-07",
+   "jenis": "KK",
+   "x": 6.264,
+   "y": 21.429,
+   "ruang": "R. TIDUR 1",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 1",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-08",
+   "jenis": "KK",
+   "x": 14.217,
+   "y": 21.429,
+   "ruang": "R. TIDUR 2",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR 2",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KKW-01",
+   "jenis": "KKW",
+   "x": 12.817,
+   "y": 19.177,
+   "ruang": "SELASAR",
+   "ffl": -0.5,
+   "fflRuang": "SELASAR",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -0.0,
+    1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KKW-02",
+   "jenis": "KKW",
+   "x": 14.315,
+   "y": 19.177,
+   "ruang": "SELASAR",
+   "ffl": -0.5,
+   "fflRuang": "SELASAR",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -0.0,
+    1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-02",
+   "jenis": "KK2",
+   "x": 6.814,
+   "y": 18.827,
+   "ruang": "DAPUR",
+   "ffl": 0.0,
+   "fflRuang": "DAPUR",
+   "tinggi": 0.9,
+   "tinggiDasar": "label denah EL-201: + 90cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-03",
+   "jenis": "KK2",
+   "x": 12.164,
+   "y": 18.637,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 1.2,
+   "tinggiDasar": "label denah EL-201: + 120cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-09",
+   "jenis": "KK",
+   "x": 12.317,
+   "y": 18.581,
+   "ruang": "MUSHOLA",
+   "ffl": 0.1,
+   "fflRuang": "MUSHOLA",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-04",
+   "jenis": "KK2",
+   "x": 12.164,
+   "y": 17.033,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 0.9,
+   "tinggiDasar": "label denah EL-201: + 90cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-10",
+   "jenis": "KK",
+   "x": 6.814,
+   "y": 15.829,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-11",
+   "jenis": "KK",
+   "x": 6.814,
+   "y": 13.828,
+   "ruang": "R. TIDUR UTAMA",
+   "ffl": 0.0,
+   "fflRuang": "R. TIDUR UTAMA",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KKTV-01",
+   "jenis": "KKTV",
+   "x": 10.166,
+   "y": 11.91,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 0.8,
+   "tinggiDasar": "label denah EL-201: + 80cm",
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-05",
+   "jenis": "KK2",
+   "x": 11.666,
+   "y": 11.91,
+   "ruang": "R. KELUARGA + MAKAN",
+   "ffl": 0.0,
+   "fflRuang": "R. KELUARGA + MAKAN",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    0.0,
+    1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-06",
+   "jenis": "KK2",
+   "x": 3.967,
+   "y": 11.063,
+   "ruang": "WALK-IN",
+   "ffl": 0.0,
+   "fflRuang": "WALK-IN",
+   "tinggi": 0.9,
+   "tinggiDasar": "label denah EL-201: + 90cm",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KKW-03",
+   "jenis": "KKW",
+   "x": 14.815,
+   "y": 10.912,
+   "ruang": "CARPORT",
+   "ffl": -0.2,
+   "fflRuang": "CARPORT",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-12",
+   "jenis": "KK",
+   "x": 14.667,
+   "y": 10.065,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-07",
+   "jenis": "KK2",
+   "x": 12.164,
+   "y": 8.263,
+   "ruang": "OPEN SPACE",
+   "ffl": 0.1,
+   "fflRuang": "OPEN SPACE",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 8 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK-13",
+   "jenis": "KK",
+   "x": 14.667,
+   "y": 8.064,
+   "ruang": "KAMAR TAMU",
+   "ffl": 0.1,
+   "fflRuang": "KAMAR TAMU",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KKW-04",
+   "jenis": "KKW",
+   "x": 21.816,
+   "y": 7.339,
+   "ruang": "CARPORT",
+   "ffl": -0.2,
+   "fflRuang": "CARPORT",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    -1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KK2-08",
+   "jenis": "KK2",
+   "x": 13.719,
+   "y": 6.41,
+   "ruang": "GUDANG",
+   "ffl": 0.1,
+   "fflRuang": "GUDANG",
+   "tinggi": 0.4,
+   "tinggiDasar": "label denah EL-201: + 40cm",
+   "arah": [
+    0.0,
+    -1.0
+   ],
+   "lembar": [
+    "EL-201"
+   ],
+   "catatan": [],
+   "cek": [
+    "sisi datar simbol EL-201 3 mm dari muka plester AR-101"
+   ]
+  },
+  {
+   "id": "KKW-05",
+   "jenis": "KKW",
+   "x": 15.762,
+   "y": 23.932,
+   "ruang": "DAK TOREN",
+   "ffl": 2.85,
+   "fflRuang": "DAK TOREN (lantai dak atap kantor)",
+   "tinggi": 0.2,
+   "tinggiDasar": "label denah EL-202: + 20cm",
+   "arah": [
+    1.0,
+    0.0
+   ],
+   "lembar": [
+    "EL-202",
+    "AR-102"
+   ],
+   "catatan": [
+    "Stop kontak untuk pompa dorong toren, di lantai dak toren (tulisan EL-202)."
+   ],
+   "cek": [
+    "sisi datar simbol EL-202 8 mm dari muka plester AR-102",
+    "potongan C AR-302 menulis FFL+3.00 untuk dak ini; selisih 150 mm (lihat konflik)"
+   ]
+  }
+ ],
+ "konflik": [
+  {
+   "tempat": "EL-201: stop kontak dinding",
+   "ded": "legenda EL-201 menulis +1500 mm, label di denah EL-201 menulis +400 mm (13 titik)",
+   "dipakai": "label di denah tiap titik (lebih khusus dari legenda)",
+   "lembar": [
+    "EL-201"
+   ],
+   "elemen": [
+    "KK-01",
+    "KK-02",
+    "KK-03",
+    "KK-04",
+    "KK-05",
+    "KK-06",
+    "KK-07",
+    "KK-08",
+    "KK-09",
+    "KK-10",
+    "KK-11",
+    "KK-12",
+    "KK-13"
+   ],
+   "kelompok": "tinggi-kotak-kontak"
+  },
+  {
+   "tempat": "EL-201: stop kontak dinding ganda",
+   "ded": "legenda EL-201 menulis +1500 mm, label di denah EL-201 menulis +400 mm (3 titik), +900 mm (3 titik), +1200 mm (2 titik)",
+   "dipakai": "label di denah tiap titik (lebih khusus dari legenda)",
+   "lembar": [
+    "EL-201"
+   ],
+   "elemen": [
+    "KK2-01",
+    "KK2-02",
+    "KK2-03",
+    "KK2-04",
+    "KK2-05",
+    "KK2-06",
+    "KK2-07",
+    "KK2-08"
+   ],
+   "kelompok": "tinggi-kotak-kontak"
+  },
+  {
+   "tempat": "EL-201: stop kontak TV",
+   "ded": "legenda EL-201 menulis +1500 mm, label di denah EL-201 menulis +800 mm (1 titik)",
+   "dipakai": "label di denah tiap titik (lebih khusus dari legenda)",
+   "lembar": [
+    "EL-201"
+   ],
+   "elemen": [
+    "KKTV-01"
+   ],
+   "kelompok": "tinggi-kotak-kontak"
+  },
+  {
+   "tempat": "Plafon teras depan",
+   "ded": "AR-401 menulis 'TERAS CFL +2.40'; potongan A AR-301 menulis 'PLAFON GYPSUM CFL +2.500' di atas 'FFL+0.10' (garis plafonnya digambar di elevasi +2,40)",
+   "dipakai": "+2,40 dari AR-401",
+   "lembar": [
+    "AR-401",
+    "AR-301"
+   ],
+   "elemen": [
+    "DL-34",
+    "DL-35",
+    "DL-36",
+    "DL-37"
+   ],
+   "kelompok": "tinggi-plafon"
+  },
+  {
+   "tempat": "Dak toren di atas kantor",
+   "ded": "AR-102 menulis 'DAK TOREN FFL +2.85'; potongan C AR-302 menulis 'FFL+3.00' di atas kantor",
+   "dipakai": "+2,85 dari AR-102 (denah dak)",
+   "lembar": [
+    "AR-102",
+    "AR-302",
+    "EL-202"
+   ],
+   "elemen": [
+    "KKW-05"
+   ],
+   "kelompok": "elevasi-dak-toren"
+  },
+  {
+   "tempat": "EL-101: semua LED strip",
+   "ded": "EL-101 dan legenda tidak menulis tinggi atau cara pasang LED strip (di plafon, di dinding, di perabot atau di kaki dinding taman); AR-401 juga tidak menggambar profilnya.",
+   "dipakai": "usulan per strip: di dalam rumah profil LED di plafon (tinggi plafon di titik itu), di luar rumah di kaki dinding taman 300 mm",
+   "lembar": [
+    "EL-101",
+    "AR-401"
+   ],
+   "elemen": [
+    "LED-01",
+    "LED-02",
+    "LED-03",
+    "LED-04",
+    "LED-05",
+    "LED-06",
+    "LED-07",
+    "LED-08",
+    "LEDX-01",
+    "LED-09",
+    "LED-10",
+    "LEDX-02",
+    "LEDX-03"
+   ],
+   "kelompok": "tinggi-led-strip"
+  }
+ ],
+ "kelompok": {
+  "tinggi-kotak-kontak": {
+   "judul": "Tinggi stop kontak: label di denah EL-201 berbeda dengan legenda +1500 mm",
+   "kenapa": "Kotak stop kontak dan pipa conduit ditanam di bata sebelum plester. Tukang memasang di tinggi label denah (+40 cm, +80 cm, +90 cm, +120 cm); kalau yang dimaksud legenda +1500 mm, dinding harus dibongkar."
+  },
+  "tinggi-plafon": {
+   "judul": "Tinggi plafon teras: denah plafon AR-401 dan potongan AR-301 menulis angka berbeda",
+   "kenapa": "Tinggi plafon menentukan panjang kabel turun ke lampu dan letak kotak sambung di atas plafon.",
+   "pertanyaan": "kanopi-cfl-dan-tebal"
+  },
+  "elevasi-dak-toren": {
+   "judul": "Elevasi dak toren di atas kantor: AR-102 dan potongan AR-302 berbeda",
+   "kenapa": "Stop kontak pompa di dak toren diukur dari lantai dak; lantai dak yang mana yang benar?"
+  },
+  "tinggi-led-strip": {
+   "jenis": "kurang",
+   "judul": "Tinggi dan cara pasang LED strip tidak ditulis di DED",
+   "kenapa": "EL-101 hanya menggambar garis LED strip di denah. Kabel dan kotak sambung LED (trafo 12 V untuk LED dalam) harus ditanam sebelum plester, jadi tinggi dan tempat housing-nya perlu pasti."
+  }
+ }
+}
